@@ -45,20 +45,8 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 16.0,
-                      "min": 12.0
-                    }
-                  },
-                  "name": "minecraft:coal"
-                },
-                {
-                  "type": "minecraft:item",
-                  "modifier": {
-                    "type": "minecraft:set_count",
-                    "count": {
-                      "type": "minecraft:uniform",
                       "max": 1.0,
-                      "min": 0.0
+                      "min": -1.0
                     }
                   },
                   "name": "minecraft:ominous_bottle"
@@ -69,7 +57,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 4.0,
                       "min": -1.0
                     }
                   },
@@ -93,7 +81,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -105,7 +93,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -117,7 +105,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -129,7 +117,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -141,7 +129,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -153,7 +141,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -167,7 +155,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 8.0,
+                      "max": 7.0,
                       "min": -1.0
                     }
                   }
@@ -178,7 +166,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -190,7 +178,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -202,11 +190,24 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
                   "name": "minecraft:tnt"
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "weight": 1,
+                  "value": "pandamium:items/heads/christmas/gray_present",
+                  "modifier": {
+                    "type": "minecraft:set_count",
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 9.0,
+                      "min": -1.0
+                    }
+                  }
                 },
                 {
                   "type": "minecraft:item",
@@ -214,7 +215,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -226,7 +227,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
@@ -238,24 +239,11 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
                   "name": "minecraft:dried_kelp"
-                },
-                                {
-                  "type": "minecraft:loot_table",
-                  "weight": 1,
-                  "value": "pandamium:items/heads/christmas/gray_present",
-                  "modifier": {
-                    "type": "minecraft:set_count",
-                    "count": {
-                      "type": "minecraft:uniform",
-                      "max": 8.0,
-                      "min": -1.0
-                    }
-                  }
                 },
                 {
                   "type": "minecraft:item",
@@ -263,11 +251,23 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 12.0,
+                      "max": 9.0,
                       "min": -1.0
                     }
                   },
                   "name": "minecraft:slime_ball"
+                },
+                {
+                  "type": "minecraft:item",
+                  "modifier": {
+                    "type": "minecraft:set_count",
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 64.0,
+                      "min": 64.0
+                    }
+                  },
+                  "name": "minecraft:coal"
                 }
               ]
             }

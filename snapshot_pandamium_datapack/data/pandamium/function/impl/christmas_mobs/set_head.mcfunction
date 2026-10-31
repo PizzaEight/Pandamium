@@ -5,4 +5,5 @@ loot replace entity @s[type=skeleton] armor.head loot pandamium:items/heads/mobs
 loot replace entity @s[type=parched] armor.head loot pandamium:items/heads/mobs/christmas_mobs/christmas_parched
 loot replace entity @s[type=bogged] armor.head loot pandamium:items/heads/mobs/christmas_mobs/christmas_bogged
 loot replace entity @s[type=stray] armor.head loot pandamium:items/heads/mobs/christmas_mobs/christmas_stray
+loot replace entity @s[type=frostbite] armor.head loot pandamium:items/heads/mobs/christmas_mobs/christmas_frostbite
 loot replace entity @s[type=wither_skeleton] armor.head loot pandamium:items/heads/mobs/christmas_mobs/christmas_wither_skeleton

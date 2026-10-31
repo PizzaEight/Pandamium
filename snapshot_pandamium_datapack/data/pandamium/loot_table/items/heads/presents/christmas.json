@@ -8,7 +8,7 @@
           "name": "minecraft:player_head",
           "modifier": [
             {
-              "tag": "{pandamium:{id:\"christmas_present\",present:{year:2025},version:0}}",
+              "tag": "{pandamium:{id:\"christmas_present\",present:{year:2026},version:0}}",
               "type": "minecraft:set_custom_data"
             },
             {
@@ -39,6 +39,17 @@
                 "translate": "item.pandamium.christmas_present"
               },
               "type": "minecraft:set_name"
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                {
+                  "text": "2026",
+                  "color": "gray",
+                  "italic":false
+                }
+              ],
+              "mode": "append"
             }
           ]
         }

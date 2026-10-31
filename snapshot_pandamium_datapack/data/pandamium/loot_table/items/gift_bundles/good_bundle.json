@@ -45,7 +45,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 9.0,
+                      "max": 5,
                       "min": -1.0
                     }
                   },
@@ -83,7 +83,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 5.0,
+                      "max": 3.0,
                       "min": -1.0
                     }
                   },
@@ -121,7 +121,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 9.0,
+                      "max": 5.0,
                       "min": -1.0
                     }
                   },
@@ -159,7 +159,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 9.0,
+                      "max": 5,
                       "min": -1.0
                     }
                   },
@@ -210,7 +210,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 5.0,
+                      "max": 3.0,
                       "min": -1.0
                     }
                   },
@@ -228,18 +228,6 @@
                       "min": -1.0
                     }
                   }
-                },
-                {
-                  "type": "minecraft:item",
-                  "modifier": {
-                    "type": "minecraft:set_count",
-                    "count": {
-                      "type": "minecraft:uniform",
-                      "max": 16.0,
-                      "min": 12.0
-                    }
-                  },
-                  "name": "minecraft:cookie"
                 },
                  {
                    "type": "minecraft:loot_table",
@@ -260,7 +248,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 9.0,
+                      "max": 5,
                       "min": -1.0
                     }
                   },
@@ -298,7 +286,7 @@
                     "type": "minecraft:set_count",
                     "count": {
                       "type": "minecraft:uniform",
-                      "max": 9.0,
+                      "max": 5,
                       "min": -1.0
                     }
                   },
@@ -342,6 +330,18 @@
                       "min": -1.0
                     }
                   }
+                },
+                 {
+                  "type": "minecraft:item",
+                  "modifier": {
+                    "type": "minecraft:set_count",
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 64.0,
+                      "min": 64.0
+                    }
+                  },
+                  "name": "minecraft:cookie"
                 }
               ]
             }

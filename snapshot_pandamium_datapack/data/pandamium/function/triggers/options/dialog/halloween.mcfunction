@@ -32,7 +32,7 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
         }\
     },\
     no: {\
-        label: "Done",\
+        label: "Apply Changes",\
         action: {\
             type: "dynamic/run_command",\
             template: "trigger options set -10000000$(disable_flying_eyeballs)4"\

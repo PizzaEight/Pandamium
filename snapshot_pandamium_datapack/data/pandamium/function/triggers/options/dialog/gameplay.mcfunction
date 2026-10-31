@@ -29,6 +29,10 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
                     display: {translate:"options.on"}\
                 },\
                 {\
+                    id: "2",\
+                    display: {text:"Decreased"}\
+                },\
+                {\
                     id: "1",\
                     display: {translate:"options.off"}\
                 }\
@@ -100,7 +104,7 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
         }\
     },\
     no: {\
-        label: "Done",\
+        label: "Apply Changes",\
         action: {\
             type: "dynamic/run_command",\
             template: "trigger options set -100$(disable_locator_bar)$(hide_auto_messages)$(sneak_to_sit)$(disable_attack_indicator)$(disable_phantom_spawning)$(disable_keep_inventory)1"\
@@ -108,7 +112,8 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
     }\
 }
 execute if score @s disable_keep_inventory matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_keep_inventory"}].options[1].initial set value true
-execute if score @s optn.disable_phantom_spawning matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_phantom_spawning"}].options[1].initial set value true
+execute if score @s optn.disable_phantom_spawning matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_phantom_spawning"}].options[2].initial set value true
+execute if score @s optn.disable_phantom_spawning matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_phantom_spawning"}].options[1].initial set value true
 execute if score @s disable_attack_indicator matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_attack_indicator"}].options[1].initial set value true
 # NOTE: the show/hide parkour timer option was moved out of this dialog - it now lives in the parkour
 # menus (pandamium:triggers/parkour/dialog/main_menu sets its own hide_parkour_timer input), so this

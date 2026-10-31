@@ -108,7 +108,7 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
         }\
     },\
     no: {\
-        label: "Done",\
+        label: "Apply Changes",\
         action: {\
             type: "dynamic/run_command",\
             template: "trigger options set -100$(disable_donator_prefix)$(hide_voting_announcements)$(hide_trophy_suffix)$(hide_coordinates)$(disable_receiving_mail)$(disable_tpa_requests)3"\

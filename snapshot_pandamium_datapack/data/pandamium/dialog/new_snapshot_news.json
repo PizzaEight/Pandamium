@@ -78,6 +78,42 @@
 				"Ice Balls drop from the new frostbite mob and can be thrown like snowball, dealing damage to the player the closer they are.\nThey can also be put in a brewing stand to create a new potion, which will apply a similar effect to powder snow to anyone who has it."
 			],
 			"width": 400
+		},
+		{
+			"type": "minecraft:item",
+			"item": {
+				"id": "minecraft:brittle_ice"
+			},
+			"description": {
+				"contents": [{"bold":true,"underlined":true,"text":"Brittle Ice"}]
+			},
+			"show_tooltip": false,
+			"show_decorations": false
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				"Brittle ice can be found in Ice caves or by placing Blue Ice next to water.\nWhen you stand on it it will start cracking until it breaks."
+			],
+			"width": 400
+		},
+		{
+			"type": "minecraft:item",
+			"item": {
+				"id": "minecraft:packed_ice_bricks"
+			},
+			"description": {
+				"contents": [{"bold":true,"underlined":true,"text":"Ice/Snow Bricks"}]
+			},
+			"show_tooltip": false,
+			"show_decorations": false
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				"Packed Ice Bricks and Chiseled Packed Ice can be crafted, as well as Snow Bricks."
+			],
+			"width": 400
 		}
 	],
 	"pause": true

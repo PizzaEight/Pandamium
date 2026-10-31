@@ -11,9 +11,16 @@ execute if score @s options matches -2 run function pandamium:triggers/options/p
 execute if score @s options matches -2 if score @s disable_keep_inventory matches 0 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Keep-Inventory",color:"aqua"}," to ",{text:"On",bold:true,color:"yellow"},"!"]
 execute if score @s options matches -2 if score @s disable_keep_inventory matches 1 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Keep-Inventory",color:"aqua"}," to ",{text:"Off",bold:true,color:"yellow"},"!"]
 scoreboard players reset @s[scores={disable_keep_inventory=0}] disable_keep_inventory
-execute if score @s options matches -3 store success score @s optn.disable_phantom_spawning unless score @s optn.disable_phantom_spawning matches 1
+# Cycle Phantom Spawning: On -> Decreased -> Off -> On (capture the current value first so the cycle cannot double-advance)
+execute if score @s options matches -3 run scoreboard players set <option_value> variable -1
+execute if score @s options matches -3 run scoreboard players operation <option_value> variable = @s optn.disable_phantom_spawning
+execute if score @s options matches -3 unless score <option_value> variable matches 0..2 run scoreboard players set <option_value> variable 0
+execute if score @s options matches -3 if score <option_value> variable matches 0 run scoreboard players set @s optn.disable_phantom_spawning 2
+execute if score @s options matches -3 if score <option_value> variable matches 2 run scoreboard players set @s optn.disable_phantom_spawning 1
+execute if score @s options matches -3 if score <option_value> variable matches 1 run scoreboard players set @s optn.disable_phantom_spawning 0
 execute if score @s options matches -3 run function pandamium:triggers/options/print_menu/gameplay
 execute if score @s options matches -3 if score @s optn.disable_phantom_spawning matches 0 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Phantom Spawning",color:"aqua"}," to ",{text:"On",bold:true,color:"yellow"},"!"]
+execute if score @s options matches -3 if score @s optn.disable_phantom_spawning matches 2 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Phantom Spawning",color:"aqua"}," to ",{text:"Decreased",bold:true,color:"yellow"},"!"]
 execute if score @s options matches -3 if score @s optn.disable_phantom_spawning matches 1 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Phantom Spawning",color:"aqua"}," to ",{text:"Off",bold:true,color:"yellow"},"!"]
 execute if score @s options matches -4 store success score @s disable_attack_indicator unless score @s disable_attack_indicator matches 1
 execute if score @s options matches -4 run function pandamium:triggers/options/print_menu/gameplay
@@ -30,9 +37,16 @@ execute if score @s options matches -6 run function pandamium:triggers/options/p
 execute if score @s options matches -6 if score @s sneak_to_sit matches 0 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Crouch Twice to Sit",color:"aqua"}," to ",{text:"Off",bold:true,color:"yellow"},"!"]
 execute if score @s options matches -6 if score @s sneak_to_sit matches 1 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Crouch Twice to Sit",color:"aqua"}," to ",{text:"On",bold:true,color:"yellow"},"!"]
 scoreboard players reset @s[scores={sneak_to_sit=0}] sneak_to_sit
-execute if score @s options matches -18 store success score @s optn.disable_christmas_mobs unless score @s optn.disable_christmas_mobs matches 1
+# Cycle Christmas Mobs: On -> Decreased -> Off -> On (capture the current value first so the cycle cannot double-advance)
+execute if score @s options matches -18 run scoreboard players set <option_value> variable -1
+execute if score @s options matches -18 run scoreboard players operation <option_value> variable = @s optn.disable_christmas_mobs
+execute if score @s options matches -18 unless score <option_value> variable matches 0..2 run scoreboard players set <option_value> variable 0
+execute if score @s options matches -18 if score <option_value> variable matches 0 run scoreboard players set @s optn.disable_christmas_mobs 2
+execute if score @s options matches -18 if score <option_value> variable matches 2 run scoreboard players set @s optn.disable_christmas_mobs 1
+execute if score @s options matches -18 if score <option_value> variable matches 1 run scoreboard players set @s optn.disable_christmas_mobs 0
 execute if score @s options matches -18 run function pandamium:triggers/options/print_menu/gameplay
 execute if score @s options matches -18 if score @s optn.disable_christmas_mobs matches 0 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Christmas Mobs",color:"aqua"}," to ",{text:"On",bold:true,color:"yellow"},"!"]
+execute if score @s options matches -18 if score @s optn.disable_christmas_mobs matches 2 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Christmas Mobs",color:"aqua"}," to ",{text:"Decreased",bold:true,color:"yellow"},"!"]
 execute if score @s options matches -18 if score @s optn.disable_christmas_mobs matches 1 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," Set option ",{text:"Christmas Mobs",color:"aqua"}," to ",{text:"Off",bold:true,color:"yellow"},"!"]
 scoreboard players reset @s[scores={optn.disable_christmas_mobs=0}] optn.disable_christmas_mobs
 execute if score @s options matches -19 store success score @s optn.disable_flying_eyeballs unless score @s optn.disable_flying_eyeballs matches 1
@@ -202,9 +216,11 @@ execute if score @s options matches -605 if score <disable_christmas_mobs> globa
 execute if score @s options matches -605 if score <disable_christmas_mobs> global matches 0 run scoreboard players reset <disable_christmas_mobs> global
 # Supporter (or equivalent permissions) Options 
 execute if score @s options matches -701 store success score @s optn.trail_particles_when_stationary unless score @s optn.trail_particles_when_stationary matches 1
-execute if score @s options matches -701 run trigger particles
+# Rebuild whichever particles dialog page is open (particles.page survives; a bare `trigger particles`
+# lands as 0 and would wrongly reopen the category picker).
+execute if score @s options matches -701 run function pandamium:triggers/particles/dialog/main_menu
 execute if score @s options matches -702 store success score @s optn.do_projectile_trails unless score @s optn.do_projectile_trails matches 1
-execute if score @s options matches -702 run trigger particles
+execute if score @s options matches -702 run function pandamium:triggers/particles/dialog/main_menu
 # Disable Donator Migration Notice
 execute if score @s options matches -10001 if score @s donator_migration_notice matches 1 run tellraw @s [{text:"",color:"green"},{text:"[Options]",color:"dark_green"}," You will no longer see the ",{text:"Patreon migration notice",color:"aqua"}," when you join!"]
 execute if score @s options matches -10001 if score @s donator_migration_notice matches 1 run scoreboard players set @s donator_migration_notice 0

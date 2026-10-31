@@ -3,7 +3,9 @@ scoreboard players operation <chance> variable = @s time_since_rest
 scoreboard players remove <chance> variable 72000
 scoreboard players operation <chance> variable *= #1000 constant
 scoreboard players operation <chance> variable /= @s time_since_rest
-execute store result score <rng> variable run random value 0..1000
+# players with Phantom Spawning set to "Decreased" roll against a doubled range, halving their spawn chance
+execute if score @s optn.disable_phantom_spawning matches 2 store result score <rng> variable run random value 0..2000
+execute unless score @s optn.disable_phantom_spawning matches 2 store result score <rng> variable run random value 0..1000
 execute unless score <rng> variable <= <chance> variable run return 0
 # spawn
 # Which mob a player gets is decided by two independent options plus the season:

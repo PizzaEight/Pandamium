@@ -6,7 +6,7 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
     type: "minecraft:confirmation",\
     title: "Pandamium Christmas Options",\
     external_title: "Christmas...",\
-    body: {type:"minecraft:plain_message",contents:"If On, christmas mobs will spawn around you during December.",width:400},\
+    body: {type:"minecraft:plain_message",contents:"If On, christmas mobs will spawn around you during December.\nIf Decreased, they will spawn at half the usual rate.",width:400},\
     inputs:[\
         {\
             type: "minecraft:single_option",\
@@ -16,6 +16,10 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
                 {\
                     id: "0",\
                     display: {translate:"options.on"}\
+                },\
+                {\
+                    id: "2",\
+                    display: {text:"Decreased"}\
                 },\
                 {\
                     id: "1",\
@@ -32,12 +36,13 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
         }\
     },\
     no: {\
-        label: "Done",\
+        label: "Apply Changes",\
         action: {\
             type: "dynamic/run_command",\
             template: "trigger options set -10000000$(disable_christmas_mobs)5"\
         }\
     }\
 }
-execute if score @s optn.disable_christmas_mobs matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_christmas_mobs"}].options[1].initial set value true
+execute if score @s optn.disable_christmas_mobs matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_christmas_mobs"}].options[2].initial set value true
+execute if score @s optn.disable_christmas_mobs matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_christmas_mobs"}].options[1].initial set value true
 function pandamium:triggers/options/dialog/show with storage pandamium:local functions."pandamium:triggers/options/*"

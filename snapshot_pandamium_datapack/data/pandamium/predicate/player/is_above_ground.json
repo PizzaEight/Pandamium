@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "position": {
+          "y": {
+            "min": 62
+          }
+        }
+      }
+    }
+  ]
+}

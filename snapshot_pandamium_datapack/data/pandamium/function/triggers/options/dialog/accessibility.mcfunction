@@ -104,7 +104,7 @@ data modify storage pandamium:local functions."pandamium:triggers/options/*".dia
         }\
     },\
     no: {\
-        label: "Done",\
+        label: "Apply Changes",\
         action: {\
             type: "dynamic/run_command",\
             template: "trigger options set -1000$(enable_dynamic_mail_triggers)$(disable_dynamic_home_triggers)$(disable_dynamic_tpa_triggers)$(secondary_pronouns_type)$(pronouns_type)2"\
