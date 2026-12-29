@@ -6,17 +6,17 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "weight": 1,
+          "weight": 3,
           "value": "pandamium:items/gift_bundles/bad_bundle"
         },
         {
           "type": "minecraft:loot_table",
-          "weight": 2,
+          "weight": 6,
           "value": "pandamium:items/gift_bundles/good_bundle"
         },
         {
           "type": "minecraft:loot_table",
-          "weight": 1,
+          "weight": 2,
           "value": "pandamium:items/gift_bundles/amazing_bundle"
         }
       ]

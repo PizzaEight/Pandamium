@@ -1,0 +1,174 @@
+{
+	"type": "minecraft:notice",
+	"title": "Mail",
+	"external_title": "Mail",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Mail",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "What Is Mail?",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Mail lets you send messages and items to other players on the server, even when they are offline. Your mail is stored safely and will be waiting for them the next time they log in.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "Use ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger mail",
+					"color": "aqua"
+				},
+				{
+					"text": " to open the Mail menu. From there you can send new mail, and check your Inbox, Outbox, Drafts and the News Feed.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "How To Send Mail",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "1. Hold any item you want to attach in your main hand. You can also send text-only mail using the dialog editor.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "2. Run ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger mail",
+					"color": "aqua"
+				},
+				{
+					"text": " and click ",
+					"color": "gray"
+				},
+				"[Send Mail]",
+				{
+					"text": ", then choose the person you want to send the mail to.",
+					"color": "gray"
+				},
+				{
+					"text": "\n\n3. Use the title and message textboxes to add lines and style your text. You can also attach up to 5 item slots to the mail.",
+					"color": "gray"
+				},
+				{
+					"text": "\n\n4. Click ",
+					"color": "gray"
+				},
+				"[Confirm]",
+				{
+					"text": " button to send the mail, or save it as a draft for later.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Inbox, Outbox & Drafts",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Your Inbox holds mail you have received. Your Outbox shows mail you have sent. Drafts let you save unfinished mail to finish and send later. You can also view the News Feed for server announcements.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Sending Limit",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "You may send up to 10 mails per hour. If you reach the limit, you will need to wait before sending another mail.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 8"
+		}
+	}
+}

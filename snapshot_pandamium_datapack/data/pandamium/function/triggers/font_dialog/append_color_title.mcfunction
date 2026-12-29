@@ -1,0 +1,2 @@
+$execute if score @s font.dialog_mode matches 0 run data modify storage pandamium:local functions."pandamium:triggers/$(trigger_id)/*".dialog.body append value {type:"minecraft:plain_message",width:400,contents:[{text:"Select Color",color:"gray"}]}
+$execute if score @s font.dialog_mode matches 1 run data modify storage pandamium:local functions."pandamium:triggers/$(trigger_id)/*".dialog.body append value {type:"minecraft:plain_message",width:400,contents:[{text:"Select 2 Colors",color:"gray"}]}

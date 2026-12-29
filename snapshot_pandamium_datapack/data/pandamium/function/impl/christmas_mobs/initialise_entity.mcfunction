@@ -37,4 +37,3 @@ data modify entity @s DeathLootTable set value "pandamium:entities/christmas_mob
 
 execute at @s run particle minecraft:freezing ~ ~1 ~ 0.2 0.3 0.2 0 100
 loot replace entity @s weapon.mainhand loot pandamium:gameplay/christmas_mob_weapon
-execute if score <rng> variable matches 1 run item replace entity @s[type=frostbite] weapon.mainhand with minecraft:ice_ball

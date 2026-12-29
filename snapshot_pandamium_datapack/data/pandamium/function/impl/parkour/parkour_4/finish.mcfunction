@@ -16,7 +16,6 @@ function pandamium:utils/database/players/save
 advancement grant @s only pandamium:pandamium/parkour/course_4/complete_once complete_once
 execute if score @s parkour_4.shortest_time.time matches ..9600 run advancement grant @s only pandamium:pandamium/parkour/course_4/complete_under_8_minutes complete_under_8_minutes
 execute if score @s parkour_4.shortest_time.time matches ..3600 run advancement grant @s only pandamium:pandamium/parkour/course_4/complete_under_3_minutes complete_under_3_minutes
-execute if score @s parkour_4.fewest_falls.falls matches 0 run advancement grant @s only pandamium:pandamium/parkour/course_4/complete_without_falling complete_without_falling
 scoreboard players operation <ticks> variable = @s parkour.timer_ticks
 function pandamium:impl/parkour/get_formatted_time
 execute if score <new_shortest_time> variable matches 1 run tellraw @a [{text:"[Parkour] ",color:"blue"},{text:"",color:"dark_aqua",extra:[{selector:"@s"}," beat their best time in ",{storage:"pandamium:dictionary",nbt:"parkour.parkour_4.name",interpret:true,bold:true,color:"aqua"},"! They got ",{storage:"pandamium:temp",nbt:"formatted_time",interpret:true}," and fell ",{score:{name:"@s",objective:"parkour.falls"},color:"aqua",bold:true}," times!"]}]

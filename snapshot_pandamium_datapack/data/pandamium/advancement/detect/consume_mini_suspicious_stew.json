@@ -1,0 +1,32 @@
+{
+	"parent": "pandamium:detect/root",
+	"criteria": {
+		"consume_mini_suspicious_stew": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:player_head",
+					"predicates": {
+						"minecraft:custom_data": {
+							"pandamium": {
+								"id": "mini_block",
+								"mini_block": {
+									"item": "suspicious_stew",
+									"type": "suspicious_stew"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"consume_mini_suspicious_stew"
+		]
+	],
+	"rewards": {
+		"function": "pandamium:detect/consume_mini_suspicious_stew/main"
+	}
+}

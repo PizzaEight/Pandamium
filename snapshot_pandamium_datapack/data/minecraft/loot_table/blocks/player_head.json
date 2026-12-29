@@ -19,12 +19,16 @@
                                 "minecraft:custom_name",
                                 "minecraft:damage_resistant",
                                 "minecraft:food",
+                                "minecraft:potion_contents",
                                 "minecraft:item_name",
                                 "minecraft:lore",
                                 "minecraft:note_block_sound",
                                 "minecraft:profile",
                                 "minecraft:rarity",
-                                "minecraft:jukebox_playable"
+                                "minecraft:jukebox_playable",
+                                "minecraft:ominous_bottle_amplifier",
+                                "minecraft:max_stack_size",
+                                "minecraft:death_protection"
                             ]
                         },
                         {
@@ -46,10 +50,52 @@
                                         "pandamium:update_mini_block_rarity"
                                     ]
                                 },
-                                "pandamium:update_mini_block_food"
+                                {
+                                    "type": "minecraft:filtered",
+                                    "item_filter": {
+                                        "predicates": {
+                                            "minecraft:custom_data": "{pandamium:{mini_block:{version:0}}}"
+                                        }
+                                    },
+                                    "on_pass": [
+                                        "pandamium:update_mini_block"
+                                    ]
+                                },
+                                {
+                                    "type": "minecraft:filtered",
+                                    "item_filter": {
+                                        "predicates": {
+                                            "minecraft:custom_data": "{pandamium:{consumable:1}}"
+                                        }
+                                    },
+                                    "on_fail": [
+                                        "pandamium:update_mini_block_food"
+                                    ]
+                                }
                             ]
                         },
-                        {
+                                                {
+                            "type": "minecraft:filtered",
+                            "item_filter": {
+                                "predicates": {
+                                    "minecraft:custom_data": "{pandamium:{id:\"christmas\",christmas:{item:\"fruitcake\",type:\"fruitcake\"}}}"
+                                }
+                            },
+                            "on_pass": [
+                                {
+                                    "type": "minecraft:filtered",
+                                    "item_filter": {
+                                        "predicates": {
+                                            "minecraft:custom_data": "{pandamium:{consumable:1}}"
+                                        }
+                                    },
+                                    "on_fail": [
+                                        "pandamium:update_mini_block_food"
+                                    ]
+                                }
+                            ]
+                        },
+{
                             "type": "minecraft:filtered",
                             "item_filter": {
                                 "predicates": {

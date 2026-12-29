@@ -1,0 +1,2 @@
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:grove","minecraft:ice_caves"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/grove_to_ice_caves
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:ice_spikes","minecraft:jagged_peaks"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/ice_spikes_to_jagged_peaks

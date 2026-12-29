@@ -1,0 +1,2 @@
+execute if biome ~ ~ ~ minecraft:sunflower_plains unless score @s custom_dye.biome_id matches 56 run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/minecraft.sunflower_plains
+execute if biome ~ ~ ~ minecraft:swamp unless score @s custom_dye.biome_id matches 57 run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/minecraft.swamp

@@ -13,15 +13,28 @@ data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dia
     columns: 1, \
     actions: [], \
     "exit_action": { \
-        "label": { \
-            "translate": "gui.done" \
-        }, \
+        "label": "Close", \
         "action": { \
-            "type": "minecraft:show_dialog", \
-            "dialog": "pandamium:options" \
+            "type": "minecraft:run_command", \
+            "command": "trigger parkour set -301" \
         } \
     } \
 }
+
+# Dynamic exit (mirrors triggers/options/dialog/main_menu): Done returns to the
+# menu recorded in parkour.dialog_origin (1..10, set by the -106..-115 entry
+# codes in logic). Keep the route until this root is exited; the -201/-202
+# toggles and the More Info Back button (-313) rebuild via preserve codes.
+execute if score @s parkour.dialog_origin matches 1 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -302"}}
+execute if score @s parkour.dialog_origin matches 2 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -303"}}
+execute if score @s parkour.dialog_origin matches 3 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -304"}}
+execute if score @s parkour.dialog_origin matches 4 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -305"}}
+execute if score @s parkour.dialog_origin matches 5 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -306"}}
+execute if score @s parkour.dialog_origin matches 6 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -307"}}
+execute if score @s parkour.dialog_origin matches 7 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -308"}}
+execute if score @s parkour.dialog_origin matches 8 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -309"}}
+execute if score @s parkour.dialog_origin matches 9 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -310"}}
+execute if score @s parkour.dialog_origin matches 10 run data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger parkour set -311"}}
 
 # Best Times
 

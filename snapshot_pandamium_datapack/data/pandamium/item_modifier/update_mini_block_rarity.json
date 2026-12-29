@@ -366,7 +366,7 @@
 					"pandamium": {
 						"mini_block": {
 							"item": "heavy_core",
-							"type": "heavy_core_rotated_forward"
+							"type": "heavy_core_horizontal"
 						}
 					}
 				}

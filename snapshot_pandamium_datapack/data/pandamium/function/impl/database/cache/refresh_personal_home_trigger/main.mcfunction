@@ -10,3 +10,6 @@ function pandamium:impl/database/cache/refresh_personal_home_trigger/remove_old_
 $data modify storage pandamium:local functions."pandamium:impl/database/cache/refresh_personal_home_trigger/main".plain_name set from storage pandamium.db.players:io selected.entry.data.homes.$(home).plain_name
 data modify storage pandamium:local functions."pandamium:impl/database/cache/refresh_personal_home_trigger/main".user_name set from storage pandamium.db.players:io selected.entry.username
 $execute if data storage pandamium.db.players:io selected.entry.data.homes.$(home).plain_name run function pandamium:impl/database/cache/refresh_personal_home_trigger/add_new_trigger with storage pandamium:local functions."pandamium:impl/database/cache/refresh_personal_home_trigger/main"
+# cycle the (new) home alias so every online client refreshes its /trigger suggestions
+# (only when the home still has a name; on delete the old objective was already removed)
+execute if data storage pandamium.db.players:io selected.entry.data.homes.$(home).plain_name run function pandamium:impl/database/cache/refresh_personal_home_trigger/cycle with storage pandamium:local functions."pandamium:impl/database/cache/refresh_personal_home_trigger/main"

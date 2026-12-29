@@ -2,7 +2,9 @@
 execute store result score <mail_id> variable store result storage pandamium:templates macro.mail_id.mail_id int 1 run data get storage pandamium.db.click_events:io selected.entry.data.mail_id
 function pandamium:utils/database/mail/load/from_mail_id with storage pandamium:templates macro.mail_id
 # get held item
+execute if data storage pandamium.db.mail:io selected.entry.data.items[4] if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/show_error {message:"You have already used all 5 attachment slots for this mail!",return_score:-22}
 execute if data storage pandamium.db.mail:io selected.entry.data.items[4] run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" You have already used all 5 attachment slots for this mail!",color:"red"}]
+execute unless predicate pandamium:holding_anything if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/show_error {message:"You must be holding an item to attach it to a mail!",return_score:-22}
 execute unless predicate pandamium:holding_anything run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" You must be holding an item to attach it to a mail!",color:"red"}]
 execute in pandamium:staff_world run item replace block 5 0 0 container.0 with air
 execute in pandamium:staff_world run item replace block 5 0 0 container.0 from entity @s weapon.mainhand
@@ -16,6 +18,7 @@ function pandamium:utils/database/mail/modify/save_as_draft
 # reprint menu
 execute store result storage pandamium:templates macro.id.id int 1 run scoreboard players get @s id
 function pandamium:triggers/mail/expire_mail_click_events with storage pandamium:templates macro.id
-function pandamium:triggers/mail/print_preparation_menu
+execute if score @s font.dialog_active matches 1 run function pandamium:triggers/mail/dialog/build_prepare_v2
+execute unless score @s font.dialog_active matches 1 run function pandamium:triggers/mail/print_preparation_menu
 # save changes
 function pandamium:utils/database/mail/save

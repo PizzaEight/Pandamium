@@ -11,6 +11,8 @@ scoreboard players enable @a enderman_farm
 scoreboard players enable @a parkour
 scoreboard players enable @a respawn
 scoreboard players enable @a options
+scoreboard players enable @a warp
+scoreboard players enable @a warps
 scoreboard players enable @a vote
 scoreboard players enable @a rewards_shop
 scoreboard players enable @a contact-pandamium
@@ -18,7 +20,9 @@ scoreboard players enable @a support-pandamium
 scoreboard players enable @a home
 scoreboard players enable @a sethome
 scoreboard players enable @a delhome
-scoreboard players enable @a namehome
+# namehome is intentionally NOT enabled for everyone: it is internal-only (the Name Home
+# editor is entered from the homes menu, which enables it for the session; see
+# triggers/namehome/edit/enter and the session gate in triggers/namehome/main).
 scoreboard players enable @a playtime
 scoreboard players enable @a tpa
 scoreboard players enable @a homes

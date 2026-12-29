@@ -15,7 +15,8 @@ execute store success score <first_join> variable unless score @s playtime_ticks
 execute if score <first_join> variable matches 1 run function pandamium:player/on_join/first_join
 # new snapshot news
 function pandamium:utils/datetime/get_current_datetime_id
-execute if score <datetime_id> variable matches 860371200.. if score @s last_joined.datetime matches ..860371200 run dialog show @s pandamium:new_snapshot_news
+execute if score <datetime_id> variable matches 860371200.. if score @s last_joined.datetime matches ..860371200 run scoreboard players set @s snapshot_news.dialog_origin 0
+execute if score <datetime_id> variable matches 860371200.. if score @s last_joined.datetime matches ..860371200 run function pandamium:triggers/help/dialog/show_snapshot_news
 # set waypoint transmission restrictions
 function pandamium:player/update_locator_bar
 # update stats
@@ -127,6 +128,7 @@ function pandamium:player/enable_triggers
 # set option defaults
 scoreboard players add @s optn.disable_dynamic_triggers.tpa_names 0
 scoreboard players add @s optn.disable_dynamic_triggers.home_names 0
+scoreboard players add @s optn.disable_dynamic_triggers.warp_names 0
 scoreboard players add @s optn.enable_dynamic_triggers.mail_names 0
 scoreboard players add @s optn.disable_dynamic_triggers.punishments 0
 scoreboard players add @s optn.disable_dynamic_triggers.player_info 0

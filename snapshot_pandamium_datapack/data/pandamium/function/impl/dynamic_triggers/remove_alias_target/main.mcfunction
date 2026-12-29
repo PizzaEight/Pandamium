@@ -1,6 +1,6 @@
 # arguments: uuid
 # check if target exists
-$execute unless data storage pandamium.dynamic_triggers:data aliases[{targets:[{uuid:$(uuid)}]}] run return fail
+$execute unless data storage pandamium.dynamic_triggers:data aliases[{targets:[{uuid:$(uuid)}]}] run return 0
 $data modify storage pandamium.dynamic_triggers:data aliases[{targets:[{uuid:$(uuid)}]}].meta.__parent__ set value 1b
 data modify storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main" set from storage pandamium.dynamic_triggers:data aliases[{meta:{__parent__:1b}}]
 $data modify storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main" merge from storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main".targets[{uuid:$(uuid)}]
@@ -11,9 +11,10 @@ function pandamium:impl/dynamic_triggers/remove_alias_target/delete_top_entry wi
 data remove storage pandamium.dynamic_triggers:data macros.main.entries[-1]
 # remove target
 $data remove storage pandamium.dynamic_triggers:data aliases[{meta:{__parent__:1b}}].targets[{uuid:$(uuid)}]
-# update macros.main.upper_bound
+# update macros.main.upper_bound (CEIL to the next multiple of 10, matching add_alias_target)
 execute store result score <total_main> variable store result score <offset> variable if data storage pandamium.dynamic_triggers:data macros.main.entries[]
-scoreboard players operation <offset> variable %= #-10 constant
+scoreboard players operation <offset> variable %= #10 constant
+execute if score <offset> variable matches 1.. run scoreboard players operation <offset> variable -= #10 constant
 execute store result storage pandamium.dynamic_triggers:data macros.main.upper_bound int 1 run scoreboard players operation <total_main> variable -= <offset> variable
 # debug info
 #tellraw @a[scores={send_extra_debug_info=2..}] {color:"gray",italic:true,text:"[Pandamium: ",extra:["Removed trigger alias target","]"]}

@@ -1,0 +1,32 @@
+{
+	"parent": "pandamium:detect/root",
+	"criteria": {
+		"consume_mini_cake": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:player_head",
+					"predicates": {
+						"minecraft:custom_data": {
+							"pandamium": {
+								"id": "mini_block",
+								"mini_block": {
+									"item": "cake",
+									"type": "cake"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"consume_mini_cake"
+		]
+	],
+	"rewards": {
+		"function": "pandamium:detect/consume_mini_cake/main"
+	}
+}

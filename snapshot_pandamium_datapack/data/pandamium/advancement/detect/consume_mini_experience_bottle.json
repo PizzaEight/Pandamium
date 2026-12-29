@@ -1,0 +1,32 @@
+{
+	"parent": "pandamium:detect/root",
+	"criteria": {
+		"consume_mini_experience_bottle": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:player_head",
+					"predicates": {
+						"minecraft:custom_data": {
+							"pandamium": {
+								"id": "mini_block",
+								"mini_block": {
+									"item": "experience_bottle",
+									"type": "experience_bottle"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"consume_mini_experience_bottle"
+		]
+	],
+	"rewards": {
+		"function": "pandamium:detect/consume_mini_experience_bottle/main"
+	}
+}

@@ -18,7 +18,7 @@ data modify storage pandamium:local functions."pandamium:triggers/help.advanceme
 		"label": "Done", \
 		"action": { \
 			"type": "minecraft:run_command", \
-			"command": "trigger help.advancements set 1" \
+			"command": "trigger help.advancements set -82" \
 		} \
 	} \
 }

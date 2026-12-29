@@ -1,0 +1,2 @@
+execute if biome ~ ~ ~ minecraft:stony_shore unless score @s custom_dye.biome_id matches 54 run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/minecraft.stony_shore
+execute if biome ~ ~ ~ minecraft:sulfur_caves unless score @s custom_dye.biome_id matches 55 run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/minecraft.sulfur_caves

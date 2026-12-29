@@ -32,17 +32,17 @@
 				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core"
 			}
 		},
-		"craft_heavy_core_rotated_forward_mini_block": {
+		"craft_heavy_core_horizontal_mini_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core_rotated_forward"
+				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core_horizontal"
 			}
 		}
 	},
 	"requirements": [
 		[
 			"craft_heavy_core_mini_block",
-			"craft_heavy_core_rotated_forward_mini_block"
+			"craft_heavy_core_horizontal_mini_block"
 		]
 	]
 }

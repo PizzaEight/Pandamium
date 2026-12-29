@@ -1,13 +1,21 @@
 # check that the player has not used up their maximum hourly mails
+execute if score @s mail matches 1000202 if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/create_news_post
 execute if function pandamium:triggers/mail/check_if_mail_limited run return 0
 #> Check Conditions
 # validate sender
+execute if predicate pandamium:player/is_jailed if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/show_error {message:"You cannot use this trigger in jail!",return_score:-50}
 execute if predicate pandamium:player/is_jailed run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" You cannot use this trigger in jail!",color:"red"}]
+execute if entity @s[gamemode=spectator] if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/show_error {message:"You cannot use this trigger in spectator mode!",return_score:-50}
 execute if entity @s[gamemode=spectator] run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" You cannot use this trigger in spectator mode!",color:"red"}]
 # validate receiver player
 execute if score @s mail matches 2..999999 unless function pandamium:triggers/mail/create_mail/validate_receiver_player run return 0
+# Dialog compose uses its text editor in place of Book and Quill contents. Keep item attachments,
+# receiver validation, and all chat behavior on the existing path below.
+execute if score @s font.dialog_active matches 1 if score @s mail matches 2..999999 run return run function pandamium:triggers/mail/dialog/create_mail
+execute if score @s font.dialog_active matches 1 if score @s mail matches 1000201 run return run function pandamium:triggers/mail/dialog/create_mail
 execute if score @s mail matches 1000202 if items entity @s weapon.mainhand * unless items entity @s weapon.mainhand *[writable_book_content~{pages:{size:{min:1}}}|written_book_content~{pages:{size:{min:1}}}] run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" Hold a Book and Quill with your message on the first page to create a news post!",color:"red"}]
 execute if score @s mail matches 1000202 unless items entity @s weapon.mainhand * unless items entity @s weapon.offhand *[writable_book_content~{pages:{size:{min:1}}}|written_book_content~{pages:{size:{min:1}}}] run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" Hold a Book and Quill with your message on the first page to create a news post!",color:"red"}]
+execute unless score @s mail matches 1000202 unless items entity @s weapon.* * if score @s font.dialog_active matches 1 run return run function pandamium:triggers/mail/dialog/show_error {message:"Hold a Book and Quill with your message on the first page to send mail! Alternatively, send a mail without a message by holding any other item.",return_score:-50}
 execute unless score @s mail matches 1000202 unless items entity @s weapon.* * run return run tellraw @s [{text:"[Mail]",color:"dark_red"},{text:" Hold a Book and Quill with your message on the first page to send mail! Alternatively, send a mail without a message by holding any other item.",color:"red"}]
 execute if items entity @s weapon.mainhand * in pandamium:staff_world run item replace block 5 0 0 container.0 from entity @s weapon.mainhand
 execute unless items entity @s weapon.mainhand * in pandamium:staff_world run item replace block 5 0 0 container.0 from entity @s weapon.offhand
@@ -30,6 +38,7 @@ execute if score <holding_book_and_quill> variable matches 1 unless function pan
 # attach item
 execute if score <holding_book_and_quill> variable matches 0 unless score @s mail matches 1000202 run function pandamium:triggers/mail/create_mail/set_data_from_other_item
 #> Print Preparation Menu
-function pandamium:triggers/mail/print_preparation_menu
+execute if score @s font.dialog_active matches 1 run function pandamium:triggers/mail/dialog/build_prepare_v2
+execute unless score @s font.dialog_active matches 1 run function pandamium:triggers/mail/print_preparation_menu
 # save
 function pandamium:utils/database/mail/save

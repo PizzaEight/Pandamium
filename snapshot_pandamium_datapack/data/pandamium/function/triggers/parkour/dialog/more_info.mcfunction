@@ -12,11 +12,11 @@ data modify storage pandamium:local functions."pandamium:triggers/parkour/*".dia
     after_action: "none", \
     action: { \
 		label: { \
-							translate: "gui.back" \
+							translate: "gui.done" \
 						}, \
 						action: { \
 							type: "minecraft:run_command", \
-								command: "trigger parkour" \
+								command: "trigger parkour set -313" \
 						} \
 	} \
 }

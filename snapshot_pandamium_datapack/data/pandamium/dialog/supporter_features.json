@@ -1,0 +1,109 @@
+{
+	"type": "minecraft:multi_action",
+	"title": "Supporter",
+	"external_title": "Supporter Features",
+	"pause": false,
+	"after_action": "none",
+	"exit_action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "minecraft:show_dialog",
+			"dialog": "pandamium:options"
+		}
+	},
+	"columns": 2,
+	"actions": [
+		{
+			"label": {
+				"text": "Choose Flair"
+			},
+			"tooltip": {
+				"text": "Choose a flair to display next to your name"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger flair set -4"
+			}
+		},
+		{
+			"label": "Particle Trails",
+			"tooltip": {
+				"text": "Choose a particle trail to appear around you"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger trails set 1000"
+			}
+		},
+		{
+			"label": "Item Font",
+			"tooltip": {
+				"text": "Configure the style of your items' name"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger item_font set 1000"
+			}
+		},
+		{
+			"label": {
+				"text": "Sign Font"
+			},
+			"tooltip": {
+				"text": "Configure the style of the text of the sign you are looking at"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger sign_font set 1000"
+			}
+		},
+		{
+			"label": "Leather Armor Dyes",
+			"tooltip": {
+				"text": "Choose how Leather Armor you are wearing will be displayed"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger dye set 1000"
+			}
+		},
+		{
+			"label": "Armor Stand Poses",
+			"tooltip": {
+				"text": "Change Armor Stand poses"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger pose set 1000"
+			}
+		},
+		{
+			"label": {
+				"color": "light_purple",
+				"text": "Become a Supporter"
+			},
+			"tooltip": {
+				"text": "Support Pandamium and help us keep the server running"
+			},
+			"action": {
+				"type": "minecraft:open_url",
+				"url": "https://www.patreon.com/Pandamium/"
+			}
+		},
+		{
+			"label": {
+				"color": "aqua",
+				"text": "Supporter Commands"
+			},
+			"tooltip": {
+				"text": "View available commands for Supporters"
+			},
+			"action": {
+				"type": "minecraft:show_dialog",
+				"dialog": "pandamium:help/commands/supporter"
+			}
+		}
+	]
+}

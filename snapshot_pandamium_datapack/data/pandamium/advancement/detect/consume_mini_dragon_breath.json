@@ -1,0 +1,32 @@
+{
+	"parent": "pandamium:detect/root",
+	"criteria": {
+		"consume_mini_dragon_breath": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:player_head",
+					"predicates": {
+						"minecraft:custom_data": {
+							"pandamium": {
+								"id": "mini_block",
+								"mini_block": {
+									"item": "dragon_breath",
+									"type": "dragon_breath"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"consume_mini_dragon_breath"
+		]
+	],
+	"rewards": {
+		"function": "pandamium:detect/consume_mini_dragon_breath/main"
+	}
+}

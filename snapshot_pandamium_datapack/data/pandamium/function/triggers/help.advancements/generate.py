@@ -50,12 +50,19 @@ def get_advancement_data(advancement_id: str, fallback: str = None, sort_require
                 if "bold" in name:
                     del name["bold"]
                 profile = None
+                item_id = "minecraft:player_head"
                 for m in mods:
                     if m.get("type") in ("minecraft:set_components", "set_components") and "minecraft:profile" in m.get("components", {}):
                         profile = m["components"]["minecraft:profile"]
                         break
+                # Vanilla mob heads (creeper, zombie, skeleton, wither skeleton,
+                # piglin) are their own items, not retextured player heads.
+                item_id = entries.get("name") or item_id
                 advancement_data["criteria"][criterion]["__name__"] = name
-                advancement_data["criteria"][criterion]["__item__"] = {"id":"minecraft:player_head","components":{"minecraft:profile":profile}} if profile else {"id":"minecraft:player_head"}
+                if profile:
+                    advancement_data["criteria"][criterion]["__item__"] = {"id":item_id,"components":{"minecraft:profile":profile}}
+                else:
+                    advancement_data["criteria"][criterion]["__item__"] = {"id":item_id}
     elif advancement_id == "minecraft:adventure/adventuring_time":
         for criterion in advancement_data["criteria"]:
             advancement_data["criteria"][criterion]["__name__"] = {"translate":f"biome.minecraft.{criterion.split(':')[-1]}"}
@@ -121,7 +128,7 @@ def get_advancement_data(advancement_id: str, fallback: str = None, sort_require
             
             if "__item__" in advancement_data["criteria"][criteria_required[0]]:
                 file.write(
-                    """execute if predicate %s run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/main".missing append value {type:"minecraft:item",item:%s,show_decorations:false,show_tooltip:false,description:{text:"",extra:[%s],hover_event:{action:"show_text",value:%s}}}\n"""
+                    """execute if predicate %s run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/main".missing append value {type:"minecraft:item",item:%s,show_decoration:false,show_tooltip:false,description:{text:"",extra:[%s],hover_event:{action:"show_text",value:%s}}}\n"""
                     % (
                         predicate,
                         json.dumps(advancement_data["criteria"][criteria_required[0]]["__item__"]),

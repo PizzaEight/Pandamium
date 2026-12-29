@@ -1,0 +1,32 @@
+{
+	"parent": "pandamium:detect/root",
+	"criteria": {
+		"consume_mini_apple_pie": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:player_head",
+					"predicates": {
+						"minecraft:custom_data": {
+							"pandamium": {
+								"id": "mini_block",
+								"mini_block": {
+									"item": "pumpkin_pie",
+									"type": "apple_pie"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"consume_mini_apple_pie"
+		]
+	],
+	"rewards": {
+		"function": "pandamium:detect/consume_mini_apple_pie/main"
+	}
+}

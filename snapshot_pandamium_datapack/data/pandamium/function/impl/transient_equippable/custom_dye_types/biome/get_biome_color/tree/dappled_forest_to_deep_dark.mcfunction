@@ -1,0 +1,2 @@
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:dappled_forest","minecraft:dark_forest"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/dappled_forest_to_dark_forest
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:deep_cold_ocean","minecraft:deep_dark"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/deep_cold_ocean_to_deep_dark

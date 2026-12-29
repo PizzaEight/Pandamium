@@ -20,4 +20,6 @@ execute store result storage pandamium:local functions."pandamium:impl/font/*".r
 execute store result storage pandamium:local functions."pandamium:impl/font/*".green int 1 run scoreboard players operation <green> variable += <brightness_offset> variable
 execute store result storage pandamium:local functions."pandamium:impl/font/*".blue int 1 run scoreboard players operation <blue> variable += <brightness_offset> variable
 function pandamium:impl/font/custom_styles/gradient/get_color/main with storage pandamium:local functions."pandamium:impl/font/*"
+execute if score @s font.color_target matches 1 run function pandamium:impl/font/apply_style/shadow/compose_rgb
+execute if score @s font.color_target matches 1 run return run function pandamium:impl/font/apply_style/shadow/set {ns:"pandamium:text",path:"result.shadow_color"}
 data modify storage pandamium:text result.color set from storage pandamium:local functions."pandamium:impl/font/*".color

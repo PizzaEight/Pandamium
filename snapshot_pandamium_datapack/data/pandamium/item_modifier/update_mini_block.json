@@ -1,0 +1,562 @@
+{
+	"type": "minecraft:sequence",
+	"functions": [
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"ender_eye\",type:\"ender_eye\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+							"fallback": "Mini %s",
+							"translate": "pandamium.mini_block_template",
+							"with": [
+								{
+									"bold": true,
+									"fallback": "Horizontal Eye of Ender",
+									"translate": "pandamium.mini_block.ender_eye.ender_eye_horizontal"
+								}
+							]
+						},
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzRiZTY3YWVkZWRlMzE2ZTVmMDBhN2FkM2ZiZTMwYTgxY2VmNjdkNGRmN2NlZDEzMGZiZTAyYmUwMTU0OGJjZSJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"ender_eye_horizontal\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"jukebox\",type:\"jukebox\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWNhNGUzMzY3ZjU0YjNmNGZhNjIwNjRkY2MwZDRhMDg4NmI3ODE3NGNjMDc4NmI0NzRmZmJjMTVjYmUzMWVmOSJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"heavy_core\",type:\"heavy_core_rotated_forward\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+							"fallback": "Mini %s",
+							"translate": "pandamium.mini_block_template",
+							"with": [
+								{
+									"bold": true,
+									"fallback": "Horizontal Heavy Core",
+									"translate": "pandamium.mini_block.heavy_core.heavy_core_horizontal"
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"heavy_core_horizontal\",version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"glass_bottle\",type:\"glass_bottle\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzE3YmIzNDQ0N2QxM2ExZjE2MWFlMTE4MTg4MjNmZmZlODc3MThjZGQzNGI0ZTRhZDc2YTIyYzRhM2YxMTA4NiJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"potion\",type:\"water_bottle\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA4ZTQxNWIwZDEzYThjZmMyMTA2NDBkYjliYjhkYzZhODUyYjk1ZDEyODdjMGZiZmM1NTBmOTIzZmZlNTQ0MyJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"dragon_breath\",type:\"dragon_breath\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWExNjg1MzY2MTc3YmEyMGU2MDJiMThkNmZkMmViMzBmOGQxOWI0NWYyNGU1YjBkOGQ2ZGI0OTFhZjhkMGI1MCJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"honey_bottle\",type:\"honey_bottle\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzk4MDFmOTcxOTI2MTA3Zjc2MTE3YmI3MTZhZDkxOTAyMmEwNTllMjVhZTk3MWJjNTdmNzM0YzhiYzk5YzAifX19"
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"golden_apple\",type:\"golden_apple\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGUzNGM1MGZkY2E4ZTM2YzFlMDUwYjk2M2YyZTZlMWY3MGU0NjVlNTVjNDQzZjY4OTQ3NDQzNDA5Y2M2YTMzOCJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"enchanted_golden_apple\",type:\"enchanted_golden_apple\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYxMWRhMDhjYTA5ZjQ0MjY4YWYwODgxZTgzNzAzZTVkYjlmYTFhMjcxOTJhM2Y5ZDU1YjhjNzBiN2VjZTc2ZSJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"composter\",type:\"composter\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"text": "Processed Composter"
+					}
+				]
+			}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"composter_processed\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"ender_eye\",type:\"end_portal_frame\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{item:\"end_portal_frame\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{type:\"respawn_anchor\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Respawn Anchor (Charge 4)",
+						"translate": "pandamium.mini_block.respawn_anchor.respawn_anchor_charge_4"
+					}
+				]
+			},
+			"minecraft:profile": {
+				"id": [
+					-1066432250,
+					1284131089,
+					-1674974691,
+					-1122325630
+				],
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDUxNDliMmFkNzRiZDNhODQ2MDk3OTQ3NzIyODAzMmNlZmU3OGU2MWUwZjZjNzkwMDUyMjBhMWRhZWY5NjNiMyJ9fX0="
+					}
+				]
+			}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"respawn_anchor_charge_4\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"experience_bottle\",type:\"experience_bottle\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjlmNTBiYTY2Y2RiYTRjOWEyNDRiNmUxZGQ3YmJhOTUzMDFjMmQ2ZDgxZjkyNGJiYmI3ZjQ5MTc1MjgyZTgwMiJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{version:1}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"piston\",type:\"piston\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Horizontal Piston",
+						"translate": "pandamium.mini_block.piston.piston_horizontal"
+					}
+				]
+			},
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY2OTFkZTlmNTZiMzllNjhlODdmZGFhMTI4YzdjZTcxM2ZkMDA2NGM1Nzg2ODdiNjc5ZWU2YTg0Mzc1MDJlZiJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"piston_horizontal\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"sticky_piston\",type:\"sticky_piston\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Horizontal Sticky Piston",
+						"translate": "pandamium.mini_block.sticky_piston.sticky_piston_horizontal"
+					}
+				]
+			},
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWE2ZmVlNWI2MWVmYzYzYjliNDRmYzMyMjA2N2ZiNjIwZGQ1ZWE5YTdmYjJmODVhMGFhZGVjODAzOGJjMTM3NCJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"sticky_piston_horizontal\",version:0}}}"
+				}
+			]
+		},
+		{
+			"type": "minecraft:filtered",
+			"item_filter": {
+				"predicates": {
+					"minecraft:custom_data": "{pandamium:{mini_block:{item:\"sculk_sensor\",type:\"sculk_sensor\",version:0}}}"
+				}
+			},
+			"on_pass": [
+				{
+					"type": "minecraft:set_components",
+					"components": {
+						"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Active Sculk Sensor",
+						"translate": "pandamium.mini_block.sculk_sensor.sculk_sensor_active"
+					}
+				]
+			},
+						"minecraft:profile": {
+							"id": [
+								-1066432250,
+								1284131089,
+								-1674974691,
+								-1122325630
+							],
+							"properties": [
+								{
+									"name": "textures",
+									"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I5NTJmMTY4NzdlMzBmMTIwYTJlODk0MzhkZDkwMTA2NmRlNDhiYmVjNmVhY2Q1MGM2ZTliYzIyMjc1NTE3MSJ9fX0="
+								}
+							]
+						}
+					}
+				},
+				{
+					"type": "minecraft:set_custom_data",
+					"tag": "{pandamium:{mini_block:{type:\"sculk_sensor_active\",version:0}}}"
+				}
+			]
+		}
+	]
+}

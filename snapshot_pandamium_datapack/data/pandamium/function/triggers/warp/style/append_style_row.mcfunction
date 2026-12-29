@@ -1,0 +1,10 @@
+# Appends the flair-style style-toggle row to the open warp dialog.
+# These toggle on/off on the LAST line added (not staged for the next add).
+# Buttons start neutral and are highlighted gold only when the last line has that style.
+# args: key - the warp_entry list to inspect ("name" or "description").
+data modify storage pandamium:local functions."pandamium:triggers/warp/*".dialog.body append value {type:"minecraft:plain_message",width:400,contents:["",{color:"white",text:"[Bold]",hover_event:{action:"show_text",value:[{text:"Click to apply "},{text:"Bold",bold:true}]},click_event:{action:"run_command",command:"trigger warp set -10"}}," ",{color:"white",text:"[Italic]",hover_event:{action:"show_text",value:[{text:"Click to apply "},{text:"Italic",bold:true}]},click_event:{action:"run_command",command:"trigger warp set -11"}}," ",{color:"white",text:"[Underlined]",hover_event:{action:"show_text",value:[{text:"Click to apply "},{text:"Underlined",bold:true}]},click_event:{action:"run_command",command:"trigger warp set -12"}}," ",{color:red,text:"[Clear]",hover_event:{action:"show_text",value:"Click to clear colors and styles"},click_event:{action:"run_command",command:"trigger warp set -9"}}]}
+data remove storage pandamium:temp warp_last_line
+$data modify storage pandamium:temp warp_last_line set from storage pandamium:temp warp_entry.$(key)[-1][0]
+execute if data storage pandamium:temp warp_last_line{bold:1b} run data modify storage pandamium:local functions."pandamium:triggers/warp/*".dialog.body[-1].contents[1] merge value {color:"gold",bold:true}
+execute if data storage pandamium:temp warp_last_line{italic:1b} run data modify storage pandamium:local functions."pandamium:triggers/warp/*".dialog.body[-1].contents[3] merge value {color:"gold",italic:true}
+execute if data storage pandamium:temp warp_last_line{underlined:1b} run data modify storage pandamium:local functions."pandamium:triggers/warp/*".dialog.body[-1].contents[5] merge value {color:"gold",underlined:true}

@@ -44,14 +44,14 @@
 	"pause": false,
 	"after_action": "none",
 	"exit_action": {
-						"label": {
-							"translate": "gui.done"
-						},
-						"action": {
-							"type": "minecraft:run_command",
-							"command": "/trigger help set -1000"
-						}
-					},
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set -1000"
+		}
+	},
 	"columns": 2,
 	"actions": [
 		{
@@ -60,8 +60,8 @@
 				"text": "See how close you are to completing certain advancements"
 			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help.advancements"
+				"type": "run_command",
+				"command": "/trigger help.advancements set -61"
 			}
 		},
 		{
@@ -72,20 +72,20 @@
 				"text": "View general information about Pandamium"
 			},
 			"action": {
-							"type": "minecraft:show_dialog",
-							"dialog": "pandamium:help"
-						}
+				"type": "run_command",
+				"command": "/trigger help set -2001"
+			}
 		},
 		{
 			"label": {
-				"text": "Choose Flair"
+				"text": "Supporter Features..."
 			},
 			"tooltip": {
-				"text": "Choose a flair to display next to your name"
+				"text": "Features available to Supporters"
 			},
 			"action": {
-				"type": "run_command",
-				"command": "/trigger flair set 1"
+				"type": "minecraft:show_dialog",
+				"dialog": "pandamium:supporter_features"
 			}
 		},
 		{
@@ -94,28 +94,8 @@
 				"text": "Configure your Pandamium preferences and settings"
 			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger options"
-			}
-		},
-		{
-			"label": "Teleport to Friends",
-			"tooltip": {
-				"text": "Request to teleport to another player"
-			},
-			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger tpa"
-			}
-		},
-		{
-			"label": "Homes",
-			"tooltip": {
-				"text": "Save, manage and teleport to your saved homes"
-			},
-			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger homes"
+				"type": "run_command",
+				"command": "/trigger options set -100011"
 			}
 		},
 		{
@@ -124,62 +104,28 @@
 				"text": "Teleport to one of the server's public warp locations"
 			},
 			"action": {
-				"type": "minecraft:show_dialog",
-				"dialog": {
-					"type": "minecraft:multi_action",
-					"title": "Warps",
-					"exit_action": {
-						"label": {
-							"translate": "gui.done"
-						},
-						"action": {
-							"type": "minecraft:show_dialog",
-							"dialog": "pandamium:options"
-						}
-					},
-					"actions": [
-						{
-							"label": "Spawn",
-							"tooltip": {
-								"text": "Teleport to the main server spawn"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 1"
-							}
-						},
-						{
-							"label": "The Nether",
-							"tooltip": {
-								"text": "Teleport to the Nether spawn"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 2"
-							}
-						},
-						{
-							"label": "The End",
-							"tooltip": {
-								"text": "Teleport to the End"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 3"
-							}
-						},
-						{
-							"label": "Enderman Farm",
-							"tooltip": {
-								"text": "Teleport to the server's Enderman XP farm"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger enderman_farm"
-							}
-						}
-					]
-				}
+				"type": "run_command",
+				"command": "/trigger warps set -61"
+			}
+		},
+		{
+			"label": "Homes",
+			"tooltip": {
+				"text": "Save, manage and teleport to your saved homes"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger homes set -103"
+			}
+		},
+		{
+			"label": "Teleport to Friends",
+			"tooltip": {
+				"text": "Request to teleport to another player"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger tpa set -105"
 			}
 		},
 		{
@@ -191,17 +137,17 @@
 			},
 			"action": {
 				"type": "run_command",
-				"command": "/trigger parkour"
+				"command": "/trigger parkour set -106"
 			}
 		},
-				{
+		{
 			"label": "Voting",
 			"tooltip": {
 				"text": "View the server's voting options"
 			},
 			"action": {
 				"type": "run_command",
-				"command": "trigger vote"
+				"command": "/trigger vote set -61"
 			}
 		},
 		{
@@ -211,17 +157,17 @@
 			},
 			"action": {
 				"type": "run_command",
-				"command": "trigger rewards_shop"
+				"command": "/trigger rewards_shop set 1000101"
 			}
 		},
-								{
-			"label": "World Info",
+		{
+			"label": "Mail",
 			"tooltip": {
-				"text": "View information about the world"
+				"text": "Send and receive mail from other players"
 			},
 			"action": {
 				"type": "run_command",
-				"command": "trigger options set -100005"
+				"command": "/trigger mail set -61"
 			}
 		},
 		{
@@ -231,7 +177,7 @@
 			},
 			"action": {
 				"type": "run_command",
-				"command": "trigger options set -100006"
+				"command": "/trigger options set -100006"
 			}
 		},
 		{
@@ -256,8 +202,8 @@
 				"text": "Read the latest news and updates about Minecraft snapshots"
 			},
 			"action": {
-				"type": "minecraft:show_dialog",
-				"dialog": "pandamium:new_snapshot_news"
+				"type": "run_command",
+				"command": "/trigger help set -3001"
 			}
 		},
 		{
@@ -270,7 +216,7 @@
 			},
 			"action": {
 				"type": "minecraft:open_url",
-				"url": "https://www.pandamium.com/"
+				"url": "https://www.pandamium.net/"
 			}
 		},
 		{

@@ -25,7 +25,8 @@ tellraw @s [\
         {text:"[Send Mail]",color:"blue",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"blue"},{text:"Send Mail",bold:true}," page"]},click_event:{action:"run_command",command:"trigger mail set 1000003"}},\
     "\n ",\
         {text:"[View News Feed]",color:"#00AA7F",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"#00AA7F"},{text:"News Feed",bold:true}," page"]},click_event:{action:"run_command",command:"trigger mail set 1000007"}},\
-]
+    " "\
+        ]
 execute if predicate pandamium:player/min_staff_perms/senior_moderator if score @s send_extra_debug_info matches 2.. run tellraw @s [" ",{text:"[View Server Outbox]",color:"#FF0000",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"#FF0000"},{text:"Server Outbox",bold:true}," page"]},click_event:{action:"run_command",command:"trigger mail set 1000004"}}]
 execute if predicate pandamium:player/min_staff_perms/helper store result score <unread_staff_mails> variable if data storage pandamium.db.mail:data staff_inbox[{unread:1b}]
 execute if predicate pandamium:player/min_staff_perms/helper run data modify storage pandamium:temp unread_mails_notifier set value ""

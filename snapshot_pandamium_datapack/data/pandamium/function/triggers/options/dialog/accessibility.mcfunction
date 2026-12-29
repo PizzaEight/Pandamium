@@ -1,123 +1,25 @@
-data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog set value \
-{\
-    type: "minecraft:confirmation",\
-    title: "Pandamium Accessibility Settings",\
-    external_title: "Accessibility...",\
-    inputs: [\
-        {\
-            type: "minecraft:single_option",\
-            key: "pronouns_type",\
-            label: "Preferred Pronouns",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: "Unspecified"\
-                },\
-                {\
-                    id: "1",\
-                    display: "He/Him"\
-                },\
-                {\
-                    id: "2",\
-                    display: "She/Her"\
-                },\
-                {\
-                    id: "3",\
-                    display: "They/Them"\
-                }\
-            ]\
-        },\
-        {\
-            type: "minecraft:single_option",\
-            key: "secondary_pronouns_type",\
-            label: "Secondary Pronouns",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: "None"\
-                },\
-                {\
-                    id: "1",\
-                    display: "He/Him"\
-                },\
-                {\
-                    id: "2",\
-                    display: "She/Her"\
-                },\
-                {\
-                    id: "3",\
-                    display: "They/Them"\
-                }\
-            ]\
-        },\
-        {\
-            type: "minecraft:single_option",\
-            key: "disable_dynamic_tpa_triggers",\
-            label: "Dynamic TPA Triggers",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: {translate:"options.on"}\
-                },\
-                {\
-                    id: "1",\
-                    display: {translate:"options.off"}\
-                }\
-            ]\
-        },\
-        {\
-            type: "minecraft:single_option",\
-            key: "disable_dynamic_home_triggers",\
-            label: "Dynamic Home Triggers",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: {translate:"options.on"}\
-                },\
-                {\
-                    id: "1",\
-                    display: {translate:"options.off"}\
-                }\
-            ]\
-        },\
-        {\
-            type: "minecraft:single_option",\
-            key: "enable_dynamic_mail_triggers",\
-            label: "Dynamic Mail Triggers",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: {translate:"options.off"}\
-                },\
-                {\
-                    id: "1",\
-                    display: {translate:"options.on"}\
-                }\
-            ]\
-        }\
-    ],\
-    yes: {\
-        label: "Ignore Changes",\
-         action: {\
-            type: "run_command",\
-            command: "/trigger options"\
-        }\
-    },\
-    no: {\
-        label: "Apply Changes",\
-        action: {\
-            type: "dynamic/run_command",\
-            template: "trigger options set -1000$(enable_dynamic_mail_triggers)$(disable_dynamic_home_triggers)$(disable_dynamic_tpa_triggers)$(secondary_pronouns_type)$(pronouns_type)2"\
-        }\
-    }\
-}
-execute if score @s optn.disable_dynamic_triggers.tpa_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_dynamic_tpa_triggers"}].options[1].initial set value 1b
-execute if score @s optn.disable_dynamic_triggers.home_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_dynamic_home_triggers"}].options[1].initial set value 1b
-execute if score @s optn.enable_dynamic_triggers.mail_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"enable_dynamic_mail_triggers"}].options[1].initial set value 1b
-execute if score @s pronouns_type matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"pronouns_type"}].options[1].initial set value 1b
-execute if score @s pronouns_type matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"pronouns_type"}].options[2].initial set value 1b
-execute if score @s pronouns_type matches 3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"pronouns_type"}].options[3].initial set value 1b
-execute if score @s secondary_pronouns_type matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"secondary_pronouns_type"}].options[1].initial set value 1b
-execute if score @s secondary_pronouns_type matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"secondary_pronouns_type"}].options[2].initial set value 1b
-execute if score @s secondary_pronouns_type matches 3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"secondary_pronouns_type"}].options[3].initial set value 1b
+#> Builds the Accessibility options dialog. Each action applies immediately and rebuilds this dialog.
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog set value {type:"minecraft:multi_action",title:"Pandamium Accessibility Settings",external_title:"Accessibility...",body:[],pause:false,after_action:"none",columns:1,actions:[],exit_action:{label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger options set -100010"}}}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Preferred Pronouns: ",color:"aqua"}],tooltip:[{text:"• Unspecified (Default)\n• He/Him\n• She/Her\n• They/Them",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100201"}}
+execute unless score @s pronouns_type matches 1..3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"Unspecified",color:"yellow",bold:true}
+execute if score @s pronouns_type matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"He/Him",color:"yellow",bold:true}
+execute if score @s pronouns_type matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"She/Her",color:"yellow",bold:true}
+execute if score @s pronouns_type matches 3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"They/Them",color:"yellow",bold:true}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Secondary Pronouns: ",color:"aqua"}],tooltip:[{text:"Set your secondary pronouns.\n• None (Default)\n• He/Him\n• She/Her\n• They/Them",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100202"}}
+execute unless score @s secondary_pronouns_type matches 1..3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"None",color:"yellow",bold:true}
+execute if score @s secondary_pronouns_type matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"He/Him",color:"yellow",bold:true}
+execute if score @s secondary_pronouns_type matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"She/Her",color:"yellow",bold:true}
+execute if score @s secondary_pronouns_type matches 3 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {text:"They/Them",color:"yellow",bold:true}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Dynamic TPA Triggers: ",color:"aqua"}],tooltip:[{text:"If On, you will be able to use shortcut triggers such as /trigger tpa.USERNAME to teleport to other players.\nIf Off, you can only use /trigger tpa set <player id>.\n• On (Default)\n• Off",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100203"}}
+execute unless score @s optn.disable_dynamic_triggers.tpa_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.on",color:"yellow",bold:true}
+execute if score @s optn.disable_dynamic_triggers.tpa_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.off",color:"yellow",bold:true}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Dynamic Home Triggers: ",color:"aqua"}],tooltip:[{text:"If On, you will be able to use shortcut triggers such as /trigger home.My_Named_Home to teleport to your homes.\nIf Off, you can only use /trigger home set <home slot>.\n• On (Default)\n• Off",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100204"}}
+execute unless score @s optn.disable_dynamic_triggers.home_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.on",color:"yellow",bold:true}
+execute if score @s optn.disable_dynamic_triggers.home_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.off",color:"yellow",bold:true}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Dynamic Mail Triggers: ",color:"aqua"}],tooltip:[{text:"If On, you will be able to use shortcut triggers such as /trigger mail.USERNAME to send mail to other players.\nIf Off, you can only use /trigger mail set <player id>.\n• Off (Default)\n• On",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100205"}}
+execute unless score @s optn.enable_dynamic_triggers.mail_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.off",color:"yellow",bold:true}
+execute if score @s optn.enable_dynamic_triggers.mail_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.on",color:"yellow",bold:true}
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions append value {width: 200,label:[{text:"Dynamic Warp Triggers: ",color:"aqua"}],tooltip:[{text:"If On, you will be able to use shortcut triggers such as /trigger warp.Named_Warp to teleport to warps of players who trusted you.\nIf Off, you can only use /trigger warp set <warp code>.\n• On (Default)\n• Off",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100206"}}
+execute unless score @s optn.disable_dynamic_triggers.warp_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.on",color:"yellow",bold:true}
+execute if score @s optn.disable_dynamic_triggers.warp_names matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[-1].label append value {translate:"options.off",color:"yellow",bold:true}
 function pandamium:triggers/options/dialog/show with storage pandamium:local functions."pandamium:triggers/options/*"

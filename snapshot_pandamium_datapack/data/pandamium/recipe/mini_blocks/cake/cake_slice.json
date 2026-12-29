@@ -8,9 +8,12 @@
 		"count": 2,
 		"components": {
 			"minecraft:consumable": {
+				"animation": "eat",
+				"has_consume_particles": false,
+				"sound": "minecraft:entity.generic.eat",
 				"consume_seconds": 2.0
 			},
-			"minecraft:custom_data": "{pandamium:{id:'mini_block',mini_block:{item:'cake',type:'cake_slice',version:0},version:1}}",
+			"minecraft:custom_data": "{pandamium:{id:'mini_block',consumable:1,mini_block:{item:'cake',type:'cake_slice',version:0},version:1}}",
 			"minecraft:food": {
 				"nutrition": 6,
 				"saturation": 1.2

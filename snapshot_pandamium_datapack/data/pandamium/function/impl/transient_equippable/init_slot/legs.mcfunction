@@ -3,6 +3,7 @@ data modify storage pandamium:local functions."pandamium:impl/transient_equippab
 execute unless items block 5 0 0 contents *[dyed_color] run item modify block 5 0 0 contents {type:"minecraft:toggle_tooltips",toggles:{"minecraft:dyed_color":false}}
 item modify block 5 0 0 contents [{type:"minecraft:set_custom_data",tag:{pandamium:{transient_equippable:{}}}},{type:"minecraft:set_components",components:{"!minecraft:dyed_color":{},"minecraft:container":[]}},{type:"minecraft:toggle_tooltips",toggles:{"minecraft:container":false}}]
 data modify block 5 0 0 item.components.minecraft:container[{slot:0}].item set from storage pandamium:local functions."pandamium:impl/transient_equippable/init_slot/*".item
+execute if items block 5 0 0 contents leather_leggings[equippable,!equippable={equip_sound:"minecraft:item.armor.equip_leather",asset_id:"minecraft:leather",slot:"legs"}] run item modify block 5 0 0 contents {type:"minecraft:set_components",components:{"minecraft:equippable":{dispensable:false,asset_id:"minecraft:leather",slot:"legs"}}}
 execute if items block 5 0 0 contents leather_leggings[!equippable|equippable={equip_sound:"minecraft:item.armor.equip_leather",asset_id:"minecraft:leather",slot:"legs"}] run item modify block 5 0 0 contents {type:"minecraft:set_components",components:{"minecraft:equippable":{dispensable:false,asset_id:"minecraft:leather",slot:"legs"}}}
 item replace entity @s armor.legs from block 5 0 0 contents
 scoreboard players add @s transient_equippable.items_equipped 1

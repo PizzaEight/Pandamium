@@ -21,7 +21,7 @@ execute store result score <indirect_readers> variable if data storage pandamium
 execute store result score <other_readers> variable run scoreboard players operation <readers> variable += <indirect_readers> variable
 execute if score <read> variable matches 1 run scoreboard players remove <other_readers> variable 1
 data modify storage pandamium:temp entry_info.read_status_colour set value {text:"",color:"white"}
-execute if score <self> variable matches 1 if score <read> variable matches 1 run data modify storage pandamium:temp entry_info.read_status_colour set value {text:"",color:"gray"}
+execute if score <self> variable matches 1 if score <read> variable matches 1 unless predicate pandamium:mail_list_type/inbox run data modify storage pandamium:temp entry_info.read_status_colour set value {text:"",color:"gray"}
 execute if score <self> variable matches 0 if score <readers> variable matches 1.. run data modify storage pandamium:temp entry_info.read_status_colour set value {text:"",color:"gray"}
 function pandamium:utils/get/display_name/from_id with storage pandamium:temp entry_info.sender
 data modify storage pandamium:temp entry_info.sender.display_name set from storage pandamium:temp display_name

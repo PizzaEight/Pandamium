@@ -14,50 +14,50 @@
 		{
 			"label": "Getting Started",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 2"
+				"type": "run_command",
+				"command": "/trigger help set 2"
 			}
 		},
 		{
 			"label": "FAQ",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 3"
+				"type": "run_command",
+				"command": "/trigger help set 3"
 			}
 		},
 		{
 			"label": "Rules",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 4"
+				"type": "run_command",
+				"command": "/trigger help set 4"
 			}
 		},
 		{
 			"label": "Commands",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 5"
+				"type": "run_command",
+				"command": "/trigger help set 5"
 			}
 		},
 		{
 			"label": "Ranks",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 6"
+				"type": "run_command",
+				"command": "/trigger help set 6"
 			}
 		},
 		{
 			"label": "Voting & Rewards",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 7"
+				"type": "run_command",
+				"command": "/trigger help set 7"
 			}
 		},
 		{
 			"label": "Custom Features",
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 8"
+				"type": "run_command",
+				"command": "/trigger help set 8"
 			}
 		},
 		{
@@ -68,41 +68,53 @@
 			}
 		},
 		{
-			"label": {"color":"aqua","text": "Supporting Us"},
+			"label": {
+				"color": "aqua",
+				"text": "Supporting Us"
+			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 25"
+				"type": "run_command",
+				"command": "/trigger help set 25"
 			}
 		},
 		{
-			"label": {"color":"aqua","text": "Contacting Us"},
+			"label": {
+				"color": "aqua",
+				"text": "Contacting Us"
+			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger help set 9"
+				"type": "run_command",
+				"command": "/trigger help set 9"
 			}
 		},
 		{
-      "label": {"color":"dark_aqua","text": "Visit Our Website"},
-      "action": {
-        "type": "minecraft:open_url",
-        "url": "https://www.pandamium.com/"
-      }
-    },
-	{
-      "label": {"color":"dark_aqua","text": "Join Our Discord"},
-      "action": {
-        "type": "minecraft:open_url",
-        "url": "http://discord.pandamium.eu/"
-      }
-    }
+			"label": {
+				"color": "dark_aqua",
+				"text": "Visit Our Website"
+			},
+			"action": {
+				"type": "minecraft:open_url",
+				"url": "https://www.pandamium.com/"
+			}
+		},
+		{
+			"label": {
+				"color": "dark_aqua",
+				"text": "Join Our Discord"
+			},
+			"action": {
+				"type": "minecraft:open_url",
+				"url": "http://discord.pandamium.eu/"
+			}
+		}
 	],
 	"exit_action": {
-						"label": {
-							"translate": "gui.done"
-						},
-						"action": {
-							"type": "minecraft:run_command",
-							"command": "/trigger help set -1000"
-						}
-					}
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set -1000"
+		}
+	}
 }

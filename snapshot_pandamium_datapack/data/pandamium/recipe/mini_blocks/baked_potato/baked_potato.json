@@ -1,0 +1,47 @@
+{
+	"type": "minecraft:stonecutting",
+	"category": "building",
+	"group": "mini_blocks",
+	"ingredient": "minecraft:baked_potato",
+	"result": {
+		"id": "minecraft:player_head",
+		"components": {
+			"minecraft:consumable": {
+				"animation": "eat",
+				"has_consume_particles": false,
+				"sound": "minecraft:entity.generic.eat"
+			},
+			"minecraft:custom_data": "{pandamium:{id:'mini_block',consumable:1,mini_block:{item:'baked_potato',type:'baked_potato',version:0},version:1}}",
+			"minecraft:food": {
+				"nutrition": 5,
+				"saturation": 6.0
+			},
+			"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Baked Potato",
+						"translate": "item.minecraft.baked_potato"
+					}
+				]
+			},
+			"minecraft:profile": {
+				"id": [
+					-1066432250,
+					1284131089,
+					-1674974691,
+					-1122325630
+				],
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDczZGUwYjBlZTViOWM2MWFhZWM3NjNhZTU0OGVjOTkyZDIwZDM0NWE5NzRlZWJjMjI2OWQ1MGZhZmRjM2QxYSJ9fX0="
+					}
+				]
+			},
+			"minecraft:rarity": "common"
+		}
+	}
+}

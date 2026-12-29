@@ -21,7 +21,8 @@ scoreboard players enable @a help
 execute as @a[scores={news=-2147483648..}] unless score @s news matches 0 run scoreboard players set @s mail 1000007
 scoreboard players set @a[scores={news=-2147483648..}] news 0
 scoreboard players enable @a news
-execute as @a[scores={dye.toggle=-2147483648..}] unless score @s dye.toggle matches 0 run scoreboard players set @s dye -3
+execute as @a[scores={dye.toggle=-2147483648..}] unless score @s dye.toggle matches 0 run scoreboard players set @s font.dialog_active 0
+execute as @a[scores={dye.toggle=-2147483648..}] unless score @s dye.toggle matches 0 run scoreboard players set @s dye -403
 scoreboard players set @a[scores={dye.toggle=-2147483648..}] dye.toggle 0
 scoreboard players enable @a[scores={custom_dye.type=1..},predicate=pandamium:player/can_enable_custom_dye] dye.toggle
 execute as @a[scores={discord=-2147483648..}] unless score @s discord matches 0 run scoreboard players operation @s contact-pandamium = @s discord
@@ -30,6 +31,13 @@ scoreboard players enable @a discord
 execute as @a[scores={patreon=-2147483648..}] unless score @s patreon matches 0 run scoreboard players operation @s support-pandamium = @s patreon
 scoreboard players set @a patreon 0
 scoreboard players enable @a patreon
+execute as @a[scores={trails=1000}] if predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s font.from_supporter 1
+execute as @a[scores={trails=1000}] if predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s particles.dialog_origin 1
+execute as @a[scores={trails=1000}] if predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s trails 1
+execute as @a[scores={trails=1000}] unless predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s trails 0
+execute as @a[scores={trails=1000}] unless predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s font.from_supporter 0
+execute as @a[scores={trails=1000}] unless predicate pandamium:player/min_gameplay_perms/supporter run scoreboard players set @s particles.dialog_origin 0
+execute as @a[scores={trails=1000}] unless predicate pandamium:player/min_gameplay_perms/supporter run function pandamium:triggers/font_dialog/supporter_notice {title:"Particle Trails",desc:"This command would let you choose trails, banners emotes, and death/hurt effects!"}
 execute as @a[scores={trails=-2147483648..}] unless score @s trails matches 0 run scoreboard players operation @s particles = @s trails
 scoreboard players set @a trails 0
 scoreboard players enable @a trails
@@ -55,6 +63,10 @@ execute as @a[scores={support-pandamium=1..}] at @s run function pandamium:trigg
 execute as @a[scores={support-pandamium=..-1}] at @s run function pandamium:triggers/support-pandamium/main
 execute as @a[scores={options=1..}] at @s run function pandamium:triggers/options/main
 execute as @a[scores={options=..-1}] at @s run function pandamium:triggers/options/main
+execute as @a[scores={warp=1..}] at @s run function pandamium:triggers/warp/main
+execute as @a[scores={warp=..-1}] at @s run function pandamium:triggers/warp/main
+execute as @a[scores={warps=1..}] at @s run function pandamium:triggers/warps/main
+execute as @a[scores={warps=..-1}] at @s run function pandamium:triggers/warps/main
 execute as @a[scores={clear_inventory=1..}] at @s run function pandamium:triggers/clear_inventory/main
 execute as @a[scores={clear_inventory=..-1}] at @s run function pandamium:triggers/clear_inventory/main
 execute as @a[scores={world_info=1..}] at @s run function pandamium:triggers/world_info/main

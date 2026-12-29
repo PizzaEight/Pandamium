@@ -3,6 +3,7 @@ execute if score <dev_environment> global matches 1 run tellraw @a [{color:"dark
 execute unless score <dev_environment> global matches 1 if score <reload_data_pack> global matches 1 run tellraw @a[predicate=pandamium:player/min_staff_perms/helper] [{color:"dark_gray",text:"[Staff Info]"},{color:"gray",text:" Data pack was updated!"}]
 execute unless score <dev_environment> global matches 1 unless score <reload_data_pack> global matches 1 run tellraw @a[scores={send_extra_debug_info=1..}] [{color:"dark_gray",text:"[Operator Info]"},{color:"gray",text:" Data pack finished reloading!"}]
 scoreboard players set <data_pack_updated> global 0
+execute unless data storage pandamium:global player_warps run data modify storage pandamium:global player_warps set value []
 scoreboard players reset <reload_data_pack> global
 # handle faulty restarts
 scoreboard players reset <stop_server> global
@@ -30,7 +31,7 @@ execute in minecraft:overworld run function pandamium:misc/update_hour_id
 execute unless score <hour> global matches 12..23 run data modify storage pandamium:global meridiem set value "am"
 execute if score <hour> global matches 12..23 run data modify storage pandamium:global meridiem set value "pm"
 # set database entry data versions
-scoreboard players set <db.players.latest_data_version> global 9
+scoreboard players set <db.players.latest_data_version> global 10
 scoreboard players set <db.mail.latest_data_version> global 2
 scoreboard players set <db.entities.latest_data_version> global 1
 # Useful Constants
@@ -61,6 +62,7 @@ scoreboard players set #9 constant 9
 scoreboard players set #10 constant 10
 scoreboard players set #11 constant 11
 scoreboard players set #12 constant 12
+scoreboard players set #1200 constant 1200
 scoreboard players set #15 constant 15
 scoreboard players set #16 constant 16
 scoreboard players set #20 constant 20
@@ -72,6 +74,7 @@ scoreboard players set #48 constant 48
 scoreboard players set #50 constant 50
 scoreboard players set #60 constant 60
 scoreboard players set #75 constant 75
+scoreboard players set #80 constant 80
 scoreboard players set #85 constant 85
 scoreboard players set #90 constant 90
 scoreboard players set #96 constant 96
@@ -92,6 +95,7 @@ scoreboard players set #12288 constant 12288
 scoreboard players set #18000 constant 18000
 scoreboard players set #32768 constant 32768
 scoreboard players set #65536 constant 65536
+scoreboard players set #16777216 constant 16777216
 scoreboard players set #1000000 constant 1000000
 scoreboard players set #4423680 constant 4423680
 scoreboard players set #32140800 constant 32140800
@@ -140,7 +144,10 @@ scoreboard objectives add vote_shop trigger ["vote_shop",{text:" -> rewards_shop
 scoreboard objectives add parkour.warp.Forgotten_Caverns trigger ["parkour.warp.Forgotten_Caverns",{text:" -> parkour",color:"gray"}]
 scoreboard objectives add parkour.warp.Jack_o_Giggle trigger ["parkour.warp.Jack_o_Giggle",{text:" -> parkour",color:"gray"}]
 scoreboard objectives add help.advancements trigger
+scoreboard objectives add help.advancements.dialog_origin dummy
 scoreboard objectives add help trigger
+scoreboard objectives add help.dialog_origin dummy
+scoreboard objectives add snapshot_news.dialog_origin dummy
 scoreboard objectives add news trigger ["news",{text:" -> mail",color:"gray"}]
 scoreboard objectives add dye.toggle trigger ["dye.toggle",{text:" -> dye",color:"gray"}]
 scoreboard objectives add discord trigger ["discord",{text:" -> contact-pandamium",color:"gray"}]
@@ -150,11 +157,38 @@ scoreboard objectives add spawn trigger
 scoreboard objectives add enderman_farm trigger
 scoreboard objectives add respawn trigger
 scoreboard objectives add options trigger
+scoreboard objectives add options.dialog_origin dummy
+scoreboard objectives add warp trigger
+scoreboard objectives add warps trigger
+scoreboard objectives add warps.dialog_origin dummy
+scoreboard objectives add item_font.dialog_origin dummy
+scoreboard objectives add sign_font.dialog_origin dummy
+scoreboard objectives add pose.dialog_origin dummy
+scoreboard objectives add dye.dialog_origin dummy
+scoreboard objectives add particles.dialog_origin dummy
+scoreboard objectives add flair.dialog_origin dummy
+scoreboard objectives add can_create_warp dummy
+scoreboard objectives add optn.disable_dynamic_triggers.warp_names dummy
+scoreboard objectives add warp.style dummy
+scoreboard objectives add warp.bold dummy
+scoreboard objectives add warp.italic dummy
+scoreboard objectives add warp.underlined dummy
+scoreboard objectives add warp.strikethrough dummy
+scoreboard objectives add warp.color dummy
+scoreboard objectives add warp.color_mode dummy
+scoreboard objectives add warp.grad1 dummy
+scoreboard objectives add warp.grad2 dummy
+scoreboard objectives add warp.grad_pick dummy
+scoreboard objectives add warp.index dummy
+scoreboard objectives add warp.mode dummy
 scoreboard objectives add rtp trigger
 scoreboard objectives add sit trigger
 scoreboard objectives add afk trigger
 scoreboard objectives add vote trigger
+scoreboard objectives add vote.dialog_origin dummy
 scoreboard objectives add rewards_shop trigger
+scoreboard objectives add rewards_shop.dialog_origin dummy
+scoreboard objectives add rewards_shop.page dummy
 scoreboard objectives add gift trigger
 scoreboard objectives add playtime trigger
 scoreboard objectives add clear_inventory trigger
@@ -166,17 +200,29 @@ scoreboard objectives add edit_entity trigger
 scoreboard objectives add contact-pandamium trigger
 scoreboard objectives add support-pandamium trigger
 scoreboard objectives add homes trigger
+scoreboard objectives add homes.dialog_origin dummy
 scoreboard objectives add home trigger
 scoreboard objectives add sethome trigger
 scoreboard objectives add delhome trigger
 scoreboard objectives add namehome trigger
+scoreboard objectives add namehome.target dummy
+scoreboard objectives add namehome.mode dummy
+scoreboard objectives add namehome.color dummy
+scoreboard objectives add namehome.color_mode dummy
+scoreboard objectives add namehome.grad1 dummy
+scoreboard objectives add namehome.grad2 dummy
+scoreboard objectives add namehome.grad_pick dummy
 scoreboard objectives add tpa trigger
+scoreboard objectives add tpa.dialog_origin dummy
 scoreboard objectives add parkour trigger
+scoreboard objectives add parkour.dialog_origin dummy
 scoreboard objectives add parkour.quit trigger
 scoreboard objectives add parkour.restart trigger
 scoreboard objectives add particles trigger
 scoreboard objectives add flair trigger
 scoreboard objectives add pose trigger
+scoreboard objectives add as_pose_type dummy
+scoreboard objectives add as_head_pose_type dummy
 scoreboard objectives add frame_visibility trigger
 scoreboard objectives add hat trigger
 scoreboard objectives add item_font trigger
@@ -279,7 +325,23 @@ scoreboard objectives add voting_summary_buffer dummy
 scoreboard objectives add super_secret_trigger_cooldown dummy
 scoreboard objectives add particles_data.trail.type dummy
 scoreboard objectives add particles_data.damage_effect.type dummy
+# Particles dialog page (0 = category picker, 1..16 = one category per page).
+scoreboard objectives add particles.page dummy
 scoreboard objectives add font.gradient.left_colour dummy
+scoreboard objectives add font.dialog_source dummy
+# Font dialog (item_font / sign_font) state objectives.
+# Without these, `scoreboard players set @s font.dialog_active 1` fails and every
+# `if score @s font.dialog_active matches 1` gate silently takes the wrong branch.
+scoreboard objectives add font.dialog_active dummy
+scoreboard objectives add font.dialog_mode dummy
+scoreboard objectives add font.dialog_grad_pick dummy
+# Pose dialog pending-notice flag (set by font_dialog/pose_warning and the lock-confirm dialog
+# so pose/logic skips the immediate dialog rebuild while a notice is on screen).
+scoreboard objectives add font.dialog_confirm_pending dummy
+scoreboard objectives add font.color_target dummy
+scoreboard objectives add font.from_supporter dummy
+scoreboard objectives add item_font.field dummy
+scoreboard objectives add sign_font.field dummy
 scoreboard objectives add hidden dummy
 scoreboard objectives add pre_hide_pos_x dummy
 scoreboard objectives add pre_hide_pos_y dummy
@@ -297,7 +359,16 @@ scoreboard objectives add mail_data.unread_mails dummy
 scoreboard objectives add mail_data.unclaimed_items dummy
 scoreboard objectives add mail_data.drafts dummy
 scoreboard objectives add mail_data.inbox_tab dummy
+scoreboard objectives add mail_data.mail_page dummy
+scoreboard objectives add mail_data.last_list_type dummy
 scoreboard objectives add mail_data.show_messageless dummy
+# Set by triggers/mail/dialog/handle so main.mcfunction knows whether the -1..-14
+# score was consumed by the dialog router or should fall back to chat logic.
+scoreboard objectives add mail_data.dialog_handled dummy
+scoreboard objectives add mail_data.dialog_origin dummy
+scoreboard objectives add mail_data.message_editor_field dummy
+scoreboard objectives add mail_data.message_editor_mail_id dummy
+scoreboard objectives add mail_data.message_editor_mode dummy
 scoreboard objectives add last_player_head_user_id dummy
 scoreboard objectives add tablist_sort_index dummy
 scoreboard objectives add pronouns_type dummy
@@ -459,12 +530,14 @@ scoreboard players set <20_tick_loop> global -1
 # forceload chunks
 scoreboard players set <dummy_blocks_loaded> global 0
 execute in minecraft:overworld run function pandamium:startup/place_dummy_blocks
+execute in minecraft:overworld run function pandamium:startup/help/load_hub_template
+execute in minecraft:overworld run function pandamium:startup/snapshot_news/load_template
 # secondary
 schedule function pandamium:impl/leader_boards/update_online_playtime_leader_board_places 60s
 schedule function pandamium:impl/leader_boards/update_holograms 60s
 execute unless score <disable_auto_messages> global matches 1 run schedule function pandamium:impl/auto_messages_loop 480s
 schedule function pandamium:impl/item_clear/regular/loop 1s
 schedule function pandamium:impl/phantoms/spawn_attempt 120s
-schedule function pandamium:impl/christmas_mobs/spawn_attempt 120s
+schedule function pandamium:impl/christmas_mobs/spawn_attempt 30s
 schedule function pandamium:impl/item_clear/netherrack_only 10s
 schedule function pandamium:impl/custom_entities/custom_entity_types/defused_wither_skull/infinite_motion 3s

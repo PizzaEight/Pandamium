@@ -1,0 +1,3 @@
+# Arguments: trigger_id, idx. Appends the selected line's entries (flattened, colours preserved) to the Current Text row.
+$execute if data storage pandamium:temp $(trigger_id).line_texts[$(idx)][0] run data modify storage pandamium:local functions."pandamium:triggers/$(trigger_id)/*".dialog.body[-1].contents append from storage pandamium:temp $(trigger_id).line_texts[$(idx)][][]
+$execute unless data storage pandamium:temp $(trigger_id).line_texts[$(idx)][0] run data modify storage pandamium:local functions."pandamium:triggers/$(trigger_id)/*".dialog.body[-1].contents append from storage pandamium:temp $(trigger_id).preview_text

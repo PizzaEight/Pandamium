@@ -1,0 +1,9 @@
+# Shows a short plain-message result after deleting or taking from ephemeral mail.
+# Argument: message. The Done action returns to the source mailbox.
+$data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog set value {type:"minecraft:notice",title:"Mail",external_title:"Mail",body:[{type:"minecraft:plain_message",contents:[{text:"$(message)",color:"green"}],width:400}],pause:false,after_action:"none",action:{label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger mail set -51"}}}
+execute if data storage pandamium.db.click_events:io selected.entry.data{return_type:"outbox"} run data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog.action.action.command set value "trigger mail set -52"
+execute if data storage pandamium.db.click_events:io selected.entry.data{return_type:"server_outbox"} run data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog.action.action.command set value "trigger mail set -56"
+execute if data storage pandamium.db.click_events:io selected.entry.data{return_type:"drafts"} run data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog.action.action.command set value "trigger mail set -53"
+execute if data storage pandamium.db.click_events:io selected.entry.data{return_type:"news_feed_inbox"} run data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog.action.action.command set value "trigger mail set -54"
+execute if data storage pandamium.db.click_events:io selected.entry.data{return_type:"staff_inbox"} run data modify storage pandamium:local functions."pandamium:triggers/mail/*".dialog.action.action.command set value "trigger mail set -55"
+function pandamium:utils/show_dialog with storage pandamium:local functions."pandamium:triggers/mail/*"

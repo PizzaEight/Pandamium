@@ -1,6 +1,6 @@
 # arguments: alias, trigger_name, config
 # check if it already exists
-$execute if data storage pandamium.dynamic_triggers:data aliases[{alias:"$(alias)"}] run return fail
+$execute if data storage pandamium.dynamic_triggers:data aliases[{alias:"$(alias)"}] run return 0
 # init
 $data modify storage pandamium:temp alias_entry set value {alias:"$(alias)",trigger_name:"$(trigger_name)",config:$(config),meta:{init:1b},targets:[],post_commands:[]}
 $data modify storage pandamium:temp alias_entry.post_commands append value "scoreboard players reset @a[scores={$(alias)=-2147483648..}] $(alias)"
@@ -9,7 +9,7 @@ $execute unless data storage pandamium:temp alias_entry.config.type run data mod
 data modify storage pandamium:temp alias_entry.config.alias set from storage pandamium:temp alias_entry.alias
 scoreboard players set <valid_config_type> variable 0
 function pandamium:impl/dynamic_triggers/add_alias/get_config_type with storage pandamium:temp alias_entry.config
-execute if score <valid_config_type> variable matches 0 run return fail
+execute if score <valid_config_type> variable matches 0 run return 0
 data remove storage pandamium:temp alias_entry.config.alias
 # create scoreboard objectives
 $scoreboard objectives add $(alias) trigger {text:"$(alias)",extra:[{text:" -> $(trigger_name)",color:"gray"}]}
@@ -23,7 +23,8 @@ execute store result storage pandamium.dynamic_triggers:data macros.post.entries
 data modify storage pandamium.dynamic_triggers:data macros.post.entries[-1].alias set from storage pandamium:temp alias_entry.alias
 data modify storage pandamium.dynamic_triggers:data macros.post.entries[-1].commands set from storage pandamium:temp alias_entry.post_commands
 function pandamium:impl/dynamic_triggers/add_alias/set_post_lines with storage pandamium.dynamic_triggers:data macros.post.entries[-1]
-# update macros.post.upper_bound
+# update macros.post.upper_bound (CEIL to the next multiple of 10, matching remove_alias)
 execute store result score <total_post> variable store result score <offset> variable if data storage pandamium.dynamic_triggers:data macros.post.entries[]
-scoreboard players operation <offset> variable %= #-10 constant
+scoreboard players operation <offset> variable %= #10 constant
+execute if score <offset> variable matches 1.. run scoreboard players operation <offset> variable -= #10 constant
 execute store result storage pandamium.dynamic_triggers:data macros.post.upper_bound int 1 run scoreboard players operation <total_post> variable -= <offset> variable

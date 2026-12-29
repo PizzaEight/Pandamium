@@ -6,8 +6,12 @@
 	"result": {
 		"id": "minecraft:player_head",
 		"components": {
-			"minecraft:consumable": {},
-			"minecraft:custom_data": "{pandamium:{id:'mini_block',mini_block:{item:'cooked_chicken',type:'cooked_chicken',version:0},version:1}}",
+			"minecraft:consumable": {
+				"animation": "eat",
+				"has_consume_particles": false,
+				"sound": "minecraft:entity.generic.eat"
+			},
+			"minecraft:custom_data": "{pandamium:{id:'mini_block',consumable:1,mini_block:{item:'cooked_chicken',type:'cooked_chicken',version:0},version:1}}",
 			"minecraft:food": {
 				"nutrition": 6,
 				"saturation": 7.2000003

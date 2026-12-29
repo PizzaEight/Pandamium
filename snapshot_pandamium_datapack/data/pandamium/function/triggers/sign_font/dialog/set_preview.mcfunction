@@ -1,0 +1,2 @@
+# arguments: preview_index; copies the selected sign line's text for the dialog preview
+$execute if data storage pandamium:temp sign_font.line_texts run data modify storage pandamium:temp sign_font.preview_text set from storage pandamium:temp sign_font.line_texts[$(preview_index)]

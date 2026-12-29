@@ -1,357 +1,327 @@
 {
-    "type": "minecraft:notice",
-    "title": "Commands",
-    "external_title": "Commands",
+	"type": "minecraft:notice",
+	"title": "Commands",
+	"external_title": "Commands",
 	"after_action": "none",
 	"pause": false,
 	"action": {
 		"label": {
-							"translate": "gui.back"
-						},
-						"action": {
-							"type": "minecraft:run_command",
-								"command": "trigger help"
-						}
-	},
-    "body": [
-        {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Ranks:",
-			"bold": true,
-			"color": "gold"
+			"translate": "gui.done"
 		},
-      "width": 500
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help"
+		}
 	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
+	"body": [
 		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-			{
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"To rank up you must play on the server for a certain amount of hours\n and vote for the same amount of times",
-			"color": "white"
-		},
-        "width":500
-	},
-	{
-		"type": "minecraft:plain_message",
-		"contents": [
-		{
-			"text":"You start as a ",
-			"color": "gray"
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Ranks:",
+				"bold": true,
+				"color": "gold"
+			},
+			"width": 500
 		},
 		{
-			"text":"guest",
-			"color": "dark_gray",
-			"bold": true
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
 		},
 		{
-			"text":" with 2 homes and can rank up to get more",
-			"color": "gray"
-		}
-	],
-		
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"\nGuest",
-			"bold": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: none!",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-     {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Perks: 2 Homes",
-			"italic": false,
-			"color": "white"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Player",
-			"bold": true,
-			"color": "green"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: • 5 Hours • 5 Votes",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Perks: 3 Homes",
-			"italic": false,
-			"color": "white"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Member",
-			"bold": true,
-			"color": "dark_green"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: • 25 Hours • 25 Votes",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Perks: 5 Homes",
-			"italic": false,
-			"color": "white"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Elder",
-			"bold": true,
-			"color": "aqua"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: • 125 Hours • 125 Votes",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": [
-		{
-			"text":"Perks: 10 Homes\n\n",
-			"italic": false,
-			"color": "white"
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "To rank up you must play on the server for a certain amount of hours\n and vote for the same amount of times",
+				"color": "white"
+			},
+			"width": 500
 		},
 		{
-			"text":"The option to toggle chat reminders off",
-			"italic": false,
-			"color": "white"
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "You start as a ",
+					"color": "gray"
+				},
+				{
+					"text": "guest",
+					"color": "dark_gray",
+					"bold": true
+				},
+				{
+					"text": " with 2 homes and can rank up to get more",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "\nGuest",
+				"bold": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: none!",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Perks: 2 Homes",
+				"italic": false,
+				"color": "white"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Player",
+				"bold": true,
+				"color": "green"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: \u2022 5 Hours \u2022 5 Votes",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Perks: 3 Homes",
+				"italic": false,
+				"color": "white"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Member",
+				"bold": true,
+				"color": "dark_green"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: \u2022 25 Hours \u2022 25 Votes",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Perks: 5 Homes",
+				"italic": false,
+				"color": "white"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Elder",
+				"bold": true,
+				"color": "aqua"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: \u2022 125 Hours \u2022 125 Votes",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "Perks: 10 Homes\n\n",
+					"italic": false,
+					"color": "white"
+				},
+				{
+					"text": "The option to toggle chat reminders off",
+					"italic": false,
+					"color": "white"
+				}
+			]
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Veteran",
+				"bold": true,
+				"color": "dark_aqua"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: \u2022 500 Hours \u2022 500 Votes",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "Perks: 15 Homes\n",
+					"italic": false,
+					"color": "white"
+				},
+				{
+					"text": "\nCan request to be put at spawn through a mannequin and a custom banner",
+					"italic": false,
+					"color": "white"
+				}
+			]
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Elite",
+				"bold": true,
+				"color": "blue"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: \u2022 2500 Hours \u2022 2500 Votes",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Perks: 20 Homes",
+				"italic": false,
+				"color": "white"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Supporter",
+				"bold": true,
+				"color": "dark_purple"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Requirements: Patreon Subscriber",
+				"italic": true,
+				"color": "gray"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Perks: 25 Homes + Supporter Commands + Ability to create Warps",
+				"italic": false,
+				"color": "white"
+			}
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Support us on Patreon by Clicking Here",
+				"color": "light_purple",
+				"bold": true,
+				"click_event": {
+					"action": "open_url",
+					"url": "https://www.patreon.com/Pandamium"
+				},
+				"hover_event": {
+					"action": "show_text",
+					"value": {
+						"text": "Click to visit our Patreon page"
+					}
+				}
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                               ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
 		}
 	]
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Veteran",
-			"bold": true,
-			"color": "dark_aqua"
-		}
-	},
-     {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: • 500 Hours • 500 Votes",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": [
-		{
-			"text":"Perks: 15 Homes\n",
-			"italic": false,
-			"color": "white"
-		},
-		{
-			"text":"\nCan request to be put at spawn through a mannequin and a custom banner",
-			"italic": false,
-			"color": "white"
-		}
-	]
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Elite",
-			"bold": true,
-			"color": "blue"
-		}
-	},
-     {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: • 2500 Hours • 2500 Votes",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Perks: 20 Homes",
-			"italic": false,
-			"color": "white"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Supporter",
-			"bold": true,
-			"color": "dark_purple"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Requirements: Patreon Subscriber",
-			"italic": true,
-			"color": "gray"
-		}
-	},
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"Perks: 25 Homes + Supporter Commands",
-			"italic": false,
-			"color": "white"
-		}
-	},
-	{
-      "type": "minecraft:plain_message",
-      "contents": {
-        "text": "Support us on Patreon by Clicking Here",
-        "color": "light_purple",
-        "bold": true,
-        "click_event": {
-          "action": "open_url",
-          "url": "https://www.patreon.com/Pandamium"
-        },
-        "hover_event": {
-          "action": "show_text",
-          "value": {
-            "text": "Click to visit our Patreon page"
-          }
-        }
-      },
-      "width": 500
-    },
-    {
-		"type": "minecraft:plain_message",
-		"contents": 
-		{
-			"text":"                                               ",
-			"underlined": true,
-			"color": "white"
-		},
-        "width":500
-	}
-]
 }

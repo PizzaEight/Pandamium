@@ -88,6 +88,13 @@ $execute if score <target_is_online> variable matches 0 run tellraw @s [{text:" 
         {text:"[Take]",color:"dark_blue",hover_event:{action:"show_text",value:[{text:"Click to move ",color:"blue"},{storage:"pandamium:temp",nbt:"target",interpret:true},"'s ",{text:"inventory & ender chest",bold:true}," to the staff world",{text:"\n\nTheir items will be taken when\nthey next join the server.",color:"dark_gray"}]},click_event:{action:"run_command",command:"trigger player_info set -10$(id_with_leading_zeroes)"}},\
 ]
 # homes
+execute store result score <warp.target_id> variable run data get storage pandamium:temp arguments.id
+# compute encoded warp-menu click score: 17000000 + owner id (must be set BEFORE calling the macro function,
+# because macro arguments are bound at invocation time, like homes' user_and_home_id)
+scoreboard players set <warp.encoded> variable 17000000
+scoreboard players operation <warp.encoded> variable += <warp.target_id> variable
+execute store result storage pandamium:temp arguments.encoded_menu int 1 run scoreboard players get <warp.encoded> variable
+function pandamium:triggers/player_info/print_inspection_menu/warp with storage pandamium:temp arguments
 data modify storage pandamium:local functions."pandamium:triggers/player_info/print_inspection_menu/*".homes set value []
 data modify storage pandamium:local functions."pandamium:triggers/player_info/print_inspection_menu/*".homes[{slot:1}] merge from storage pandamium.db.players:io selected.entry.data.homes.1
 data modify storage pandamium:local functions."pandamium:triggers/player_info/print_inspection_menu/*".homes[{slot:2}] merge from storage pandamium.db.players:io selected.entry.data.homes.2

@@ -8,8 +8,8 @@
 		"components": {
 			"minecraft:custom_data": "{pandamium:{id:'mini_block',mini_block:{item:'sea_lantern',type:'sea_lantern',version:0},version:1}}",
 			"minecraft:item_name": {
-				"fallback": "Mini %s",
-				"translate": "pandamium.mini_block_template",
+				"fallback": "Chonky %s",
+				"translate": "pandamium.mini_block_template.chonky",
 				"with": [
 					{
 						"bold": true,

@@ -5,7 +5,7 @@ data modify storage pandamium:dictionary font.menu.custom_styles.rainbow.button 
 data modify storage pandamium:dictionary font.menu.custom_styles.rainbow.hover_event set value [{color:"#FF0000",text:"C"},{color:"#FF1F00",text:"l"},{color:"#FF4F00",text:"i"},{color:"#FF6F00",text:"c"},{color:"#FF9F00",text:"k"},{color:"#FFBF00",text:" "},{color:"#FFEF00",text:"t"},{color:"#EFFF00",text:"o"},{color:"#BFFF00",text:" "},{color:"#9FFF00",text:"p"},{color:"#6FFF00",text:"i"},{color:"#4FFF00",text:"c"},{color:"#1FFF00",text:"k"},{color:"#00FF00",text:" "},{color:"#00FF2F",text:"c"},{color:"#00FF4F",text:"u"},{color:"#00FF7F",text:"s"},{color:"#00FF9F",text:"t"},{color:"#00FFCF",text:"o"},{color:"#00FFEF",text:"m"},{color:"#00DFFF",text:" "},{color:"#00BFFF",text:"f"},{color:"#008FFF",text:"o"},{color:"#006FFF",text:"n"},{color:"#003FFF",text:"t"},{color:"#001FFF",text:" "},{bold:true,extra:[{color:"#0F00FF",text:"R"},{color:"#2F00FF",text:"a"},{color:"#5F00FF",text:"i"},{color:"#7F00FF",text:"n"},{color:"#AF00FF",text:"b"},{color:"#CF00FF",text:"o"},{color:"#FF00FF",text:"w"}],text:""}]
 data modify storage pandamium:dictionary font.menu.custom_gradients_page.button set value {text:"[Gradients]",color:"white"}
 data modify storage pandamium:dictionary font.menu.custom_gradients_page.hover_event set value [{text:"Click to see ",color:"white"},{text:"Gradients",bold:true}]
-data modify storage pandamium:dictionary triggers.mail.main_menu_button set value {text:"[Main Menu]",color:"gold",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"gold"},{text:"Main Menu",bold:true},{text:" page"}]},click_event:{action:"run_command",command:"trigger mail set 1"}}
+data modify storage pandamium:dictionary triggers.mail.main_menu_button set value {text:"[Main Menu]",color:"gold",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"gold"},{text:"Main Menu",bold:true},{text:" page"}]},click_event:{action:"run_command",command:"trigger mail set -1"}}
 data modify storage pandamium:dictionary triggers.mail.inbox_menu_button set value {text:"[Inbox]",color:"gold",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"gold"},{text:"Inbox",bold:true},{text:" page"}]},click_event:{action:"run_command",command:"trigger mail set 1000001"}}
 data modify storage pandamium:dictionary triggers.mail.news_feed_menu_button set value {text:"[News Feed]",color:"gold",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"gold"},{text:"News Feed",bold:true},{text:" page"}]},click_event:{action:"run_command",command:"trigger mail set 1000007"}}
 data modify storage pandamium:dictionary triggers.mail.drafts_menu_button set value {text:"[Drafts]",color:"gold",hover_event:{action:"show_text",value:[{text:"Click to go to ",color:"gold"},{text:"Drafts","bold":true},{text:" page"}]},click_event:{action:"run_command",command:"trigger mail set 1000005"}}
@@ -115,21 +115,21 @@ data modify storage pandamium:dictionary json_character_to_function set value [\
 	{character:'.',function:"numeric"}\
 ]
 data modify storage pandamium:dictionary monthly_leader_board_rewards set value {\
-	 "1": {credits: 50, flairs_perk: true},\
-	 "2": {credits: 45, flairs_perk: true},\
-	 "3": {credits: 40, flairs_perk: true},\
-	 "4": {credits: 35, flairs_perk: true},\
-	 "5": {credits: 30, flairs_perk: true},\
-	 "6": {credits: 25, flairs_perk: true},\
-	 "7": {credits: 25, flairs_perk: true},\
-	 "8": {credits: 25, flairs_perk: true},\
-	 "9": {credits: 25, flairs_perk: true},\
-	"10": {credits: 25, flairs_perk: true},\
-	"11": {credits: 20, flairs_perk: false},\
-	"12": {credits: 20, flairs_perk: false},\
-	"13": {credits: 20, flairs_perk: false},\
-	"14": {credits: 20, flairs_perk: false},\
-	"15": {credits: 20, flairs_perk: false},\
+	 "1": {credits: 35, flairs_perk: true},\
+	 "2": {credits: 30, flairs_perk: true},\
+	 "3": {credits: 25, flairs_perk: true},\
+	 "4": {credits: 20, flairs_perk: true},\
+	 "5": {credits: 20, flairs_perk: true},\
+	 "6": {credits: 15, flairs_perk: false},\
+	 "7": {credits: 15, flairs_perk: false},\
+	 "8": {credits: 15, flairs_perk: false},\
+	 "9": {credits: 15, flairs_perk: false},\
+	"10": {credits: 15, flairs_perk: false},\
+	"11": {credits: 10, flairs_perk: false},\
+	"12": {credits: 10, flairs_perk: false},\
+	"13": {credits: 10, flairs_perk: false},\
+	"14": {credits: 10, flairs_perk: false},\
+	"15": {credits: 10, flairs_perk: false},\
 }
 data modify storage pandamium:dictionary circled_number_characters set value ["🄋","①","②","③","④","⑤","⑥","⑦","⑧","⑨","⑩","⑪","⑫","⑬","⑭","⑮","⑯","⑰","⑱","⑲","⑳","㉑","㉒","㉓","㉔","㉕","㉖","㉗","㉘","㉙","㉚","㉛","㉜","㉝","㉞","㉟","㊱","㊲","㊳","㊴","㊵","㊶","㊷","㊸","㊹","㊺","㊻","㊼","㊽","㊾","㊿"]
 data modify storage pandamium:dictionary circled_number_characters_inverted set value ["⓿","❶","❷","❸","❹","❺","❻","❼","❽","❾","❿","⓫","⓬","⓭","⓮","⓯","⓰","⓱","⓲","⓳","⓴"]
@@ -206,7 +206,7 @@ data modify storage pandamium:dictionary movement_trail_types set value {\
 	7: {name: "Souls", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:soul ~ ~0.5 ~ 0.4 0.4 0.4 0 1"},\
 	8: {name: "Hearts", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run function pandamium:impl/particles/reference/heart"},\
 	9: {name: "Angry Clouds", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run function pandamium:impl/particles/reference/angry_villager"},\
-	10: {name: "Witch", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:witch ~ ~0.5 ~ 0.3 0.5 0.3 0 3"},\
+	10: {name: "Witch", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:witch ~ ~0.5 ~ 0.3 0.5 0.3 0 2"},\
 	11: {name: "Crit Hits", command: "execute if predicate pandamium:player/particles/produce_movement_trail rotated ~ 0 run particle minecraft:crit ^ ^0.3 ^-0.5 0.4 0.4 0.4 0.1 1"},\
 	12: {name: "Firework Sparks", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:instant_effect ~ ~0.3 ~ 0.3 0.3 0.3 0 2"},\
 	13: {name: "Void Fog", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:mycelium ~ ~0.5 ~ 0.3 0.4 0.3 0 1"},\
@@ -219,7 +219,7 @@ data modify storage pandamium:dictionary movement_trail_types set value {\
 	20: {name: "Enchant Glyphs", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:enchant ~ ~0.4 ~ 0.4 0.4 0.4 0.1 2"},\
 	21: {name: "Rainbow", command: "execute if predicate pandamium:player/particles/produce_movement_trail run function pandamium:impl/particles/reference/rainbow with storage pandamium:templates particles"},\
 	22: {name: "Smoke", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:smoke ~ ~0.25 ~ 0.3 0.3 0.3 0.05 1"},\
-	23: {name: "Snowflakes", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:freezing ~ ~0.25 ~ 0.2 0.2 0.2 0.05 1"},\
+	23: {name: "Snowflakes", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:freezing ~ ~0.5 ~ 0.3 0.3 0.3 0.05 1"},\
 	24: {name: "Campfire Smoke", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:campfire_cosy_smoke ~ ~ ~ 0.3 0.5 0.3 0.01 1"},\
 	25: {name: "Conduit Eyes", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:nautilus ~ ~0.25 ~ 0.5 0.4 0.5 0.1 1"},\
 	26: {name: "Nectar", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:falling_nectar ~ ~0.25 ~ 0.3 0.4 0.3 0.1 1"},\
@@ -233,13 +233,14 @@ data modify storage pandamium:dictionary movement_trail_types set value {\
 	34: {name: "Wax On", command: "execute if predicate pandamium:player/particles/produce_movement_trail run function pandamium:impl/particles/reference/wax_on"},\
 	35: {name: "Wax Off", command: "execute if predicate pandamium:player/particles/produce_movement_trail run function pandamium:impl/particles/reference/wax_off"},\
 	36: {name: "Light Bulb", command: "execute if predicate pandamium:periodic_tick/1s run function pandamium:impl/particles/reference/light_bulb"},\
+	106: {name: "Sneeze", command: "execute if predicate pandamium:periodic_tick/1s run function pandamium:impl/particles/reference/sneeze"},\
 	37: {name: "Electric Sparks", command: "execute if predicate pandamium:player/particles/produce_movement_trail run function pandamium:impl/particles/reference/electric_spark"},\
 	38: {name: "Copper Scrape", command: "execute if predicate pandamium:player/particles/produce_movement_trail run function pandamium:impl/particles/reference/scrape"},\
 	39: {name: "Sculk Souls", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:sculk_soul ~ ~0.25 ~ 0.4 0.4 0.4 0 1"},\
 	40: {name: "Sculk Bubbles", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:sculk_charge_pop ~ ~0.4 ~ 0.1 0.3 0.1 0.05 1"},\
 	41: {name: "Sculk Charge", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:sculk_charge{roll:0f} ~ ~0.4 ~ 0.1 0.3 0.1 0.05 1"},\
 	42: {name: "Cherry Leaves", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t rotated ~ 0 run particle minecraft:cherry_leaves ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 1"},\
-	43: {name: "Dust Plumes", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:on_ground run particle minecraft:dust_plume ~ ~ ~ 0.1 0 0.1 0 1"},\
+	43: {name: "Dust Plumes", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:dust_plume ~ ~ ~ 0.1 0 0.1 0 1"},\
 	44: {name: "Trial Embers", command: "execute if predicate pandamium:player/particles/produce_movement_trail rotated ~ 0 run particle minecraft:trial_spawner_detection ^ ^ ^-0.3 0.3 0 0.3 0 1"},\
 	45: {name: "Vault Connection", command: "execute if predicate pandamium:player/particles/produce_movement_trail rotated ~ 0 run particle minecraft:vault_connection ~ ~1 ~ 0.25 0.75 0.25 1 1"},\
 	46: {name: "Pale Oak Leaves", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t rotated ~ 0 run particle minecraft:pale_oak_leaves ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 1"},\
@@ -248,9 +249,19 @@ data modify storage pandamium:dictionary movement_trail_types set value {\
 	49: {name: "Green Leaves", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t rotated ~ 0 run particle minecraft:tinted_leaves{color:[0,1,0,1]} ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 2"},\
 	54: {name: "Autumn Leaves", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t rotated ~ 0 run function pandamium:impl/particles/reference/autumn_leaves"},\
 	55: {name: "Fireflies", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:firefly ~ ~0.6 ~"},\
+	56: {name: "Trial Omen", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:trial_omen ~ ~0.4 ~ 0.3 0.3 0.3 0 2"},\
+	57: {name: "Raid Omen", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:raid_omen ~ ~0.4 ~ 0.3 0.3 0.3 0 2"},\
+	58: {name: "Lava", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/10t run particle minecraft:lava ~ ~0.5 ~ 0.3 0.3 0.3 0 1"},\
+	59: {name: "Enchanted Hit", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:enchanted_hit ~ ~0.5 ~ 0.3 0.3 0.3 0 2"},\
+	60: {name: "Crimson Spore", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:crimson_spore ~ ~0.25 ~ 0 0 0 0 1"},\
+	61: {name: "Copper Flame", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:copper_fire_flame ~ ~0.5 ~ 0.4 0.4 0.4 0 2"},\
+	62: {name: "Geyser Base", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle geyser_base{water_blocks:1,burst_impulse_base:1} ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 1"},\
+	63: {name: "Noxious Gas", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:noxious_gas ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 1"},\
+    104: {name: "Water Drips", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run function pandamium:impl/particles/reference/water"},\
+	105: {name: "Shriek", command: "execute if predicate pandamium:player/particles/produce_movement_trail if predicate pandamium:periodic_tick/5t run particle minecraft:shriek{delay:1} ^ ^0.6 ^-0.3 0.3 0.3 0.3 0 2"},\
 	99: {name: "Nether Portal", command: "execute if predicate pandamium:player/particles/produce_movement_trail run particle minecraft:portal ~ ~0.1 ~ 0.3 0.3 0.3 0.1 2"},\
 	\
-	50: {name: "Hamster Wheel", command: "particle minecraft:elder_guardian force @s"},\
+	50: {name: "Hamster Wheel", command: "particle minecraft:elder_guardian ~ ~ ~ ~ ~ ~ 0 1 force @s"},\
 	51: {name: "Pepé", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/pepe_stare"},\
 	52: {name: "Technoblade", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/technoblade"},\
 	53: {name: "Shrek", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/shrek"},\
@@ -270,9 +281,15 @@ data modify storage pandamium:dictionary movement_trail_types set value {\
 	76: {name: "Arrow", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/arrow"},\
 	77: {name: "Exclamation", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/exclamation_mark"},\
 	78: {name: "Question", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/question_mark"},\
-	79: {name: "Storm", command: "function pandamium:impl/particles/reference/storm"},\
+	79: {name: "Randomized Storm", command: "function pandamium:impl/particles/reference/storm"},\
 	80: {name: "Lava Storm", command: "function pandamium:impl/particles/reference/lava_storm"},\
 	103: {name: "Snow Storm", command: "function pandamium:impl/particles/reference/snow_storm"},\
+	107: {name: "Rain Storm", command: "function pandamium:impl/particles/reference/rain_storm"},\
+	108: {name: "Thunder Storm", command: "function pandamium:impl/particles/reference/thunder_storm"},\
+	109: {name: "Honey Storm", command: "function pandamium:impl/particles/reference/honey_storm"},\
+	110: {name: "Purple Storm", command: "function pandamium:impl/particles/reference/purple_storm"},\
+	111: {name: "Cloud", command: "function pandamium:impl/particles/reference/cloud"},\
+	112: {name: "Dynamic Storm", command: "function pandamium:impl/particles/reference/dynamic_storm"},\
 	81: {name: "Frog", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/reference/frog"},\
 	82: {name: "Allay Wings", command: "function pandamium:impl/particles/reference/allay_wings"},\
 	83: {name: "Crown", command: "execute positioned ~ ~-0.2 ~ anchored eyes run function pandamium:impl/particles/custom_trails/head/crown"},\
@@ -347,5 +364,15 @@ data modify storage pandamium:dictionary projectile_trail_types set value {\
 	49: {name: "Green Leaves", command: "particle minecraft:tinted_leaves{color:[0,1,0,1]} ~ ~ ~ 0 0 0 0 1 force"},\
 	54: {name: "Autumn Leaves", command: "function pandamium:impl/particles/reference/projectile/autumn_leaves"},\
 	55: {name: "Fireflies", command: "particle minecraft:firefly ~ ~ ~ 0 0 0 0 1 force"},\
+	56: {name: "Trial Omen", command: "particle minecraft:trial_omen ~ ~ ~ 0 0 0 0 2"},\
+	57: {name: "Raid Omen", command: "particle minecraft:raid_omen ~ ~ ~ 0 0 0 0 2"},\
+	58: {name: "Lava", command: "particle minecraft:lava ~ ~ ~ 0 0 0 0 1"},\
+	59: {name: "Enchanted Hit", command: "particle minecraft:enchanted_hit ~ ~ ~ 0 0 0 0 1"},\
+	60: {name: "Crimson Spore", command: "particle minecraft:crimson_spore ~ ~0.25 ~ 0 0 0 0 1"},\
+	61: {name: "Copper Flame", command: "particle minecraft:copper_fire_flame ~ ~ ~ 0 0 0 0 1"},\
+	62: {name: "Geyser Base", command: "particle geyser_base{water_blocks:1,burst_impulse_base:1} ~ ~ ~ 0 0 0 0 1"},\
+	63: {name: "Noxious Gas", command: "particle minecraft:noxious_gas ~ ~ ~ 0 0 0 0 1"},\
+    104: {name: "Water Drips", command: "function pandamium:impl/particles/reference/water"},\
+	105: {name: "Shriek", command: "particle minecraft:shriek{delay:1} ~ ~ ~ 0 0 0 0 1"},\
 	99: {name: "Nether Portal", command: "function pandamium:impl/particles/reference/projectile/nether_portal"},\
 }

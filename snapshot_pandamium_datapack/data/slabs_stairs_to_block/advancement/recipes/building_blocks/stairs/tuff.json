@@ -6,7 +6,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:tuff_stairs"
+						"items": "minecraft:tuff"
 					}
 				]
 			}

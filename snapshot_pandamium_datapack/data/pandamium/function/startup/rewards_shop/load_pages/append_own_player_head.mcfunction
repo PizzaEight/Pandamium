@@ -36,7 +36,7 @@ $data modify storage pandamium:rewards_shop dialogs.$(dialog_name).dialog.body a
     ],\
     "\n                               "\
   ],\
-  "show_decorations": true,\
+  "show_decoration": true,\
   "show_tooltip": true,\
   "width": 20,\
   "height": 20\

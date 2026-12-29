@@ -10,6 +10,8 @@ execute if score <month> global matches 4..5 run particle minecraft:tinted_leave
 execute if score <month> global matches 4..5 run particle minecraft:cherry_leaves ~ ~2 ~ 1 1 1 0 10 force @s
 execute if score <month> global matches 9..11 run particle minecraft:tinted_leaves{color:[1,0.788235294117647,0.10588235294117647,1]} ~ ~2 ~ 1 1 1 0 50 force
 execute if score <month> global matches 9..11 run particle minecraft:tinted_leaves{color:[0.8705882352941177,0.43137254901960786,0.11764705882352941,1]} ~ ~2 ~ 1 1 1 0 50 force
+execute if score <month> global matches 12 run particle minecraft:freezing ~ ~2 ~ 1 1 1 0 20 force
+execute if score <month> global matches 1..2 run particle minecraft:freezing ~ ~2 ~ 1 1 1 0 20 force
 effect give @s[scores={disable_keep_inventory=1}] resistance 10 4 true
 advancement grant @s only pandamium:detect/first_rtp_per_session
 scoreboard players set @s rtp_cooldown 200

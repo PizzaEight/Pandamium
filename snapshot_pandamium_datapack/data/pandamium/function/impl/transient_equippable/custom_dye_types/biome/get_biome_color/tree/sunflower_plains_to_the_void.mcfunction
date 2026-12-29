@@ -1,0 +1,2 @@
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:sunflower_plains","minecraft:swamp"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/sunflower_plains_to_swamp
+execute if predicate {type:"minecraft:location_check",predicate:{biomes:["minecraft:taiga","minecraft:the_end","minecraft:the_void"]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/taiga_to_the_void

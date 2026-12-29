@@ -35,21 +35,10 @@
               "entity": "this",
               "target": "item_name",
               "name": {
-                "fallback": "Christmas Present",
+                "fallback": "Christmas Present 2026",
                 "translate": "item.pandamium.christmas_present"
               },
               "type": "minecraft:set_name"
-            },
-            {
-              "type": "minecraft:set_lore",
-              "lore": [
-                {
-                  "text": "2026",
-                  "color": "gray",
-                  "italic":false
-                }
-              ],
-              "mode": "append"
             }
           ]
         }

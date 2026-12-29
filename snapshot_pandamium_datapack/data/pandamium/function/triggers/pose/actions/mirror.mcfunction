@@ -38,5 +38,6 @@ data modify entity @s Pose set from storage pandamium:temp pose.mirror
 execute in pandamium:staff_world run item replace block 5 0 0 contents from entity @s weapon.mainhand
 execute in pandamium:staff_world run item replace entity @s weapon.mainhand from entity @s weapon.offhand
 execute in pandamium:staff_world run item replace entity @s weapon.offhand from block 5 0 0 contents
-execute store success score <returned> variable run tellraw @a[tag=source,limit=1] [{text:"[Pose]",color:"dark_green"},{text:" Mirrored",color:"aqua"},{text:" target's pose!",color:"green"}]
+execute if score @a[tag=source,limit=1] font.dialog_active matches 1 run scoreboard players set <returned> variable 1
+execute store success score <returned> variable unless score @a[tag=source,limit=1] font.dialog_active matches 1 run tellraw @a[tag=source,limit=1] [{text:"[Pose]",color:"dark_green"},{text:" Mirrored",color:"aqua"},{text:" target's pose!",color:"green"}]
 scoreboard players set <sound> variable 1

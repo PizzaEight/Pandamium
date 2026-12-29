@@ -44,5 +44,52 @@ execute if score <pose> variable matches -41 store success score <did_pose> vari
 execute if score <pose> variable matches -42 store success score <did_pose> variable run data modify entity @s Pose merge value {Head:[90f,0f,90f]}
 execute if score <pose> variable matches -43 store success score <did_pose> variable run data modify entity @s Pose merge value {Head:[90f,0f,180f]}
 execute if score <pose> variable matches -44 store success score <did_pose> variable run data modify entity @s Pose merge value {Head:[0f,0f,0f]}
-execute if score <did_pose> variable matches 1 store success score <returned> variable run tellraw @a[tag=source,limit=1] [{text:"[Pose]",color:"dark_green"},{text:" Changed",color:"aqua"},{text:" target's pose!",color:"green"}]
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -304 run scoreboard players set @s as_pose_type 1
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -1 run scoreboard players set @s as_pose_type 2
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -29 run scoreboard players set @s as_pose_type 3
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -10 run scoreboard players set @s as_pose_type 4
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -27 run scoreboard players set @s as_pose_type 5
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -5 run scoreboard players set @s as_pose_type 6
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -30 run scoreboard players set @s as_pose_type 7
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -12 run scoreboard players set @s as_pose_type 8
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -17 run scoreboard players set @s as_pose_type 9
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -31 run scoreboard players set @s as_pose_type 10
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -11 run scoreboard players set @s as_pose_type 11
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -34 run scoreboard players set @s as_pose_type 12
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -14 run scoreboard players set @s as_pose_type 13
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -35 run scoreboard players set @s as_pose_type 14
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -38 run scoreboard players set @s as_pose_type 15
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -15 run scoreboard players set @s as_pose_type 16
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -18 run scoreboard players set @s as_pose_type 17
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -23 run scoreboard players set @s as_pose_type 18
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -24 run scoreboard players set @s as_pose_type 19
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -22 run scoreboard players set @s as_pose_type 20
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -21 run scoreboard players set @s as_pose_type 21
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -26 run scoreboard players set @s as_pose_type 22
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -37 run scoreboard players set @s as_pose_type 23
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -16 run scoreboard players set @s as_pose_type 24
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -6 run scoreboard players set @s as_pose_type 25
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -39 run scoreboard players set @s as_pose_type 26
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -4 run scoreboard players set @s as_pose_type 27
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -9 run scoreboard players set @s as_pose_type 28
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -25 run scoreboard players set @s as_pose_type 29
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -40 run scoreboard players set @s as_pose_type 30
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -3 run scoreboard players set @s as_pose_type 31
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -20 run scoreboard players set @s as_pose_type 32
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -13 run scoreboard players set @s as_pose_type 33
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -32 run scoreboard players set @s as_pose_type 34
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -8 run scoreboard players set @s as_pose_type 35
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -19 run scoreboard players set @s as_pose_type 36
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -28 run scoreboard players set @s as_pose_type 37
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -2 run scoreboard players set @s as_pose_type 38
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -7 run scoreboard players set @s as_pose_type 39
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -36 run scoreboard players set @s as_pose_type 40
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -44 run scoreboard players set @s as_head_pose_type 1
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -33 run scoreboard players set @s as_head_pose_type 2
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -41 run scoreboard players set @s as_head_pose_type 3
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -42 run scoreboard players set @s as_head_pose_type 4
+execute if score <did_pose> variable matches 1 if score <pose> variable matches -43 run scoreboard players set @s as_head_pose_type 5
+execute if score <did_pose> variable matches 1 unless score <pose> variable matches -44 unless score <pose> variable matches -33 unless score <pose> variable matches -41 unless score <pose> variable matches -42 unless score <pose> variable matches -43 run scoreboard players set @s as_head_pose_type 0
 execute if score <did_pose> variable matches 1 run scoreboard players set <sound> variable 1
+execute if score <did_pose> variable matches 1 if score @a[tag=source,limit=1] font.dialog_active matches 1 run scoreboard players set <returned> variable 1
+execute if score <did_pose> variable matches 1 store success score <returned> variable unless score @a[tag=source,limit=1] font.dialog_active matches 1 run tellraw @a[tag=source,limit=1] [{"text":"[Pose]","color":"dark_green"},{"text":" Changed","color":"aqua"},{"text":" target's pose!","color":"green"}]

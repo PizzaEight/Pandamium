@@ -1,0 +1,2 @@
+# arguments: item, cost, credits, return
+$dialog show @s {type:"minecraft:notice",title:"Rewards Shop",body:{type:"minecraft:plain_message",width:400,contents:[{color:"green",text:"Successfully bought "},$(item),{text:"! ",color:"green"},{text:"(-",color:"red"},{text:"$(cost)",color:"red"},{text:")",color:"red"},{text:"\nYou now have ",color:"green"},{text:"$(credits)",bold:true},{text:" reward credits left.",color:"green"}]},can_close_with_escape:1b,action:{label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger rewards_shop set $(return)"}}}

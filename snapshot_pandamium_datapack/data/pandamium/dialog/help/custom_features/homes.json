@@ -1,0 +1,205 @@
+{
+	"type": "minecraft:notice",
+	"title": "Homes",
+	"external_title": "Homes",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Homes",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "What Are Homes?",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Homes are private teleport points that only you can use \u2014 unlike warps, other players cannot travel to them. They are perfect for quickly returning to your base, a mining spot, or anywhere else you visit often.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "Your homes are saved on the server, so they persist even after you log out, and they work in every dimension.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Setting Homes",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Stand at the location you want to save and run ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger sethome set <number>",
+					"color": "aqua"
+				},
+				{
+					"text": " (for the number of the home you want to set). This saves a new home at your current position, facing and dimension. If all your home slots are full, you will need to delete a home before setting a new one.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Getting Around",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Teleport back to your most recent home with ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger home set <number>",
+					"color": "aqua"
+				},
+				{
+					"text": " (for the number of the home you want to teleport to), or use ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger homes",
+					"color": "aqua"
+				},
+				{
+					"text": " to open the Homes menu and pick any home to travel to.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Managing Your Homes",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "The Homes menu (",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger homes",
+					"color": "aqua"
+				},
+				{
+					"text": ") lists all of your homes and what you can do with each one:",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "- Teleport - travel instantly to that home.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Rename - give the home a name so you always know what it is.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Move - stand somewhere new and update the home to your current location.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Delete - remove homes you no longer need to free up a slot.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Home Slots",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "How many homes you can have depends on your rank: you start with 2 home slots and can earn more as you play, all the way up to 25. Check the Ranks page in the Help menu to see how many slots each rank gets.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 26"
+		}
+	}
+}

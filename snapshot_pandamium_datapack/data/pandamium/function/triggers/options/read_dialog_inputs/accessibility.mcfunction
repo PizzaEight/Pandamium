@@ -15,10 +15,11 @@ execute unless score <disable_dynamic_home_triggers> variable matches 0..1 run r
 execute store result score <enable_dynamic_mail_triggers> variable run scoreboard players operation @s options /= #10 constant
 scoreboard players operation <enable_dynamic_mail_triggers> variable %= #10 constant
 execute unless score <enable_dynamic_mail_triggers> variable matches 0..1 run return run tellraw @s [{color:"dark_red",text:"[Options]"},{color:"red",text:" An error occurred whilst saving your options!"}]
+execute store result score <disable_dynamic_warp_triggers> variable run scoreboard players operation @s options /= #10 constant
+scoreboard players operation <disable_dynamic_warp_triggers> variable %= #10 constant
+execute unless score <disable_dynamic_warp_triggers> variable matches 0..1 run return run tellraw @s [{color:"dark_red",text:"[Options]"},{color:"red",text:" An error occurred whilst saving your options!"}]
 # apply options
-execute if score <disable_dynamic_tpa_triggers> variable matches 0 run scoreboard players reset @s optn.disable_dynamic_triggers.tpa_names
 execute if score <disable_dynamic_tpa_triggers> variable matches 1 run scoreboard players set @s optn.disable_dynamic_triggers.tpa_names 1
-execute if score <disable_dynamic_home_triggers> variable matches 0 run scoreboard players reset @s optn.disable_dynamic_triggers.home_names
 execute if score <disable_dynamic_home_triggers> variable matches 1 run scoreboard players set @s optn.disable_dynamic_triggers.home_names 1
 execute if score <enable_dynamic_mail_triggers> variable matches 0 run scoreboard players reset @s optn.enable_dynamic_triggers.mail_names
 execute if score <enable_dynamic_mail_triggers> variable matches 1 run scoreboard players set @s optn.enable_dynamic_triggers.mail_names 1

@@ -1,7 +1,11 @@
 data modify storage pandamium:local functions."pandamium:impl/font/*".text set from storage pandamium:text result
 data remove storage pandamium:local functions."pandamium:impl/font/*".text.text
 data remove storage pandamium:local functions."pandamium:impl/font/*".text.extra
-data remove storage pandamium:local functions."pandamium:impl/font/*".text.color
+data remove storage pandamium:local functions."pandamium:impl/font/*".text.bold
+data remove storage pandamium:local functions."pandamium:impl/font/*".text.italic
+data remove storage pandamium:local functions."pandamium:impl/font/*".text.underlined
+data remove storage pandamium:local functions."pandamium:impl/font/*".text.strikethrough
+data remove storage pandamium:local functions."pandamium:impl/font/*".text.obfuscated
 function do:text/flatten
 data modify storage pandamium:text result set value {}
 execute if data storage do:io output{} run data modify storage pandamium:text result set from storage do:io output

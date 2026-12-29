@@ -10,4 +10,5 @@ scoreboard players operation @s font.gradient.left_colour *= #256 constant
 scoreboard players operation @s font.gradient.left_colour += <green> variable
 scoreboard players operation @s font.gradient.left_colour *= #256 constant
 scoreboard players operation @s font.gradient.left_colour += <blue> variable
-tellraw @s [{text:"[Font]",color:"dark_green"},{text:" Set left colour to ",color:"green",extra:[{storage:"pandamium:temp",nbt:"colour.name",interpret:true},"!"]}]
+# Chat-menu feedback only: while the dialog is open, the rebuild that follows is the confirmation.
+execute unless score @s font.dialog_active matches 1 run tellraw @s [{text:"[Font]",color:"dark_green"},{text:" Set left colour to ",color:"green",extra:[{storage:"pandamium:temp",nbt:"colour.name",interpret:true},"!"]}]

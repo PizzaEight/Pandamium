@@ -13,14 +13,28 @@ data modify storage pandamium:local functions."pandamium:triggers/help.advanceme
         "width": 400 \
     }, \
     "exit_action": { \
-        "label": "Done", \
+        "label": "Close", \
         "action": { \
-            "type": "minecraft:show_dialog", \
-            "dialog": "pandamium:options" \
+            "type": "minecraft:run_command", \
+            "command": "trigger help.advancements set -71" \
         } \
     }, \
     "actions": [] \
 }
+
+# Dynamic exit (mirrors triggers/options/dialog/main_menu): Done returns to the
+# menu recorded in help.advancements.dialog_origin (1..10, set by the -61..-70
+# entry codes in logic). Keep the route until this root is exited.
+execute if score @s help.advancements.dialog_origin matches 1 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -72"}}
+execute if score @s help.advancements.dialog_origin matches 2 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -73"}}
+execute if score @s help.advancements.dialog_origin matches 3 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -74"}}
+execute if score @s help.advancements.dialog_origin matches 4 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -75"}}
+execute if score @s help.advancements.dialog_origin matches 5 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -76"}}
+execute if score @s help.advancements.dialog_origin matches 6 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -77"}}
+execute if score @s help.advancements.dialog_origin matches 7 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -78"}}
+execute if score @s help.advancements.dialog_origin matches 8 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -79"}}
+execute if score @s help.advancements.dialog_origin matches 9 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -80"}}
+execute if score @s help.advancements.dialog_origin matches 10 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.exit_action set value {label:"Done",action:{type:"minecraft:run_command",command:"trigger help.advancements set -81"}}
 
 # Minicraft: Pandamium Edition
 
@@ -212,6 +226,25 @@ execute if score <total_missing> variable matches 1.. run execute store result s
 execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text set string storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text
 
 
+# Music to My Ears
+
+function pandamium:triggers/help.advancements/get_advancement_progress/obtain_all_discs
+
+data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:{atlas:"minecraft:items",sprite:"minecraft:item/music_disc_bounce",color:"#FFFFFF",shadow_color:0},tooltip:{text:"Obtain every music disc",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 115"},width:20}
+
+data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:[{text:"Music to My Ears"},{text:" "}],tooltip:{text:"Obtain every music disc",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 115"},width:175}
+
+execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"???","color":"aqua"}
+execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"/","color":"gray"}
+execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"???","color":"dark_aqua"}
+execute if score <total_missing> variable matches ..0 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"Completed!","color":"dark_green"}
+
+execute if score <total_missing> variable matches 1.. run execute store result storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text int 1 run scoreboard players get <total_completed> variable
+execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text set string storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text
+execute if score <total_missing> variable matches 1.. run execute store result storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text int 1 run scoreboard players get <goal> variable
+execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text set string storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text
+
+
 # Trim With All Exclusive Armour Patterns
 
 function pandamium:triggers/help.advancements/get_advancement_progress/trim_with_all_exclusive_armor_patterns
@@ -276,25 +309,6 @@ function pandamium:triggers/help.advancements/get_advancement_progress/explore_n
 data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:{atlas:"minecraft:items",sprite:"minecraft:item/netherite_boots",color:"#FFFFFF",shadow_color:0},tooltip:{translate:"advancements.nether.explore_nether.description",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 110"},width:20}
 
 data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:[{translate:"advancements.nether.explore_nether.title"},{text:" "}],tooltip:{translate:"advancements.nether.explore_nether.description",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 110"},width:175}
-
-execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"???","color":"aqua"}
-execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"/","color":"gray"}
-execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"???","color":"dark_aqua"}
-execute if score <total_missing> variable matches ..0 run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"Completed!","color":"dark_green"}
-
-execute if score <total_missing> variable matches 1.. run execute store result storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text int 1 run scoreboard players get <total_completed> variable
-execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text set string storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[2].text
-execute if score <total_missing> variable matches 1.. run execute store result storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text int 1 run scoreboard players get <goal> variable
-execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text set string storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label[4].text
-
-
-# Music to My Ears
-
-function pandamium:triggers/help.advancements/get_advancement_progress/obtain_all_discs
-
-data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:{atlas:"minecraft:items",sprite:"minecraft:item/music_disc_bounce",color:"#FFFFFF",shadow_color:0},tooltip:{text:"Obtain every music disc",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 115"},width:20}
-
-data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions append value {label:[{text:"Music to My Ears"},{text:" "}],tooltip:{text:"Obtain every music disc",color:"dark_purple"},action:{type:"run_command",command:"trigger help.advancements set 115"},width:175}
 
 execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"???","color":"aqua"}
 execute if score <total_missing> variable matches 1.. run data modify storage pandamium:local functions."pandamium:triggers/help.advancements/*".dialog.actions[-1].label append value {"text":"/","color":"gray"}

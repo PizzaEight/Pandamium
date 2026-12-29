@@ -1,0 +1,3 @@
+# Appends the Create Warp button for supporters without a warp.
+# Arguments: viewer
+$execute unless data storage pandamium:global player_warps[{owner:$(viewer)}] run data modify storage pandamium:local functions."pandamium:triggers/warp/*".dialog.actions append value {label:{text:"Create Warp",color:"aqua"},tooltip:"Create a warp where you are standing",action:{type:"minecraft:run_command",command:"trigger warp set -1"}}

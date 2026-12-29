@@ -253,6 +253,17 @@
           }
         ]
       }
+    },
+    "music_disc_flurry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": "pandamium:player/can_gain_advancements",
+        "items": [
+          {
+            "items": "minecraft:music_disc_flurry"
+          }
+        ]
+      }
     }
   }
 }

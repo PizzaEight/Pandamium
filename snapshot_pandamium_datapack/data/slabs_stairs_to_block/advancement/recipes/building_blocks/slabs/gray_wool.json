@@ -6,7 +6,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:gray_wool_slab"
+						"items": "minecraft:gray_wool"
 					}
 				]
 			}

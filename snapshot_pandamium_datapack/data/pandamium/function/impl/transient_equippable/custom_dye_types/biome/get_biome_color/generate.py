@@ -140,7 +140,7 @@ def generate_tree(biomes: tuple, root = False) -> None:
         with open(f"tree/{remove_namespace(biomes[0])}_to_{remove_namespace(biomes[-1])}.mcfunction" if not root else "main.mcfunction","w") as file:
             if root:
                 file.write(
-                    """execute if predicate [{condition:"minecraft:location_check",predicate:{position:{y:{max:50}},can_see_sky:false}},{condition:"minecraft:inverted",term:{condition:"minecraft:location_check",predicate:{biomes:[%s]}}}] run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/special/underground\nexecute if predicate {condition:"minecraft:location_check",predicate:{structures:"minecraft:end_city",dimension:"minecraft:the_end"}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/special/end_city\n"""
+                    """execute if predicate {type:"minecraft:all_of",terms:[{type:"minecraft:location_check",predicate:{position:{y:{max:50}},can_see_sky:false}},{type:"minecraft:inverted",term:{type:"minecraft:location_check",predicate:{biomes:[%s]}}}]} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/special/underground\nexecute if predicate {type:"minecraft:location_check",predicate:{structures:"minecraft:end_city",dimension:"minecraft:the_end"}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/biomes/special/end_city\n"""
                     % (
                         ",".join(
                             [f'"{biome}"' for biome in underground_biomes]
@@ -149,7 +149,7 @@ def generate_tree(biomes: tuple, root = False) -> None:
                 )
 
             file.write(
-                "execute if predicate {condition:\"minecraft:location_check\",predicate:{biomes:[%s]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/%s_to_%s\n" 
+                "execute if predicate {type:\"minecraft:location_check\",predicate:{biomes:[%s]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/%s_to_%s\n" 
                 % (
                     ",".join(
                         [f'"{biome}"' for biome in biomes[:len(biomes)//2]]
@@ -160,7 +160,7 @@ def generate_tree(biomes: tuple, root = False) -> None:
             )
 
             file.write(
-                "execute if predicate {condition:\"minecraft:location_check\",predicate:{biomes:[%s]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/%s_to_%s\n" 
+                "execute if predicate {type:\"minecraft:location_check\",predicate:{biomes:[%s]}} run return run function pandamium:impl/transient_equippable/custom_dye_types/biome/get_biome_color/tree/%s_to_%s\n" 
                 % (
                     ",".join(
                         [f'"{biome}"' for biome in biomes[len(biomes)//2:]]

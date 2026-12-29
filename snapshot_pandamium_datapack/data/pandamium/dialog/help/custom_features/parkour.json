@@ -1,0 +1,158 @@
+{
+	"type": "minecraft:notice",
+	"title": "Parkour",
+	"external_title": "Parkour",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Parkour",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "What Are Our Parkours?",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "The server has custom parkour courses scattered around spawn, each with its own checkpoints, timer and leaderboard. Step onto a course's starting node to begin a run \u2014 the timer starts as soon as you leave the start point, and your time is recorded when you reach the finish.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "Your best time for each course is saved, and completing a course earns you a spot on its leaderboard if you are fast enough. You can also get custom trophy items by completing them!",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Parkour Menu & Stats",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Use ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger parkour",
+					"color": "aqua"
+				},
+				{
+					"text": " to open the Parkour menu. It shows your best times for every course, lets you toggle the on-screen timer and node particles, teleport to any course, and view extra stats like your attempts, completions, total falls, jumps and deathless/fewest-falls best runs.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Commands",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "/trigger parkour",
+					"color": "aqua"
+				},
+				{
+					"text": " \u2014 Opens the Parkour menu with your times and options.\n",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger parkour.restart",
+					"color": "aqua"
+				},
+				{
+					"text": " \u2014 Restart the parkour you are currently on.\n",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger parkour.quit",
+					"color": "aqua"
+				},
+				{
+					"text": " \u2014 Quit the parkour you are currently on.\n",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger parkour.warp.Forgotten_Caverns",
+					"color": "aqua"
+				},
+				{
+					"text": " \u2014 Teleport to the Forgotten Caverns parkour.\n",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger parkour.warp.Jack_o_Giggle",
+					"color": "aqua"
+				},
+				{
+					"text": " \u2014 Teleport to the Jack o' Giggle parkour.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 8"
+		}
+	}
+}

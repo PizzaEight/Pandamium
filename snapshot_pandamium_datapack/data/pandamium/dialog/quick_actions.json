@@ -4,14 +4,14 @@
 	"pause": false,
 	"after_action": "none",
 	"exit_action": {
-						"label": {
-							"translate": "gui.done"
-						},
-						"action": {
-							"type": "minecraft:run_command",
-							"command": "/trigger help set -1000"
-						}
-					},
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set -1000"
+		}
+	},
 	"columns": 1,
 	"actions": [
 		{
@@ -30,8 +30,8 @@
 				"text": "Configure your Pandamium preferences and settings"
 			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger options"
+				"type": "run_command",
+				"command": "/trigger options set -100015"
 			}
 		},
 		{
@@ -40,8 +40,8 @@
 				"text": "Request to teleport to another player"
 			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger tpa"
+				"type": "run_command",
+				"command": "/trigger tpa set -107"
 			}
 		},
 		{
@@ -50,8 +50,8 @@
 				"text": "Save, manage and teleport to your saved homes"
 			},
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger homes"
+				"type": "run_command",
+				"command": "/trigger homes set -105"
 			}
 		},
 		{
@@ -60,66 +60,21 @@
 				"text": "Teleport to one of the server's public warp locations"
 			},
 			"action": {
-				"type": "minecraft:show_dialog",
-				"dialog": {
-					"type": "minecraft:multi_action",
-					"title": "Warps",
-					"exit_action": {
-						"label": {
-							"translate": "gui.done"
-						},
-						"action": {
-							"type": "minecraft:show_dialog",
-							"dialog": "pandamium:quick_actions"
-						}
-					},
-					"actions": [
-						{
-							"label": "Spawn",
-							"tooltip": {
-								"text": "Teleport to the main server spawn"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 1"
-							}
-						},
-						{
-							"label": "The Nether",
-							"tooltip": {
-								"text": "Teleport to the Nether spawn"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 2"
-							}
-						},
-						{
-							"label": "The End",
-							"tooltip": {
-								"text": "Teleport to the End"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger spawn set 3"
-							}
-						},
-						{
-							"label": "Enderman Farm",
-							"tooltip": {
-								"text": "Teleport to the server's Enderman XP farm"
-							},
-							"action": {
-								"type": "minecraft:run_command",
-								"command": "trigger enderman_farm"
-							}
-						}
-					]
-				}
+				"type": "run_command",
+				"command": "/trigger warps set -63"
 			}
 		},
 		{
-			"__panda_button__": true,
+			"label": "Mail",
+			"tooltip": {
+				"text": "Send and receive mail from other players"
+			},
+			"action": {
+				"type": "run_command",
+				"command": "/trigger mail set -63"
+			}
+		},
+		{
 			"label": {
 				"player": {
 					"properties": [
@@ -134,8 +89,8 @@
 			},
 			"width": 20,
 			"action": {
-				"type": "minecraft:run_command",
-				"command": "trigger options set -100004"
+				"type": "run_command",
+				"command": "/trigger options set -100004"
 			}
 		}
 	]

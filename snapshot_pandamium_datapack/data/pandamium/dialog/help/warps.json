@@ -1,0 +1,169 @@
+{
+	"type": "minecraft:notice",
+	"title": "Warps",
+	"external_title": "Warps",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Warps",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "What Are Warps?",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Warps are teleport points you can use to travel around the server. Use ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger warps",
+					"color": "aqua"
+				},
+				{
+					"text": " to open the warp menu and choose a destination.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Server Warps",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Server warps are public locations available to everyone, such as Spawn, The End, and the Enderman Farm.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Player Warps",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Player warps let you set a public warp at your own location so others can visit. You can invite trusted players to use your warp, and remove their access at any time.",
+					"color": "gray"
+				},
+				"\n\n\n",
+				{
+					"text": "Who Can Get Warps?",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Supporters can create player warps. Warps are also given to players who have a town, even if they are not a Supporter.",
+					"color": "gray"
+				},
+				"\n\n\n",
+				{
+					"text": "Managing Your Warp",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Open ",
+					"color": "gray"
+				},
+				{
+					"text": "/trigger warps",
+					"color": "aqua"
+				},
+				{
+					"text": " and select your warp or click Create Warp to open the Warp Management menu. From there you can:",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "- Rename your warp - give it any name you like, so people know what they are visiting.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Set your warp's description - provide a brief overview of what the location is or what you can find there.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Move your warp - stand where you want the warp to point and update its location.\n",
+					"color": "gray"
+				},
+				{
+					"text": "- Invite or remove players - invite trusted players so they can use your warp, and remove their access at any time.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "Any changes you make take effect immediately, and players you have invited can teleport to your warp from the warp menu.",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 8"
+		}
+	}
+}

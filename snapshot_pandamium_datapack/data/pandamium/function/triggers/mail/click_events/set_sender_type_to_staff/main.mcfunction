@@ -4,5 +4,6 @@ function pandamium:utils/database/mail/load/from_mail_id with storage pandamium:
 data modify storage pandamium.db.mail:io selected.entry.sender.type set value "staff"
 execute store result storage pandamium:templates macro.id.id int 1 run scoreboard players get @s id
 function pandamium:triggers/mail/expire_mail_click_events with storage pandamium:templates macro.id
-function pandamium:triggers/mail/print_preparation_menu
+execute if score @s font.dialog_active matches 1 run function pandamium:triggers/mail/dialog/build_prepare_v2
+execute unless score @s font.dialog_active matches 1 run function pandamium:triggers/mail/print_preparation_menu
 function pandamium:utils/database/mail/save

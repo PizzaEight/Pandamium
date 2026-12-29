@@ -1,0 +1,60 @@
+{
+	"type": "minecraft:stonecutting",
+	"category": "building",
+	"group": "mini_blocks",
+	"ingredient": "minecraft:poisonous_potato",
+	"result": {
+		"id": "minecraft:player_head",
+		"components": {
+			"minecraft:consumable": {
+				"animation": "eat",
+				"has_consume_particles": false,
+				"sound": "minecraft:entity.generic.eat",
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:poison",
+								"duration": 100,
+								"show_icon": true
+							}
+						],
+						"probability": 0.6
+					}
+				]
+			},
+			"minecraft:custom_data": "{pandamium:{id:'mini_block',consumable:1,mini_block:{item:'poisonous_potato',type:'poisonous_potato',version:0},version:1}}",
+			"minecraft:food": {
+				"nutrition": 2,
+				"saturation": 1.2
+			},
+			"minecraft:item_name": {
+				"fallback": "Mini %s",
+				"translate": "pandamium.mini_block_template",
+				"with": [
+					{
+						"bold": true,
+						"fallback": "Poisonous Potato",
+						"translate": "item.minecraft.poisonous_potato"
+					}
+				]
+			},
+			"minecraft:profile": {
+				"id": [
+					-1066432250,
+					1284131089,
+					-1674974691,
+					-1122325630
+				],
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDlkNjllMWE4YWIzOWFiNzgxMGU5ODg5OTViMGRjZWIzMWVmNzc3M2NkMmVmY2JhMzc2MTNmZWYyZWNhZTk2NiJ9fX0="
+					}
+				]
+			},
+			"minecraft:rarity": "common"
+		}
+	}
+}

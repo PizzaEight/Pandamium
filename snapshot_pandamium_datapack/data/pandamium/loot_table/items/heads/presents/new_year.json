@@ -8,7 +8,7 @@
           "name": "minecraft:player_head",
           "modifier": [
             {
-              "tag": "{pandamium:{id:\"new_year_present\",present:{year:2026},version:0}}",
+              "tag": "{pandamium:{id:\"new_year_present\",present:{year:2027},version:0}}",
               "type": "minecraft:set_custom_data"
             },
             {
@@ -35,21 +35,10 @@
               "entity": "this",
               "target": "item_name",
               "name": {
-                "fallback": "New Year Present",
+                "fallback": "New Year Present 2027",
                 "translate": "item.pandamium.new_year_present"
               },
               "type": "minecraft:set_name"
-            },
-            {
-              "type": "minecraft:set_lore",
-              "lore": [
-                {
-                  "text": "2026",
-                  "color": "gray",
-                  "italic":false
-                }
-              ],
-              "mode": "append"
             }
           ]
         }

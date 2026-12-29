@@ -20,7 +20,7 @@ execute if data storage pandamium.db.mail:io selected.entry.sender{type:"server"
 execute if data storage pandamium.db.mail:io selected.entry.sender{type:"staff"} run data modify storage pandamium:temp sender_display_name set value {text:"The Staff Team",color:"yellow"}
 tellraw @s {storage:"pandamium:temp",nbt:"menu_header",interpret:true}
 tellraw @s {text:"Preparing to Send Mail:\n",color:"aqua",bold:true}
-tellraw @s ["",{text:"Title: ",color:"gray"},{storage:"pandamium:temp",nbt:"display_title",interpret:true,underlined:true}]
+tellraw @s ["",{text:"Title: ",color:"gray"},{storage:"pandamium:temp",nbt:"display_title",interpret:true}]
 execute if score <has_message> variable matches 1 run tellraw @s ["",{text:"Message:\n",color:"gray"},{storage:"pandamium.db.mail:io",nbt:"selected.entry.data.message",interpret:true}]
 tellraw @s [{text:"To: ",color:"gray"},{text:"",color:"aqua",extra:[{storage:"pandamium:temp",nbt:"receiver_display_name",interpret:true}]}]
 execute unless data storage pandamium:temp {sender_display_name:{text:"You"}} run tellraw @s [{text:"From: ",color:"gray"},{text:"",color:"aqua",extra:[{storage:"pandamium:temp",nbt:"sender_display_name",interpret:true}]}]

@@ -55,7 +55,7 @@ execute if score <mail_is_ephemeral> variable matches 1 if score <has_available_
 execute if score <mail_is_ephemeral> variable matches 1 if score <has_available_attached_items> variable matches 0 run function pandamium:utils/database/click_events/save
 # print
 tellraw @s {storage:"pandamium:temp",nbt:"menu_header",interpret:true}
-execute if data storage pandamium.db.mail:io selected.entry.data.title run tellraw @s [{text:""},{text:"Title: ",color:"gray"},{storage:"pandamium:temp",nbt:"display_title",interpret:true,underlined:true}]
+execute if data storage pandamium.db.mail:io selected.entry.data.title run tellraw @s [{text:""},{text:"Title: ",color:"gray"},{storage:"pandamium:temp",nbt:"display_title",interpret:true}]
 execute if data storage pandamium.db.mail:io selected.entry.data.message run tellraw @s [{text:""},{text:"Message:\n",color:"gray"},{storage:"pandamium.db.mail:io",nbt:"selected.entry.data.message",interpret:true}]
 execute if score <receiver_type_is_news_feed> variable matches 1 run tellraw @s [{text:"Posted ",color:"gray"},{storage:"pandamium:temp",nbt:"time_phrase",interpret:true}]
 execute if score <receiver_type_is_news_feed> variable matches 0 run tellraw @s ["",{text:"From: ",color:"gray"},{text:"",color:"aqua",extra:[{storage:"pandamium:temp",nbt:"sender_display_name",interpret:true}]}," ",{text:"[⌚]",color:"dark_gray",hover_event:{action:"show_text",value:["Sent ",{storage:"pandamium:temp",nbt:"time_phrase",interpret:true}]}}]

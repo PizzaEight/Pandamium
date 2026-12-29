@@ -39,6 +39,32 @@
 				]
 			}
 		},
+		"armadillo": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armadillo'}}}"
+						}
+					}
+				]
+			}
+		},
+		"armadillo_curled_up": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armadillo_curled_up'}}}"
+						}
+					}
+				]
+			}
+		},
 		"blue_axolotl": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -104,32 +130,6 @@
 				]
 			}
 		},
-		"armadillo": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armadillo'}}}"
-						}
-					}
-				]
-			}
-		},
-		"armadillo_curled_up": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armadillo_curled_up'}}}"
-						}
-					}
-				]
-			}
-		},
 		"bat": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -138,19 +138,6 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'bat'}}}"
-						}
-					}
-				]
-			}
-		},
-		"bee": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'bee'}}}"
 						}
 					}
 				]
@@ -177,6 +164,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'angry_pollinated_bee'}}}"
+						}
+					}
+				]
+			}
+		},
+		"bee": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'bee'}}}"
 						}
 					}
 				]
@@ -242,6 +242,32 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'breeze'}}}"
+						}
+					}
+				]
+			}
+		},
+		"camel": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'camel'}}}"
+						}
+					}
+				]
+			}
+		},
+		"camel_husk": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'camel_husk'}}}"
 						}
 					}
 				]
@@ -390,32 +416,6 @@
 				]
 			}
 		},
-		"camel": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'camel'}}}"
-						}
-					}
-				]
-			}
-		},
-		"camel_husk": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'camel_husk'}}}"
-						}
-					}
-				]
-			}
-		},
 		"cave_spider": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -424,19 +424,6 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cave_spider'}}}"
-						}
-					}
-				]
-			}
-		},
-		"cold_chicken": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cold_chicken'}}}"
 						}
 					}
 				]
@@ -455,6 +442,19 @@
 				]
 			}
 		},
+		"cold_chicken": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cold_chicken'}}}"
+						}
+					}
+				]
+			}
+		},
 		"warm_chicken": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -463,6 +463,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'warm_chicken'}}}"
+						}
+					}
+				]
+			}
+		},
+		"cod": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cod'}}}"
 						}
 					}
 				]
@@ -494,19 +507,6 @@
 				]
 			}
 		},
-		"weathered_copper_golem": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'weathered_copper_golem'}}}"
-						}
-					}
-				]
-			}
-		},
 		"oxidized_copper_golem": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -520,14 +520,14 @@
 				]
 			}
 		},
-		"cod": {
+		"weathered_copper_golem": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cod'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'weathered_copper_golem'}}}"
 						}
 					}
 				]
@@ -572,14 +572,14 @@
 				]
 			}
 		},
-		"creeper": {
+		"creaking": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:creeper_head",
+						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'creeper'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'creaking'}}}"
 						}
 					}
 				]
@@ -593,6 +593,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'charged_creeper'}}}"
+						}
+					}
+				]
+			}
+		},
+		"creeper": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:creeper_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'creeper'}}}"
 						}
 					}
 				]
@@ -689,6 +702,32 @@
 				]
 			}
 		},
+		"fox": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'fox'}}}"
+						}
+					}
+				]
+			}
+		},
+		"snowy_fox": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'snowy_fox'}}}"
+						}
+					}
+				]
+			}
+		},
 		"cold_frog": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -728,32 +767,6 @@
 				]
 			}
 		},
-		"fox": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'fox'}}}"
-						}
-					}
-				]
-			}
-		},
-		"snowy_fox": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'snowy_fox'}}}"
-						}
-					}
-				]
-			}
-		},
 		"frostbite": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -767,19 +780,6 @@
 				]
 			}
 		},
-		"ghast": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'ghast'}}}"
-						}
-					}
-				]
-			}
-		},
 		"charging_ghast": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -788,6 +788,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'charging_ghast'}}}"
+						}
+					}
+				]
+			}
+		},
+		"ghast": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'ghast'}}}"
 						}
 					}
 				]
@@ -975,6 +988,19 @@
 				]
 			}
 		},
+		"illusioner": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'illusioner'}}}"
+						}
+					}
+				]
+			}
+		},
 		"iron_golem": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -1053,6 +1079,32 @@
 				]
 			}
 		},
+		"brown_mooshroom": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'brown_mooshroom'}}}"
+						}
+					}
+				]
+			}
+		},
+		"red_mooshroom": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'red_mooshroom'}}}"
+						}
+					}
+				]
+			}
+		},
 		"mule": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -1092,71 +1144,6 @@
 				]
 			}
 		},
-		"phantom": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'phantom'}}}"
-						}
-					}
-				]
-			}
-		},
-		"cold_pig": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cold_pig'}}}"
-						}
-					}
-				]
-			}
-		},
-		"pig": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'pig'}}}"
-						}
-					}
-				]
-			}
-		},
-		"warm_pig": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'warm_pig'}}}"
-						}
-					}
-				]
-			}
-		},
-		"panda": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'panda'}}}"
-						}
-					}
-				]
-			}
-		},
 		"aggressive_panda": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -1191,6 +1178,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'lazy_panda'}}}"
+						}
+					}
+				]
+			}
+		},
+		"panda": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'panda'}}}"
 						}
 					}
 				]
@@ -1308,6 +1308,58 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'red_parrot'}}}"
+						}
+					}
+				]
+			}
+		},
+		"phantom": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'phantom'}}}"
+						}
+					}
+				]
+			}
+		},
+		"cold_pig": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cold_pig'}}}"
+						}
+					}
+				]
+			}
+		},
+		"pig": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'pig'}}}"
+						}
+					}
+				]
+			}
+		},
+		"warm_pig": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'warm_pig'}}}"
 						}
 					}
 				]
@@ -1477,32 +1529,6 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'ravager'}}}"
-						}
-					}
-				]
-			}
-		},
-		"red_mooshroom": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'red_mooshroom'}}}"
-						}
-					}
-				]
-			}
-		},
-		"brown_mooshroom": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'brown_mooshroom'}}}"
 						}
 					}
 				]
@@ -1742,14 +1768,144 @@
 				]
 			}
 		},
-		"shulker": {
+		"black_shulker": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'shulker'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'black_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"blue_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'blue_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"brown_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'brown_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"cyan_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cyan_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"gray_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'gray_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"green_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'green_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"light_blue_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'light_blue_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"light_gray_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'light_gray_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"lime_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'lime_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"magenta_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'magenta_shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"orange_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'orange_shulker'}}}"
 						}
 					}
 				]
@@ -1781,149 +1937,6 @@
 				]
 			}
 		},
-		"magenta_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'magenta_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"brown_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'brown_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"black_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'black_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"white_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'white_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"gray_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'gray_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"light_gray_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'light_gray_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"blue_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'blue_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"light_blue_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'light_blue_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"cyan_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cyan_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"green_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'green_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
-		"lime_shulker": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'lime_shulker'}}}"
-						}
-					}
-				]
-			}
-		},
 		"red_shulker": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -1937,14 +1950,27 @@
 				]
 			}
 		},
-		"orange_shulker": {
+		"shulker": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'orange_shulker'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'shulker'}}}"
+						}
+					}
+				]
+			}
+		},
+		"white_shulker": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'white_shulker'}}}"
 						}
 					}
 				]
@@ -2028,19 +2054,6 @@
 				]
 			}
 		},
-		"snow_golem_pumpkin": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'snow_golem_pumpkin'}}}"
-						}
-					}
-				]
-			}
-		},
 		"snow_golem": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2049,6 +2062,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'snow_golem'}}}"
+						}
+					}
+				]
+			}
+		},
+		"snow_golem_pumpkin": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'snow_golem_pumpkin'}}}"
 						}
 					}
 				]
@@ -2093,19 +2119,6 @@
 				]
 			}
 		},
-		"strider": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'strider'}}}"
-						}
-					}
-				]
-			}
-		},
 		"cold_strider": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2114,6 +2127,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'cold_strider'}}}"
+						}
+					}
+				]
+			}
+		},
+		"strider": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'strider'}}}"
 						}
 					}
 				]
@@ -2223,19 +2249,6 @@
 				]
 			}
 		},
-		"vex": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'vex'}}}"
-						}
-					}
-				]
-			}
-		},
 		"charging_vex": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2249,14 +2262,14 @@
 				]
 			}
 		},
-		"unemployed_villager": {
+		"vex": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'unemployed_villager'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'vex'}}}"
 						}
 					}
 				]
@@ -2431,6 +2444,19 @@
 				]
 			}
 		},
+		"unemployed_villager": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'unemployed_villager'}}}"
+						}
+					}
+				]
+			}
+		},
 		"weaponsmith_villager": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2496,14 +2522,14 @@
 				]
 			}
 		},
-		"wither": {
+		"armoured_invulnerable_wither": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'wither'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armoured_invulnerable_wither'}}}"
 						}
 					}
 				]
@@ -2514,22 +2540,9 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:wither_skeleton_skull",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armoured_wither'}}}"
-						}
-					}
-				]
-			}
-		},
-		"armoured_invulnerable_wither": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armoured_invulnerable_wither'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'armoured_wither'}}}"
 						}
 					}
 				]
@@ -2548,12 +2561,25 @@
 				]
 			}
 		},
-		"wither_skeleton": {
+		"wither": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'wither'}}}"
+						}
+					}
+				]
+			}
+		},
+		"wither_skeleton": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:wither_skeleton_skull",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'wither_skeleton'}}}"
 						}
@@ -2834,19 +2860,6 @@
 				]
 			}
 		},
-		"zombie_nautilus": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'zombie_nautilus'}}}"
-						}
-					}
-				]
-			}
-		},
 		"warm_zombie_nautilus": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2860,14 +2873,14 @@
 				]
 			}
 		},
-		"unemployed_zombie_villager": {
+		"zombie_nautilus": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
 						"items": "minecraft:player_head",
 						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'unemployed_zombie_villager'}}}"
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'zombie_nautilus'}}}"
 						}
 					}
 				]
@@ -3042,6 +3055,19 @@
 				]
 			}
 		},
+		"unemployed_zombie_villager": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mob_head:{type:'unemployed_zombie_villager'}}}"
+						}
+					}
+				]
+			}
+		},
 		"weaponsmith_zombie_villager": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -3063,32 +3089,6 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mob_head:{type:'zombified_piglin'}}}"
-						}
-					}
-				]
-			}
-		},
-		"creaking": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'creaking'}}}"
-						}
-					}
-				]
-			}
-		},
-		"illusioner": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "minecraft:player_head",
-						"predicates": {
-							"minecraft:custom_data": "{pandamium:{mob_head:{type:'illusioner'}}}"
 						}
 					}
 				]

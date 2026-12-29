@@ -6,7 +6,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:lime_concrete_slab"
+						"items": "minecraft:lime_concrete"
 					}
 				]
 			}

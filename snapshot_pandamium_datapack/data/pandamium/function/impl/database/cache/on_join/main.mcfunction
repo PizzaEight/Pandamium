@@ -56,3 +56,13 @@ execute if score @s particles_data.trail.type matches 1.. run function pandamium
 #> Initialise Flair
 execute if predicate pandamium:can_have_flair unless data storage pandamium.db.players:io selected.entry.data.flair.type{} run function pandamium:impl/database/cache/on_join/cache_flair with storage pandamium.db.players:io selected.entry.data.flair
 execute if predicate pandamium:can_have_flair if data storage pandamium.db.players:io selected.entry.data.flair.type{} run function pandamium:impl/database/cache/on_join/cache_flair_inlined
+#> Dynamic Warp Triggers: refresh warps owned by or shared with the joining player
+# (the loop resolves owner usernames via the database, so preserve the selection)
+data modify storage pandamium:temp warp_io_save set from storage pandamium.db.players:io selected
+$data modify storage pandamium:temp warp_jl set value {viewer:$(id),index:0}
+function pandamium:impl/warp_triggers/on_join/step with storage pandamium:temp warp_jl
+data remove storage pandamium.db.players:io selected
+data modify storage pandamium.db.players:io selected set from storage pandamium:temp warp_io_save
+data remove storage pandamium:temp warp_io_save
+#> Refresh every online player's tpa & mail triggers so all clients pick up the joiner
+function pandamium:impl/database/cache/refresh_all_tpa_mail/main

@@ -143,6 +143,19 @@
 				]
 			}
 		},
+		"jigsaw": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mini_block:{type:\"jigsaw\"}}}"
+						}
+					}
+				]
+			}
+		},
 		"spawner": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -398,6 +411,19 @@
 						"items": "minecraft:player_head",
 						"predicates": {
 							"minecraft:custom_data": "{pandamium:{mini_block:{type:\"ominous_trial_spawner\"}}}"
+						}
+					}
+				]
+			}
+		},
+		"end_portal_frame": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:player_head",
+						"predicates": {
+							"minecraft:custom_data": "{pandamium:{mini_block:{type:\"end_portal_frame\"}}}"
 						}
 					}
 				]

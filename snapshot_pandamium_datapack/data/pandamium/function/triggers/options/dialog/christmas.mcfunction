@@ -1,48 +1,6 @@
-#> Opens the Christmas category of the Options menu (only reachable during December).
-# The seasonal options get their own category instead of being inputs of the Gameplay dialog because
-# the Gameplay dialog's Done action can only carry 6 option digits (see read_dialog_inputs/main).
-data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog set value \
-{\
-    type: "minecraft:confirmation",\
-    title: "Pandamium Christmas Options",\
-    external_title: "Christmas...",\
-    body: {type:"minecraft:plain_message",contents:"If On, christmas mobs will spawn around you during December.\nIf Decreased, they will spawn at half the usual rate.",width:400},\
-    inputs:[\
-        {\
-            type: "minecraft:single_option",\
-            key: "disable_christmas_mobs",\
-            label: "Christmas Mobs",\
-            options: [\
-                {\
-                    id: "0",\
-                    display: {translate:"options.on"}\
-                },\
-                {\
-                    id: "2",\
-                    display: {text:"Decreased"}\
-                },\
-                {\
-                    id: "1",\
-                    display: {translate:"options.off"}\
-                }\
-            ]\
-        }\
-    ],\
-    yes: {\
-        label: "Ignore Changes",\
-        action: {\
-            type: "run_command",\
-            command: "/trigger options"\
-        }\
-    },\
-    no: {\
-        label: "Apply Changes",\
-        action: {\
-            type: "dynamic/run_command",\
-            template: "trigger options set -10000000$(disable_christmas_mobs)5"\
-        }\
-    }\
-}
-execute if score @s optn.disable_christmas_mobs matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_christmas_mobs"}].options[2].initial set value true
-execute if score @s optn.disable_christmas_mobs matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.inputs[{key:"disable_christmas_mobs"}].options[1].initial set value true
+#> Builds the Christmas options dialog (only reachable during December).
+data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog set value {type:"minecraft:multi_action",title:"Pandamium Christmas Options",external_title:"Christmas...",body:{type:"minecraft:plain_message",contents:"",width:400},pause:false,after_action:"none",columns:1,actions:[{width: 200,label:[{text:"Christmas Mobs: ",color:"aqua"}],tooltip:[{text:"If On, christmas mobs will spawn around you during December.\nIf Decreased, they will spawn at half the usual rate.\nThis option is only available in December.\n• On (Default)\n• Decreased\n• Off",color:"white"}],action:{type:"minecraft:run_command",command:"trigger options set -100501"}}],exit_action:{label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger options set -100010"}}}
+execute unless score @s optn.disable_christmas_mobs matches 1..2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[0].label append value {translate:"options.on",color:"yellow",bold:true}
+execute if score @s optn.disable_christmas_mobs matches 2 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[0].label append value {text:"Decreased",color:"yellow",bold:true}
+execute if score @s optn.disable_christmas_mobs matches 1 run data modify storage pandamium:local functions."pandamium:triggers/options/*".dialog.actions[0].label append value {translate:"options.off",color:"yellow",bold:true}
 function pandamium:triggers/options/dialog/show with storage pandamium:local functions."pandamium:triggers/options/*"

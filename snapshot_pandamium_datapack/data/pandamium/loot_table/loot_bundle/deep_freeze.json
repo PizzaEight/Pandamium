@@ -1,0 +1,188 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:light_blue_bundle",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "color": "#2FD8E8",
+                "italic": false,
+                "text": "Deep Freeze Loot Bundle"
+              }
+            },
+            {
+              "type": "minecraft:set_contents",
+              "component": "minecraft:bundle_contents",
+              "entries": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 6,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:icicle"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 6,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:brittle_ice"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 4,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:ice_ball"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 48,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:icicle"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:brittle_ice"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:ice_ball"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:packed_ice_bricks"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:packed_ice_brick_slab"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:packed_ice_brick_stairs"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:packed_ice_brick_wall"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:chiseled_packed_ice"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:snowball"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:snow_block"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:packed_ice"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:ice"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:snow_brick_slab"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:snow_brick_stairs"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:snow_brick_wall"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:packed_ice_brick_slab"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:polished_calcite"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 4,
+                            "name": "minecraft:polished_calcite_bricks"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_slab"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_stairs"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_wall"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_slab"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_wall"
+                          },
+                          {
+                            "type": "minecraft:item",
+                            "weight": 2,
+                            "name": "minecraft:polished_calcite_stairs"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

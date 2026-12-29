@@ -1,77 +1,159 @@
 {
-  "type": "minecraft:notice",
-  "title": "Mini Blocks",
-  "external_title": "Mini Blocks",
-  "body": [
-    {
-      "type": "minecraft:plain_message",
-      "contents": {
-        "text": "Mini Blocks",
-        "bold": true,
-        "color": "dark_green"
-      },
-      "width": 500
-    },
-    {
-      "type": "minecraft:plain_message",
-      "contents": {
-        "text": "                                                      ",
-        "underlined": true,
-        "color": "white"
-      },
-      "width": 500
-    },
-    {
-      "type": "minecraft:plain_message",
-      "contents": [
-        {
-          "text": "",
-          "bold": false,
-          "color": "gold"
-        },
-        {
-          "text": "Mini Blocks",
-          "bold": true,
-          "color": "gold"
-        },
-        "\n\n",
-        {
-          "text": "Putting any block, and some items, in a stonecutter allows you to get Mini Blocks",
-          "color": "gray"
-        },
-         "\n\n",
-        {
-          "text": "These are basically Player Heads with the texture of blocks.",
-          "color": "gray"
-        },
-        "\n\n",
-        {
-          "text": "You can use them to add more detail to your builds",
-          "color": "gray"
-        }
-      ],
-      "width": 500
-    },
-    {
-      "type": "minecraft:plain_message",
-      "contents": {
-        "text": "                                                      ",
-        "underlined": true,
-        "color": "white"
-      },
-      "width": 500
-    }
-  ],
-  "can_close_with_escape": true,
-  "pause": false,
-  "after_action": "none",
-  "action": {
-    "label": {
-      "translate": "gui.back"
-    },
-    "action": {
-      "type": "minecraft:run_command",
-      "command": "trigger help set 8"
-    }
-  }
+	"type": "minecraft:notice",
+	"title": "Mini Blocks",
+	"external_title": "Mini Blocks",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Mini Blocks",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Mini Blocks",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "Putting any block, and some items, in a stonecutter allows you to get Mini Blocks",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "These are basically Player Heads with the texture of blocks.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "You can use them to add more detail to your builds",
+					"color": "gray"
+				},
+				"\n\n",
+				"\n\n",
+				{
+					"text": "Collect Them All",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "For the complete list of mini blocks, previews, and answers to frequently asked questions, visit our ",
+					"color": "gray"
+				},
+				{
+					"text": "Website",
+					"bold": true,
+					"color": "blue",
+					"underlined": true,
+					"hover_event": {
+						"action": "show_text",
+						"value": {
+							"text": "Click to visit our Website's page on Mini Blocks"
+						}
+					},
+					"click_event": {
+						"action": "open_url",
+						"url": "https://www.pandamium.net/mini-blocks"
+					}
+				},
+				{
+					"text": ".",
+					"color": "gray"
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "[View All Mini Blocks]",
+					"bold": true,
+					"color": "aqua",
+					"underlined": true,
+					"hover_event": {
+						"action": "show_text",
+						"value": {
+							"text": "Click to view every Mini Block"
+						}
+					},
+					"click_event": {
+						"action": "run_command",
+						"command": "trigger help set 31"
+					}
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				"\n\n",
+				{
+					"text": "The Mini Blocks from unobtainable blocks can be sold by Wandering Traders for 8 Emeralds.",
+					"color": "gray"
+				},
+				"\n\n",
+				{
+					"text": "[View All Traded Mini Blocks]",
+					"bold": true,
+					"color": "aqua",
+					"underlined": true,
+					"hover_event": {
+						"action": "show_text",
+						"value": {
+							"text": "Click to view every Mini Block sold by Wandering Traders"
+						}
+					},
+					"click_event": {
+						"action": "run_command",
+						"command": "trigger help set 32"
+					}
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 8"
+		}
+	}
 }

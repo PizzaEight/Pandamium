@@ -54,8 +54,6 @@ function pandamium:startup/temporary_database_fix/main
 execute in pandamium:staff_world run setblock 6 64 3 oak_wall_sign[facing=west]{front_text:{messages:["",{bold:true,click_event:{action:"run_command",command:"function pandamium:impl/jail_items/restore_lore/main"},text:"[Restore Lore]"},"",""]},is_waxed:true} strict
 # generate guidebook data
 function pandamium:startup/store_guidebook_contents
-# store special characters
-function pandamium:startup/store_special_characters
 # check for leader board monthly reset (function checks date)
 #function pandamium:impl/leaderboards/on_month_start/main
 # get a list of all enabled data packs

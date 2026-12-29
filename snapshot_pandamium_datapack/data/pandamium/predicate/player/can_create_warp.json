@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    "pandamium:player/min_gameplay_perms/supporter",
+    {
+      "type": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "can_create_warp": {
+          "min": 1
+        }
+      }
+    }
+  ]
+}

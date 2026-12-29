@@ -29,7 +29,7 @@ data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog
                     },\
                     "click_event": {\
                         "action": "run_command",\
-                        "command": "trigger vote"\
+                        "command": "trigger vote set -82"\
                     }\
                 }\
             ],\
@@ -275,24 +275,36 @@ data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog
 			],\
 			"action": {\
 				"type": "minecraft:open_url",\
-				"url": "https://www.pandamium.net/vote/snapshot"\
+				"url": "https://www.pandamium.com/vote/snapshot"\
 			}\
 		}\
 	],\
 	"pause": false,\
 	"after_action": "none",\
 	"exit_action": {\
-		"label": {\
-			"translate": "gui.done"\
-		},\
+		"label": "Close",\
 		"action": {\
 			"type": "minecraft:run_command",\
-			"command": "/trigger options set -100000"\
+			"command": "trigger vote set -71"\
 		}\
 	}\
 }
+# Dynamic exit (mirrors triggers/options/dialog/main_menu): Done returns to the
+# menu recorded in vote.dialog_origin (1..10, set by the -61..-70 entry codes in
+# logic). Keep the route until this root is exited; the refresh click returns
+# via the -82 preserve code.
+execute if score @s vote.dialog_origin matches 1 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -72"}}
+execute if score @s vote.dialog_origin matches 2 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -73"}}
+execute if score @s vote.dialog_origin matches 3 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -74"}}
+execute if score @s vote.dialog_origin matches 4 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -75"}}
+execute if score @s vote.dialog_origin matches 5 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -76"}}
+execute if score @s vote.dialog_origin matches 6 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -77"}}
+execute if score @s vote.dialog_origin matches 7 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -78"}}
+execute if score @s vote.dialog_origin matches 8 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -79"}}
+execute if score @s vote.dialog_origin matches 9 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -80"}}
+execute if score @s vote.dialog_origin matches 10 run data modify storage pandamium:local functions."pandamium:triggers/vote/*".dialog.exit_action set value {label:{translate:"gui.done"},action:{type:"minecraft:run_command",command:"trigger vote set -81"}}
 execute if score @s votes matches 1.. run function pandamium:utils/resolve_text_component {write_to:'storage pandamium:local functions."pandamium:triggers/vote/*".dialog.body[2].contents[{__votes__:true}]',text_component:{bold:true,score:{name:"@s",objective:"votes"}}}
 execute if score @s monthly_votes matches 1.. run function pandamium:utils/resolve_text_component {write_to:'storage pandamium:local functions."pandamium:triggers/vote/*".dialog.body[2].contents[{__monthly_votes__:true}]',text_component:{bold:true,score:{name:"@s",objective:"monthly_votes"}}}
 execute if score @s yearly_votes matches 1.. run function pandamium:utils/resolve_text_component {write_to:'storage pandamium:local functions."pandamium:triggers/vote/*".dialog.body[2].contents[{__yearly_votes__:true}]',text_component:{bold:true,score:{name:"@s",objective:"yearly_votes"}}}
-execute if score @s vote_credits matches 1.. run function pandamium:utils/resolve_text_component {write_to:'storage pandamium:local functions."pandamium:triggers/vote/*".dialog.body[2].contents[{__vote_credits__:true}]',text_component:{bold:true,score:{name:"@s",objective:"vote_credits"}}}
+execute if score @s reward_credits matches 1.. run function pandamium:utils/resolve_text_component {write_to:'storage pandamium:local functions."pandamium:triggers/vote/*".dialog.body[2].contents[{__reward_credits__:true}]',text_component:{bold:true,score:{name:"@s",objective:"reward_credits"}}}
 function pandamium:utils/show_dialog with storage pandamium:local functions."pandamium:triggers/vote/*"

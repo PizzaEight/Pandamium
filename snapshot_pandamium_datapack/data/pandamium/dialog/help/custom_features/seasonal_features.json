@@ -1,0 +1,115 @@
+{
+	"type": "minecraft:notice",
+	"title": "Seasonal Features",
+	"external_title": "Seasonal Features",
+	"body": [
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "Seasonal Features",
+				"bold": true,
+				"color": "dark_green"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Flying Eyeballs",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "During October, Flying Eyeballs appear in the world, dropping Halloween Fireworks when killed. Keep an eye out for these spooky floating visitors!",
+					"color": "gray"
+				},
+				{
+					"text": "\n\nYou can turn them off by typing /trigger options, clicking Halloween and toggling Flying Eyeballs Off",
+					"color": "gray",
+					"italic": true
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": [
+				{
+					"text": "",
+					"bold": false,
+					"color": "gold"
+				},
+				{
+					"text": "Christmas Mobs",
+					"bold": true,
+					"color": "gold"
+				},
+				"\n\n",
+				{
+					"text": "During the December, festive mobs will spawn at night with holiday-themed heads.\n Sometimes they might bring gifts!",
+					"color": "gray"
+				},
+				{
+					"text": "\n\nYou can turn them off by typing /trigger options, clicking Christmas and toggling Christmas Mobs Off",
+					"color": "gray",
+					"italic": true
+				},
+				"\n\n",
+				{
+					"text": "[View All Christmas Mini Blocks]",
+					"bold": true,
+					"color": "aqua",
+					"underlined": true,
+					"hover_event": {
+						"action": "show_text",
+						"value": {
+							"text": "Click to view every Christmas Mini Block"
+						}
+					},
+					"click_event": {
+						"action": "run_command",
+						"command": "trigger help set 28"
+					}
+				}
+			],
+			"width": 500
+		},
+		{
+			"type": "minecraft:plain_message",
+			"contents": {
+				"text": "                                                      ",
+				"underlined": true,
+				"color": "white"
+			},
+			"width": 500
+		}
+	],
+	"can_close_with_escape": true,
+	"pause": false,
+	"after_action": "none",
+	"action": {
+		"label": {
+			"translate": "gui.done"
+		},
+		"action": {
+			"type": "run_command",
+			"command": "/trigger help set 8"
+		}
+	}
+}

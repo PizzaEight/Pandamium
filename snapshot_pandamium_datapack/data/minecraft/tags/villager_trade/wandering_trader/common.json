@@ -8,6 +8,7 @@
     "minecraft:wandering_trader/emerald_corner_structure_block_mini_block",
     "minecraft:wandering_trader/emerald_data_structure_block_mini_block",
     "minecraft:wandering_trader/emerald_load_structure_block_mini_block",
+    "minecraft:wandering_trader/emerald_jigsaw_mini_block",
     "minecraft:wandering_trader/emerald_spawner_mini_block",
     "minecraft:wandering_trader/emerald_active_trial_spawner_mini_block",
     "minecraft:wandering_trader/emerald_inactive_trial_spawner_mini_block",
@@ -28,6 +29,7 @@
     "minecraft:wandering_trader/emerald_start_test_block_mini_block",
     "minecraft:wandering_trader/emerald_test_instance_block_mini_block",
     "minecraft:wandering_trader/emerald_ominous_trial_spawner_mini_block",
-    "minecraft:wandering_trader/emerald_missing_texture_mini_block"
+    "minecraft:wandering_trader/emerald_missing_texture_mini_block",
+    "minecraft:wandering_trader/emerald_end_portal_frame_mini_block"
   ]
 }

@@ -71,6 +71,15 @@
 			24
 		]
 	},
+	"minecraft:dappled_forest": {
+		"color_dec": 14641191,
+		"color_hex": "#DF6827",
+		"color_rgb": [
+			223,
+			104,
+			39
+		]
+	},
 	"minecraft:dark_forest": {
 		"color_dec": 5877296,
 		"color_hex": "#59AE30",
@@ -233,6 +242,16 @@
 			128,
 			180,
 			151
+		]
+	},
+	"minecraft:ice_caves": {
+		"underground": true,
+		"color_dec": 4893908,
+		"color_hex": "#4AACD4",
+		"color_rgb": [
+			74,
+			172,
+			212
 		]
 	},
 	"minecraft:ice_spikes": {
@@ -477,6 +496,16 @@
 			109,
 			163,
 			107
+		]
+	},
+	"minecraft:sulfur_caves": {
+		"underground": true,
+		"color_dec": 11913019,
+		"color_hex": "#B5C73B",
+		"color_rgb": [
+			181,
+			199,
+			59
 		]
 	},
 	"minecraft:sunflower_plains": {

@@ -80,10 +80,10 @@ data modify storage pandamium:dictionary flair_menu set value {\
         {type: "minecraft:plain_message",contents: [{text:"[Reset Colour]",hover_event:{action:"show_text",value:"Click to reset flair colour"},click_event:{action:"run_command",command:"trigger flair set -2"}},"   ",{text:"[Remove Flair]",hover_event:{action:"show_text",value:[{text:"Click to remove your flair"}]},click_event:{action:"run_command",command:"trigger flair set -1"}}]}\
     ],\
     exit_action: {\
-        "label": "Done",\
+        "label": {translate:"gui.done"},\
         "action": {\
-        "type": "run_command",\
-        "command": "/trigger flair set -3"\
+            "type": "minecraft:show_dialog",\
+            "dialog": "pandamium:supporter_features"\
         }\
     },\
     pause: false,\

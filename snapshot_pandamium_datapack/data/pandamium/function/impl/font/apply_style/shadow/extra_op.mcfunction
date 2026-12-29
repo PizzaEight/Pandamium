@@ -1,0 +1,3 @@
+# Operates on pandamium:temp shadow_entry according to pandamium:temp shadow_op.mode.
+execute if data storage pandamium:temp shadow_entry.shadow_color if data storage pandamium:temp shadow_op{mode:"remove"} run data remove storage pandamium:temp shadow_entry.shadow_color
+execute if data storage pandamium:temp shadow_entry.shadow_color if data storage pandamium:temp shadow_op{mode:"set"} run function pandamium:impl/font/apply_style/shadow/extra_op_set

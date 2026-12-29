@@ -1,6 +1,6 @@
 # arguments: alias, trigger_name, target_selector, trigger_value
 # check if alias exists
-$execute unless data storage pandamium.dynamic_triggers:data aliases[{alias:"$(alias)",trigger_name:"$(trigger_name)"}] run return fail
+$execute unless data storage pandamium.dynamic_triggers:data aliases[{alias:"$(alias)",trigger_name:"$(trigger_name)"}] run return 0
 # init
 $data modify storage pandamium:temp alias_target_entry set value {target_selector:"$(target_selector)",trigger_value:$(trigger_value)}
 # generate uuid
@@ -15,9 +15,12 @@ $execute unless data storage pandamium:temp alias_target_entry{target_selector:"
 execute store result storage pandamium.dynamic_triggers:data macros.main.entries[-1].index int 1 run scoreboard players get <index> variable
 data modify storage pandamium.dynamic_triggers:data macros.main.entries[-1].uuid set from storage pandamium:temp alias_target_entry.uuid
 function pandamium:impl/dynamic_triggers/add_alias_target/set_lines with storage pandamium.dynamic_triggers:data macros.main.entries[-1]
-# update macros.main.upper_bound
+# update macros.main.upper_bound (CEIL to the next multiple of 10, NOT floor:
+# macros/main/<N> dispatches exactly N slots, so floor left the last count%10 appended
+# targets permanently dead - warp targets are single-entry and always landed in that tail)
 execute store result score <total_main> variable store result score <offset> variable if data storage pandamium.dynamic_triggers:data macros.main.entries[]
-scoreboard players operation <offset> variable %= #-10 constant
+scoreboard players operation <offset> variable %= #10 constant
+execute if score <offset> variable matches 1.. run scoreboard players operation <offset> variable -= #10 constant
 execute store result storage pandamium.dynamic_triggers:data macros.main.upper_bound int 1 run scoreboard players operation <total_main> variable -= <offset> variable
 # debug info
 #execute unless entity @a[scores={send_extra_debug_info=2..},limit=1] run return 0

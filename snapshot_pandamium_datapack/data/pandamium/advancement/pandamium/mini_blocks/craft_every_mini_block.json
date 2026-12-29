@@ -38,6 +38,12 @@
 				"recipes": "pandamium:mini_blocks/acacia_log/acacia_log"
 			}
 		},
+		"acacia_log/acacia_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/acacia_log/acacia_log_horizontal"
+			}
+		},
 		"acacia_planks/acacia_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -140,10 +146,22 @@
 				"recipes": "pandamium:mini_blocks/azalea_leaves/azalea_leaves"
 			}
 		},
+		"baked_potato/baked_potato": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/baked_potato/baked_potato"
+			}
+		},
 		"bamboo_block/bamboo_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/bamboo_block/bamboo_block"
+			}
+		},
+		"bamboo_block/bamboo_block_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/bamboo_block/bamboo_block_horizontal"
 			}
 		},
 		"bamboo_mosaic/bamboo_mosaic": {
@@ -188,10 +206,28 @@
 				"recipes": "pandamium:mini_blocks/basalt/basalt"
 			}
 		},
+		"basalt/basalt_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/basalt/basalt_horizontal"
+			}
+		},
 		"beacon/beacon": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/beacon/beacon"
+			}
+		},
+		"bee_nest/empty_bee_nest": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/bee_nest/empty_bee_nest"
+			}
+		},
+		"bee_nest/honey_filled_bee_nest": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/bee_nest/honey_filled_bee_nest"
 			}
 		},
 		"beehive/empty_beehive": {
@@ -212,18 +248,6 @@
 				"recipes": "pandamium:mini_blocks/beetroot_soup/beetroot_soup"
 			}
 		},
-		"bee_nest/empty_bee_nest": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/bee_nest/empty_bee_nest"
-			}
-		},
-		"bee_nest/honey_filled_bee_nest": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/bee_nest/honey_filled_bee_nest"
-			}
-		},
 		"bell/bell": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -242,6 +266,12 @@
 				"recipes": "pandamium:mini_blocks/birch_log/birch_log"
 			}
 		},
+		"birch_log/birch_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/birch_log/birch_log_horizontal"
+			}
+		},
 		"birch_planks/birch_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -252,12 +282,6 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/birch_wood/birch_wood"
-			}
-		},
-		"blackstone/blackstone": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/blackstone/blackstone"
 			}
 		},
 		"black_bed/black_bed": {
@@ -312,6 +336,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/black_wool/black_wool"
+			}
+		},
+		"blackstone/blackstone": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/blackstone/blackstone"
 			}
 		},
 		"blast_furnace/blast_furnace": {
@@ -470,6 +500,30 @@
 				"recipes": "pandamium:mini_blocks/bricks/bricks"
 			}
 		},
+		"brittle_ice/brittle_ice": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/brittle_ice/brittle_ice"
+			}
+		},
+		"brittle_ice/brittle_ice_1": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/brittle_ice/brittle_ice_1"
+			}
+		},
+		"brittle_ice/brittle_ice_2": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/brittle_ice/brittle_ice_2"
+			}
+		},
+		"brittle_ice/brittle_ice_3": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/brittle_ice/brittle_ice_3"
+			}
+		},
 		"brown_bed/brown_bed": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -524,6 +578,12 @@
 				"recipes": "pandamium:mini_blocks/brown_glazed_terracotta/brown_glazed_terracotta"
 			}
 		},
+		"brown_mushroom/brown_mushroom": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/brown_mushroom/brown_mushroom"
+			}
+		},
 		"brown_mushroom_block/brown_mushroom_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -572,6 +632,12 @@
 				"recipes": "pandamium:mini_blocks/bundle/bundle"
 			}
 		},
+		"bush/bush": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/bush/bush"
+			}
+		},
 		"cactus/cactus": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -582,6 +648,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/cactus/flowering_cactus"
+			}
+		},
+		"cactus_flower/cactus_flower": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cactus_flower/cactus_flower"
 			}
 		},
 		"cake/cake": {
@@ -600,6 +672,30 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/calcite/calcite"
+			}
+		},
+		"calcite_pillar/calcite_pillar": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/calcite_pillar/calcite_pillar"
+			}
+		},
+		"calcite_pillar/calcite_pillar_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/calcite_pillar/calcite_pillar_horizontal"
+			}
+		},
+		"calibrated_sculk_sensor/calibrated_sculk_sensor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/calibrated_sculk_sensor/calibrated_sculk_sensor"
+			}
+		},
+		"calibrated_sculk_sensor/calibrated_sculk_sensor_active": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/calibrated_sculk_sensor/calibrated_sculk_sensor_active"
 			}
 		},
 		"cartography_table/cartography_table": {
@@ -662,6 +758,12 @@
 				"recipes": "pandamium:mini_blocks/cherry_log/cherry_log"
 			}
 		},
+		"cherry_log/cherry_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cherry_log/cherry_log_horizontal"
+			}
+		},
 		"cherry_planks/cherry_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -722,6 +824,12 @@
 				"recipes": "pandamium:mini_blocks/chiseled_bookshelf/filled_chiseled_bookshelf"
 			}
 		},
+		"chiseled_cinnabar/chiseled_cinnabar": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/chiseled_cinnabar/chiseled_cinnabar"
+			}
+		},
 		"chiseled_copper/chiseled_copper": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -738,6 +846,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/chiseled_nether_bricks/chiseled_nether_bricks"
+			}
+		},
+		"chiseled_packed_ice/chiseled_packed_ice": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/chiseled_packed_ice/chiseled_packed_ice"
 			}
 		},
 		"chiseled_polished_blackstone/chiseled_polished_blackstone": {
@@ -770,10 +884,22 @@
 				"recipes": "pandamium:mini_blocks/chiseled_sandstone/chiseled_sandstone"
 			}
 		},
+		"chiseled_soulshale/chiseled_soulshale": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/chiseled_soulshale/chiseled_soulshale"
+			}
+		},
 		"chiseled_stone_bricks/chiseled_stone_bricks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/chiseled_stone_bricks/chiseled_stone_bricks"
+			}
+		},
+		"chiseled_sulfur/chiseled_sulfur": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/chiseled_sulfur/chiseled_sulfur"
 			}
 		},
 		"chiseled_tuff/chiseled_tuff": {
@@ -812,6 +938,18 @@
 				"recipes": "pandamium:mini_blocks/chorus_fruit/chorus_plant"
 			}
 		},
+		"cinnabar/cinnabar": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cinnabar/cinnabar"
+			}
+		},
+		"cinnabar_bricks/cinnabar_bricks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cinnabar_bricks/cinnabar_bricks"
+			}
+		},
 		"clay/clay": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -822,6 +960,18 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/clay_ball/clay_ball"
+			}
+		},
+		"clock/clock_day": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/clock/clock_day"
+			}
+		},
+		"clock/clock_night": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/clock/clock_night"
 			}
 		},
 		"coal/coal": {
@@ -860,6 +1010,24 @@
 				"recipes": "pandamium:mini_blocks/cobblestone/cobblestone"
 			}
 		},
+		"cocoa/cocoa_pod_developing": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cocoa/cocoa_pod_developing"
+			}
+		},
+		"cocoa/cocoa_pod_mature": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cocoa/cocoa_pod_mature"
+			}
+		},
+		"cocoa/cocoa_pod_unripe": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/cocoa/cocoa_pod_unripe"
+			}
+		},
 		"cod_bucket/cod_bucket": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -872,10 +1040,22 @@
 				"recipes": "pandamium:mini_blocks/compass/compass"
 			}
 		},
-		"composter/composter": {
+		"composter/composter_empty": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/composter/composter"
+				"recipes": "pandamium:mini_blocks/composter/composter_empty"
+			}
+		},
+		"composter/composter_full": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/composter/composter_full"
+			}
+		},
+		"composter/composter_processed": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/composter/composter_processed"
 			}
 		},
 		"conduit/active_conduit": {
@@ -944,6 +1124,30 @@
 				"recipes": "pandamium:mini_blocks/copper_grate/copper_grate"
 			}
 		},
+		"copper_ingot/copper_ingots": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/copper_ingot/copper_ingots"
+			}
+		},
+		"copper_lantern/copper_lantern": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/copper_lantern/copper_lantern"
+			}
+		},
+		"copper_nautilus_armor/copper_nautilus_armor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/copper_nautilus_armor/copper_nautilus_armor"
+			}
+		},
+		"copper_nugget/copper_nugget": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/copper_nugget/copper_nugget"
+			}
+		},
 		"copper_ore/copper_ore": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1004,16 +1208,16 @@
 				"recipes": "pandamium:mini_blocks/crafter/crafter"
 			}
 		},
-		"crafter/triggered_crafter": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/crafter/triggered_crafter"
-			}
-		},
 		"crafter/powered_crafter": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/crafter/powered_crafter"
+			}
+		},
+		"crafter/triggered_crafter": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/crafter/triggered_crafter"
 			}
 		},
 		"crafting_table/crafting_table": {
@@ -1062,6 +1266,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/crimson_stem/crimson_stem"
+			}
+		},
+		"crimson_stem/crimson_stem_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/crimson_stem/crimson_stem_horizontal"
 			}
 		},
 		"crying_obsidian/crying_obsidian": {
@@ -1160,6 +1370,12 @@
 				"recipes": "pandamium:mini_blocks/dark_oak_log/dark_oak_log"
 			}
 		},
+		"dark_oak_log/dark_oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/dark_oak_log/dark_oak_log_horizontal"
+			}
+		},
 		"dark_oak_planks/dark_oak_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1208,6 +1424,12 @@
 				"recipes": "pandamium:mini_blocks/dead_tube_coral_block/dead_tube_coral_block"
 			}
 		},
+		"decorated_pot/decorated_pot_angler": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_angler"
+			}
+		},
 		"decorated_pot/decorated_pot_archer": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1226,16 +1448,124 @@
 				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_assortment"
 			}
 		},
+		"decorated_pot/decorated_pot_blade": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_blade"
+			}
+		},
+		"decorated_pot/decorated_pot_brewer": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_brewer"
+			}
+		},
+		"decorated_pot/decorated_pot_burn": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_burn"
+			}
+		},
+		"decorated_pot/decorated_pot_danger": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_danger"
+			}
+		},
+		"decorated_pot/decorated_pot_explorer": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_explorer"
+			}
+		},
+		"decorated_pot/decorated_pot_flow": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_flow"
+			}
+		},
+		"decorated_pot/decorated_pot_friend": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_friend"
+			}
+		},
+		"decorated_pot/decorated_pot_guster": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_guster"
+			}
+		},
+		"decorated_pot/decorated_pot_heart": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_heart"
+			}
+		},
+		"decorated_pot/decorated_pot_heartbreak": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_heartbreak"
+			}
+		},
+		"decorated_pot/decorated_pot_howl": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_howl"
+			}
+		},
+		"decorated_pot/decorated_pot_miner": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_miner"
+			}
+		},
+		"decorated_pot/decorated_pot_mourner": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_mourner"
+			}
+		},
+		"decorated_pot/decorated_pot_plenty": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_plenty"
+			}
+		},
 		"decorated_pot/decorated_pot_prize": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_prize"
 			}
 		},
+		"decorated_pot/decorated_pot_scrape": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_scrape"
+			}
+		},
+		"decorated_pot/decorated_pot_sheaf": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_sheaf"
+			}
+		},
+		"decorated_pot/decorated_pot_shelter": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_shelter"
+			}
+		},
 		"decorated_pot/decorated_pot_skull": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_skull"
+			}
+		},
+		"decorated_pot/decorated_pot_snort": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/decorated_pot/decorated_pot_snort"
 			}
 		},
 		"decorated_pot/plain_decorated_pot": {
@@ -1328,10 +1658,22 @@
 				"recipes": "pandamium:mini_blocks/deepslate_tiles/deepslate_tiles"
 			}
 		},
+		"diamond/diamond": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/diamond/diamond"
+			}
+		},
 		"diamond_block/diamond_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/diamond_block/diamond_block"
+			}
+		},
+		"diamond_nautilus_armor/diamond_nautilus_armor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/diamond_nautilus_armor/diamond_nautilus_armor"
 			}
 		},
 		"diamond_ore/diamond_ore": {
@@ -1382,6 +1724,12 @@
 				"recipes": "pandamium:mini_blocks/dragon_breath/dragon_breath"
 			}
 		},
+		"dragon_breath/dragon_fireball": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/dragon_breath/dragon_fireball"
+			}
+		},
 		"dried_ghast/dried_ghast": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1424,6 +1772,18 @@
 				"recipes": "pandamium:mini_blocks/dropper/dropper"
 			}
 		},
+		"dry_grass/dry_grass": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/dry_grass/dry_grass"
+			}
+		},
+		"echo_shard/echo_shard": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/echo_shard/echo_shard"
+			}
+		},
 		"egg/boiled_egg_in_eggcup": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1446,6 +1806,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/egg/egg_in_eggcup"
+			}
+		},
+		"emerald/emerald": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/emerald/emerald"
 			}
 		},
 		"emerald_block/emerald_block": {
@@ -1472,30 +1838,6 @@
 				"recipes": "pandamium:mini_blocks/enchanting_table/enchanting_table"
 			}
 		},
-		"ender_chest/ender_chest": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/ender_chest/ender_chest"
-			}
-		},
-		"ender_eye/ender_eye": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/ender_eye/ender_eye"
-			}
-		},
-		"ender_eye/end_portal_frame": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/ender_eye/end_portal_frame"
-			}
-		},
-		"ender_pearl/ender_pearl": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/ender_pearl/ender_pearl"
-			}
-		},
 		"end_crystal/end_crystal": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1518,6 +1860,30 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/end_stone_bricks/end_stone_bricks"
+			}
+		},
+		"ender_chest/ender_chest": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/ender_chest/ender_chest"
+			}
+		},
+		"ender_eye/ender_eye": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/ender_eye/ender_eye"
+			}
+		},
+		"ender_eye/ender_eye_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/ender_eye/ender_eye_horizontal"
+			}
+		},
+		"ender_pearl/ender_pearl": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/ender_pearl/ender_pearl"
 			}
 		},
 		"experience_bottle/experience_bottle": {
@@ -1568,6 +1934,12 @@
 				"recipes": "pandamium:mini_blocks/exposed_copper_grate/exposed_copper_grate"
 			}
 		},
+		"exposed_copper_lantern/exposed_copper_lantern": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/exposed_copper_lantern/exposed_copper_lantern"
+			}
+		},
 		"exposed_cut_copper/exposed_cut_copper": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1578,12 +1950,6 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/fermented_spider_eye/fermented_spider_eye"
-			}
-		},
-		"firework_rocket/firework_rocket": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/firework_rocket/firework_rocket"
 			}
 		},
 		"fire_charge/fire_charge": {
@@ -1598,10 +1964,28 @@
 				"recipes": "pandamium:mini_blocks/fire_coral_block/fire_coral_block"
 			}
 		},
+		"firefly_bush/firefly_bush": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/firefly_bush/firefly_bush"
+			}
+		},
+		"firework_rocket/firework_rocket": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/firework_rocket/firework_rocket"
+			}
+		},
 		"fletching_table/fletching_table": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/fletching_table/fletching_table"
+			}
+		},
+		"flower_pot/flower_pot": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/flower_pot/flower_pot"
 			}
 		},
 		"flowering_azalea/flowering_azalea": {
@@ -1614,12 +1998,6 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/flowering_azalea_leaves/flowering_azalea_leaves"
-			}
-		},
-		"flower_pot/flower_pot": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/flower_pot/flower_pot"
 			}
 		},
 		"furnace/furnace": {
@@ -1664,28 +2042,34 @@
 				"recipes": "pandamium:mini_blocks/glass_bottle/glass_bottle"
 			}
 		},
-		"glowstone/glowstone": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/glowstone/glowstone"
-			}
-		},
 		"glow_berries/glow_berry": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/glow_berries/glow_berry"
 			}
 		},
-		"golden_apple/golden_apple": {
+		"glowstone/glowstone": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/golden_apple/golden_apple"
+				"recipes": "pandamium:mini_blocks/glowstone/glowstone"
+			}
+		},
+		"glowstone_dust/glowstone_dust": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/glowstone_dust/glowstone_dust"
 			}
 		},
 		"gold_block/gold_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/gold_block/gold_block"
+			}
+		},
+		"gold_ingot/gold_ingots": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/gold_ingot/gold_ingots"
 			}
 		},
 		"gold_nugget/gold_nugget": {
@@ -1700,10 +2084,28 @@
 				"recipes": "pandamium:mini_blocks/gold_ore/gold_ore"
 			}
 		},
+		"golden_apple/golden_apple": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/golden_apple/golden_apple"
+			}
+		},
+		"golden_nautilus_armor/golden_nautilus_armor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/golden_nautilus_armor/golden_nautilus_armor"
+			}
+		},
 		"granite/granite": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/granite/granite"
+			}
+		},
+		"grass_block/dappled_forest_grass_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/grass_block/dappled_forest_grass_block"
 			}
 		},
 		"grass_block/grass_block": {
@@ -1716,6 +2118,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/grass_block/snowy_grass_block"
+			}
+		},
+		"grass_block/swamp_grass_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/grass_block/swamp_grass_block"
 			}
 		},
 		"gravel/dusted_suspicious_gravel": {
@@ -1856,10 +2264,22 @@
 				"recipes": "pandamium:mini_blocks/grindstone/wall_mounted_grindstone"
 			}
 		},
+		"gunpowder/gunpowder": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/gunpowder/gunpowder"
+			}
+		},
 		"hay_block/hay_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/hay_block/hay_block"
+			}
+		},
+		"hay_block/hay_block_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/hay_block/hay_block_horizontal"
 			}
 		},
 		"heart_of_the_sea/heart_of_the_sea": {
@@ -1874,16 +2294,10 @@
 				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core"
 			}
 		},
-		"heavy_core/heavy_core_rotated_forward": {
+		"heavy_core/heavy_core_horizontal": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core_rotated_forward"
-			}
-		},
-		"honeycomb_block/honeycomb_block": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/honeycomb_block/honeycomb_block"
+				"recipes": "pandamium:mini_blocks/heavy_core/heavy_core_horizontal"
 			}
 		},
 		"honey_block/honey_block": {
@@ -1896,6 +2310,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/honey_bottle/honey_bottle"
+			}
+		},
+		"honeycomb_block/honeycomb_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/honeycomb_block/honeycomb_block"
 			}
 		},
 		"hopper_minecart/hopper_minecart": {
@@ -1916,10 +2336,28 @@
 				"recipes": "pandamium:mini_blocks/ice/ice"
 			}
 		},
+		"ice_ball/ice_ball": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/ice_ball/ice_ball"
+			}
+		},
 		"iron_block/iron_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/iron_block/iron_block"
+			}
+		},
+		"iron_ingot/iron_ingots": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/iron_ingot/iron_ingots"
+			}
+		},
+		"iron_nautilus_armor/iron_nautilus_armor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/iron_nautilus_armor/iron_nautilus_armor"
 			}
 		},
 		"iron_nugget/iron_nugget": {
@@ -1976,6 +2414,12 @@
 				"recipes": "pandamium:mini_blocks/jungle_log/jungle_log"
 			}
 		},
+		"jungle_log/jungle_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/jungle_log/jungle_log_horizontal"
+			}
+		},
 		"jungle_planks/jungle_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -1986,6 +2430,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/jungle_wood/jungle_wood"
+			}
+		},
+		"lantern/lantern": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/lantern/lantern"
 			}
 		},
 		"lapis_block/lapis_block": {
@@ -2282,6 +2732,12 @@
 				"recipes": "pandamium:mini_blocks/mangrove_log/mangrove_log"
 			}
 		},
+		"mangrove_log/mangrove_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/mangrove_log/mangrove_log_horizontal"
+			}
+		},
 		"mangrove_planks/mangrove_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2318,6 +2774,12 @@
 				"recipes": "pandamium:mini_blocks/minecart/minecart"
 			}
 		},
+		"moss_block/moss_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/moss_block/moss_block"
+			}
+		},
 		"mossy_cobblestone/mossy_cobblestone": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2336,22 +2798,10 @@
 				"recipes": "pandamium:mini_blocks/mossy_stone_bricks/mossy_stone_bricks"
 			}
 		},
-		"moss_block/moss_block": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/moss_block/moss_block"
-			}
-		},
 		"mud/mud": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/mud/mud"
-			}
-		},
-		"muddy_mangrove_roots/muddy_mangrove_roots": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/muddy_mangrove_roots/muddy_mangrove_roots"
 			}
 		},
 		"mud_bricks/mud_brick": {
@@ -2364,6 +2814,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/mud_bricks/mud_bricks"
+			}
+		},
+		"muddy_mangrove_roots/muddy_mangrove_roots": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/muddy_mangrove_roots/muddy_mangrove_roots"
 			}
 		},
 		"mushroom_stem/mushroom_stem": {
@@ -2402,6 +2858,12 @@
 				"recipes": "pandamium:mini_blocks/music_disc_blocks/music_disc_blocks"
 			}
 		},
+		"music_disc_bounce/music_disc_bounce": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/music_disc_bounce/music_disc_bounce"
+			}
+		},
 		"music_disc_cat/music_disc_cat": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2430,6 +2892,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/music_disc_far/music_disc_far"
+			}
+		},
+		"music_disc_flurry/music_disc_flurry": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/music_disc_flurry/music_disc_flurry"
 			}
 		},
 		"music_disc_lava_chicken/music_disc_lava_chicken": {
@@ -2516,16 +2984,10 @@
 				"recipes": "pandamium:mini_blocks/mycelium/snowy_mycelium"
 			}
 		},
-		"netherite_block/netherite_block": {
+		"nautilus_shell/nautilus_shell": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/netherite_block/netherite_block"
-			}
-		},
-		"netherrack/netherrack": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/netherrack/netherrack"
+				"recipes": "pandamium:mini_blocks/nautilus_shell/nautilus_shell"
 			}
 		},
 		"nether_bricks/nether_bricks": {
@@ -2552,6 +3014,30 @@
 				"recipes": "pandamium:mini_blocks/nether_wart_block/nether_wart_block"
 			}
 		},
+		"netherite_block/netherite_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/netherite_block/netherite_block"
+			}
+		},
+		"netherite_ingot/netherite_ingots": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/netherite_ingot/netherite_ingots"
+			}
+		},
+		"netherite_nautilus_armor/netherite_nautilus_armor": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/netherite_nautilus_armor/netherite_nautilus_armor"
+			}
+		},
+		"netherrack/netherrack": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/netherrack/netherrack"
+			}
+		},
 		"note_block/note_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2574,6 +3060,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/oak_log/oak_log"
+			}
+		},
+		"oak_log/oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/oak_log/oak_log_horizontal"
 			}
 		},
 		"oak_planks/oak_planks": {
@@ -2648,6 +3140,12 @@
 				"recipes": "pandamium:mini_blocks/orange_glazed_terracotta/orange_glazed_terracotta"
 			}
 		},
+		"orange_poplar_leaves/orange_poplar_leaves": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/orange_poplar_leaves/orange_poplar_leaves"
+			}
+		},
 		"orange_shulker_box/orange_shulker_box": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2714,6 +3212,12 @@
 				"recipes": "pandamium:mini_blocks/oxidized_copper_grate/oxidized_copper_grate"
 			}
 		},
+		"oxidized_copper_lantern/oxidized_copper_lantern": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/oxidized_copper_lantern/oxidized_copper_lantern"
+			}
+		},
 		"oxidized_cut_copper/oxidized_cut_copper": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2724,6 +3228,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/packed_ice/packed_ice"
+			}
+		},
+		"packed_ice_bricks/packed_ice_bricks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/packed_ice_bricks/packed_ice_bricks"
 			}
 		},
 		"packed_mud/packed_mud": {
@@ -2750,6 +3260,12 @@
 				"recipes": "pandamium:mini_blocks/pale_oak_log/pale_oak_log"
 			}
 		},
+		"pale_oak_log/pale_oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/pale_oak_log/pale_oak_log_horizontal"
+			}
+		},
 		"pale_oak_planks/pale_oak_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2766,6 +3282,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/pearlescent_froglight/pearlescent_froglight"
+			}
+		},
+		"piglin_head/piglin_head": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/piglin_head/piglin_head"
 			}
 		},
 		"pink_bed/pink_bed": {
@@ -2834,6 +3356,12 @@
 				"recipes": "pandamium:mini_blocks/piston/piston"
 			}
 		},
+		"piston/piston_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/piston/piston_horizontal"
+			}
+		},
 		"pitcher_plant/pitcher_plant": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2858,6 +3386,12 @@
 				"recipes": "pandamium:mini_blocks/podzol/snowy_podzol"
 			}
 		},
+		"poisonous_potato/poisonous_potato": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/poisonous_potato/poisonous_potato"
+			}
+		},
 		"polished_andesite/polished_andesite": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2868,6 +3402,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/polished_basalt/polished_basalt"
+			}
+		},
+		"polished_basalt/polished_basalt_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/polished_basalt/polished_basalt_horizontal"
 			}
 		},
 		"polished_blackstone/polished_blackstone": {
@@ -2888,6 +3428,24 @@
 				"recipes": "pandamium:mini_blocks/polished_blackstone_bricks/polished_blackstone_bricks"
 			}
 		},
+		"polished_calcite/polished_calcite": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/polished_calcite/polished_calcite"
+			}
+		},
+		"polished_calcite_bricks/polished_calcite_bricks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/polished_calcite_bricks/polished_calcite_bricks"
+			}
+		},
+		"polished_cinnabar/polished_cinnabar": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/polished_cinnabar/polished_cinnabar"
+			}
+		},
 		"polished_deepslate/polished_deepslate": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -2906,16 +3464,58 @@
 				"recipes": "pandamium:mini_blocks/polished_granite/polished_granite"
 			}
 		},
+		"polished_sulfur/polished_sulfur": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/polished_sulfur/polished_sulfur"
+			}
+		},
 		"polished_tuff/polished_tuff": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/polished_tuff/polished_tuff"
 			}
 		},
+		"poplar_log/poplar_log": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/poplar_log/poplar_log"
+			}
+		},
+		"poplar_log/poplar_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/poplar_log/poplar_log_horizontal"
+			}
+		},
+		"poplar_planks/poplar_planks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/poplar_planks/poplar_planks"
+			}
+		},
+		"poplar_wood/poplar_wood": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/poplar_wood/poplar_wood"
+			}
+		},
 		"popped_chorus_fruit/popped_chorus_fruit": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/popped_chorus_fruit/popped_chorus_fruit"
+			}
+		},
+		"potato/potato": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/potato/potato"
+			}
+		},
+		"potent_sulfur/potent_sulfur": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/potent_sulfur/potent_sulfur"
 			}
 		},
 		"potion/water_bottle": {
@@ -3068,6 +3668,12 @@
 				"recipes": "pandamium:mini_blocks/purpur_pillar/purpur_pillar"
 			}
 		},
+		"purpur_pillar/purpur_pillar_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/purpur_pillar/purpur_pillar_horizontal"
+			}
+		},
 		"quartz/quartz": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3090,6 +3696,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/quartz_pillar/quartz_pillar"
+			}
+		},
+		"quartz_pillar/quartz_pillar_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/quartz_pillar/quartz_pillar_horizontal"
 			}
 		},
 		"rabbit_stew/rabbit_stew": {
@@ -3140,36 +3752,6 @@
 				"recipes": "pandamium:mini_blocks/recovery_compass/recovery_compass"
 			}
 		},
-		"redstone_block/redstone_block": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/redstone_block/redstone_block"
-			}
-		},
-		"redstone_lamp/lit_redstone_lamp": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/redstone_lamp/lit_redstone_lamp"
-			}
-		},
-		"redstone_lamp/redstone_lamp": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/redstone_lamp/redstone_lamp"
-			}
-		},
-		"redstone_ore/lit_redstone_ore": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/redstone_ore/lit_redstone_ore"
-			}
-		},
-		"redstone_ore/redstone_ore": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/redstone_ore/redstone_ore"
-			}
-		},
 		"red_bed/red_bed": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3200,6 +3782,12 @@
 				"recipes": "pandamium:mini_blocks/red_glazed_terracotta/red_glazed_terracotta"
 			}
 		},
+		"red_mushroom/red_mushroom": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/red_mushroom/red_mushroom"
+			}
+		},
 		"red_mushroom_block/red_mushroom_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3212,6 +3800,12 @@
 				"recipes": "pandamium:mini_blocks/red_nether_bricks/red_nether_bricks"
 			}
 		},
+		"red_poplar_leaves/red_poplar_leaves": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/red_poplar_leaves/red_poplar_leaves"
+			}
+		},
 		"red_sand/red_sand": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3222,6 +3816,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/red_sandstone/red_sandstone"
+			}
+		},
+		"red_shrub/red_shrub": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/red_shrub/red_shrub"
 			}
 		},
 		"red_shulker_box/red_shulker_box": {
@@ -3248,6 +3848,42 @@
 				"recipes": "pandamium:mini_blocks/red_wool/red_wool"
 			}
 		},
+		"redstone/redstone": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone/redstone"
+			}
+		},
+		"redstone_block/redstone_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone_block/redstone_block"
+			}
+		},
+		"redstone_lamp/lit_redstone_lamp": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone_lamp/lit_redstone_lamp"
+			}
+		},
+		"redstone_lamp/redstone_lamp": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone_lamp/redstone_lamp"
+			}
+		},
+		"redstone_ore/lit_redstone_ore": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone_ore/lit_redstone_ore"
+			}
+		},
+		"redstone_ore/redstone_ore": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/redstone_ore/redstone_ore"
+			}
+		},
 		"resin_block/resin_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3260,10 +3896,40 @@
 				"recipes": "pandamium:mini_blocks/resin_bricks/resin_bricks"
 			}
 		},
+		"resin_clump/resin_clump": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/resin_clump/resin_clump"
+			}
+		},
 		"respawn_anchor/respawn_anchor": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/respawn_anchor/respawn_anchor"
+			}
+		},
+		"respawn_anchor/respawn_anchor_charge_1": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/respawn_anchor/respawn_anchor_charge_1"
+			}
+		},
+		"respawn_anchor/respawn_anchor_charge_2": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/respawn_anchor/respawn_anchor_charge_2"
+			}
+		},
+		"respawn_anchor/respawn_anchor_charge_3": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/respawn_anchor/respawn_anchor_charge_3"
+			}
+		},
+		"respawn_anchor/respawn_anchor_charge_4": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/respawn_anchor/respawn_anchor_charge_4"
 			}
 		},
 		"rooted_dirt/rooted_dirt": {
@@ -3318,6 +3984,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/sculk_sensor/sculk_sensor"
+			}
+		},
+		"sculk_sensor/sculk_sensor_active": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sculk_sensor/sculk_sensor_active"
 			}
 		},
 		"sculk_shrieker/sculk_shrieker": {
@@ -3416,16 +4088,28 @@
 				"recipes": "pandamium:mini_blocks/sniffer_egg/sniffer_egg"
 			}
 		},
+		"snow_block/snow_block": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/snow_block/snow_block"
+			}
+		},
+		"snow_bricks/snow_bricks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/snow_bricks/snow_bricks"
+			}
+		},
 		"snowball/snowball": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/snowball/snowball"
 			}
 		},
-		"snow_block/snow_block": {
+		"soul_lantern/soul_lantern": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "pandamium:mini_blocks/snow_block/snow_block"
+				"recipes": "pandamium:mini_blocks/soul_lantern/soul_lantern"
 			}
 		},
 		"soul_sand/soul_sand": {
@@ -3464,6 +4148,12 @@
 				"recipes": "pandamium:mini_blocks/spruce_log/spruce_log"
 			}
 		},
+		"spruce_log/spruce_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/spruce_log/spruce_log_horizontal"
+			}
+		},
 		"spruce_planks/spruce_planks": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3482,16 +4172,16 @@
 				"recipes": "pandamium:mini_blocks/sticky_piston/sticky_piston"
 			}
 		},
+		"sticky_piston/sticky_piston_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sticky_piston/sticky_piston_horizontal"
+			}
+		},
 		"stone/stone": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stone/stone"
-			}
-		},
-		"stonecutter/stonecutter": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/stonecutter/stonecutter"
 			}
 		},
 		"stone_bricks/stone_brick": {
@@ -3506,10 +4196,22 @@
 				"recipes": "pandamium:mini_blocks/stone_bricks/stone_bricks"
 			}
 		},
+		"stonecutter/stonecutter": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stonecutter/stonecutter"
+			}
+		},
 		"stripped_acacia_log/stripped_acacia_log": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_acacia_log/stripped_acacia_log"
+			}
+		},
+		"stripped_acacia_log/stripped_acacia_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_acacia_log/stripped_acacia_log_horizontal"
 			}
 		},
 		"stripped_acacia_wood/stripped_acacia_wood": {
@@ -3524,10 +4226,22 @@
 				"recipes": "pandamium:mini_blocks/stripped_bamboo_block/stripped_bamboo_block"
 			}
 		},
+		"stripped_bamboo_block/stripped_bamboo_block_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_bamboo_block/stripped_bamboo_block_horizontal"
+			}
+		},
 		"stripped_birch_log/stripped_birch_log": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_birch_log/stripped_birch_log"
+			}
+		},
+		"stripped_birch_log/stripped_birch_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_birch_log/stripped_birch_log_horizontal"
 			}
 		},
 		"stripped_birch_wood/stripped_birch_wood": {
@@ -3540,6 +4254,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_cherry_log/stripped_cherry_log"
+			}
+		},
+		"stripped_cherry_log/stripped_cherry_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_cherry_log/stripped_cherry_log_horizontal"
 			}
 		},
 		"stripped_cherry_wood/stripped_cherry_wood": {
@@ -3560,10 +4280,22 @@
 				"recipes": "pandamium:mini_blocks/stripped_crimson_stem/stripped_crimson_stem"
 			}
 		},
+		"stripped_crimson_stem/stripped_crimson_stem_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_crimson_stem/stripped_crimson_stem_horizontal"
+			}
+		},
 		"stripped_dark_oak_log/stripped_dark_oak_log": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_dark_oak_log/stripped_dark_oak_log"
+			}
+		},
+		"stripped_dark_oak_log/stripped_dark_oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_dark_oak_log/stripped_dark_oak_log_horizontal"
 			}
 		},
 		"stripped_dark_oak_wood/stripped_dark_oak_wood": {
@@ -3578,6 +4310,12 @@
 				"recipes": "pandamium:mini_blocks/stripped_jungle_log/stripped_jungle_log"
 			}
 		},
+		"stripped_jungle_log/stripped_jungle_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_jungle_log/stripped_jungle_log_horizontal"
+			}
+		},
 		"stripped_jungle_wood/stripped_jungle_wood": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3588,6 +4326,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_mangrove_log/stripped_mangrove_log"
+			}
+		},
+		"stripped_mangrove_log/stripped_mangrove_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_mangrove_log/stripped_mangrove_log_horizontal"
 			}
 		},
 		"stripped_mangrove_wood/stripped_mangrove_wood": {
@@ -3602,6 +4346,12 @@
 				"recipes": "pandamium:mini_blocks/stripped_oak_log/stripped_oak_log"
 			}
 		},
+		"stripped_oak_log/stripped_oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_oak_log/stripped_oak_log_horizontal"
+			}
+		},
 		"stripped_oak_wood/stripped_oak_wood": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3614,16 +4364,46 @@
 				"recipes": "pandamium:mini_blocks/stripped_pale_oak_log/stripped_pale_oak_log"
 			}
 		},
+		"stripped_pale_oak_log/stripped_pale_oak_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_pale_oak_log/stripped_pale_oak_log_horizontal"
+			}
+		},
 		"stripped_pale_oak_wood/stripped_pale_oak_wood": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_pale_oak_wood/stripped_pale_oak_wood"
 			}
 		},
+		"stripped_poplar_log/stripped_poplar_log": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_poplar_log/stripped_poplar_log"
+			}
+		},
+		"stripped_poplar_log/stripped_poplar_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_poplar_log/stripped_poplar_log_horizontal"
+			}
+		},
+		"stripped_poplar_wood/stripped_poplar_wood": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_poplar_wood/stripped_poplar_wood"
+			}
+		},
 		"stripped_spruce_log/stripped_spruce_log": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_spruce_log/stripped_spruce_log"
+			}
+		},
+		"stripped_spruce_log/stripped_spruce_log_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_spruce_log/stripped_spruce_log_horizontal"
 			}
 		},
 		"stripped_spruce_wood/stripped_spruce_wood": {
@@ -3642,6 +4422,42 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/stripped_warped_stem/stripped_warped_stem"
+			}
+		},
+		"stripped_warped_stem/stripped_warped_stem_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/stripped_warped_stem/stripped_warped_stem_horizontal"
+			}
+		},
+		"sugar/sugar": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sugar/sugar"
+			}
+		},
+		"sugar_cane/sugar_cane": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sugar_cane/sugar_cane"
+			}
+		},
+		"sulfur/sulfur": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sulfur/sulfur"
+			}
+		},
+		"sulfur_bricks/sulfur_bricks": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sulfur_bricks/sulfur_bricks"
+			}
+		},
+		"sulfur_cube_bucket/sulfur_cube_bucket": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/sulfur_cube_bucket/sulfur_cube_bucket"
 			}
 		},
 		"suspicious_stew/suspicious_stew": {
@@ -3690,6 +4506,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/tnt_minecart/tnt_minecart"
+			}
+		},
+		"totem_of_undying/totem_of_undying": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/totem_of_undying/totem_of_undying"
 			}
 		},
 		"trapped_chest/trapped_chest": {
@@ -3764,6 +4586,12 @@
 				"recipes": "pandamium:mini_blocks/warped_stem/warped_stem"
 			}
 		},
+		"warped_stem/warped_stem_horizontal": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/warped_stem/warped_stem_horizontal"
+			}
+		},
 		"warped_wart_block/warped_wart_block": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3816,6 +4644,12 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/weathered_copper_grate/weathered_copper_grate"
+			}
+		},
+		"weathered_copper_lantern/weathered_copper_lantern": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/weathered_copper_lantern/weathered_copper_lantern"
 			}
 		},
 		"weathered_cut_copper/weathered_cut_copper": {
@@ -3926,6 +4760,12 @@
 				"recipes": "pandamium:mini_blocks/yellow_glazed_terracotta/yellow_glazed_terracotta"
 			}
 		},
+		"yellow_poplar_leaves/yellow_poplar_leaves": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "pandamium:mini_blocks/yellow_poplar_leaves/yellow_poplar_leaves"
+			}
+		},
 		"yellow_shulker_box/yellow_shulker_box": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
@@ -3948,126 +4788,6 @@
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
 				"recipes": "pandamium:mini_blocks/yellow_wool/yellow_wool"
-			}
-		},
-		"sulfur/sulfur": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/sulfur/sulfur"
-			}
-		},
-		"potent_sulfur/potent_sulfur": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/potent_sulfur/potent_sulfur"
-			}
-		},
-		"sulfur_bricks/sulfur_bricks": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/sulfur_bricks/sulfur_bricks"
-			}
-		},
-		"polished_sulfur/polished_sulfur": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/polished_sulfur/polished_sulfur"
-			}
-		},
-		"chiseled_sulfur/chiseled_sulfur": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/chiseled_sulfur/chiseled_sulfur"
-			}
-		},
-		"cinnabar/cinnabar": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/cinnabar/cinnabar"
-			}
-		},
-		"cinnabar_bricks/cinnabar_bricks": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/cinnabar_bricks/cinnabar_bricks"
-			}
-		},
-		"polished_cinnabar/polished_cinnabar": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/polished_cinnabar/polished_cinnabar"
-			}
-		},
-		"chiseled_cinnabar/chiseled_cinnabar": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/chiseled_cinnabar/chiseled_cinnabar"
-			}
-		},
-		"poplar_log/poplar_log": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/poplar_log/poplar_log"
-			}
-		},
-		"stripped_poplar_log/stripped_poplar_log": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/stripped_poplar_log/stripped_poplar_log"
-			}
-		},
-		"poplar_wood/poplar_wood": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/poplar_wood/poplar_wood"
-			}
-		},
-		"stripped_poplar_wood/stripped_poplar_wood": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/stripped_poplar_wood/stripped_poplar_wood"
-			}
-		},
-		"poplar_planks/poplar_planks": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/poplar_planks/poplar_planks"
-			}
-		},
-		"red_poplar_leaves/red_poplar_leaves": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/red_poplar_leaves/red_poplar_leaves"
-			}
-		},
-		"orange_poplar_leaves/orange_poplar_leaves": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/orange_poplar_leaves/orange_poplar_leaves"
-			}
-		},
-		"yellow_poplar_leaves/yellow_poplar_leaves": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/yellow_poplar_leaves/yellow_poplar_leaves"
-			}
-		},
-		"sulfur_cube_bucket/sulfur_cube_bucket": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/sulfur_cube_bucket/sulfur_cube_bucket"
-			}
-		},
-		"piglin_head/piglin_head": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/piglin_head/piglin_head"
-			}
-		},
-		"music_disc_bounce/music_disc_bounce": {
-			"trigger": "minecraft:recipe_crafted",
-			"conditions": {
-				"recipes": "pandamium:mini_blocks/music_disc_bounce/music_disc_bounce"
 			}
 		}
 	}

@@ -10,6 +10,7 @@ execute if data storage pandamium:temp entries[-1].dynamic_triggers[0] run funct
 # reset defaulted options
 $execute if score $(username) optn.disable_dynamic_triggers.tpa_names matches 0 run scoreboard players reset $(username) optn.disable_dynamic_triggers.tpa_names
 $execute if score $(username) optn.disable_dynamic_triggers.home_names matches 0 run scoreboard players reset $(username) optn.disable_dynamic_triggers.home_names
+$execute if score $(username) optn.disable_dynamic_triggers.warp_names matches 0 run scoreboard players reset $(username) optn.disable_dynamic_triggers.warp_names
 $execute if score $(username) optn.enable_dynamic_triggers.mail_names matches 0 run scoreboard players reset $(username) optn.enable_dynamic_triggers.mail_names
 $execute if score $(username) optn.disable_dynamic_triggers.punishments matches 0 run scoreboard players reset $(username) optn.disable_dynamic_triggers.punishments
 $execute if score $(username) optn.disable_dynamic_triggers.player_info matches 0 run scoreboard players reset $(username) optn.disable_dynamic_triggers.player_info
@@ -40,3 +41,5 @@ $function pandamium:impl/database/cache/modify/remove_custom_dye.fixed_entry/mai
 $function pandamium:impl/database/cache/modify/remove_custom_dye.gradient_entry/main {username:"$(username)"}
 # update playtime leader board places
 function pandamium:utils/leader_board/update_place/group/playtime/from_id with storage pandamium:temp entries[-1]
+# refresh every remaining online player's tpa & mail triggers so all clients drop the leaver
+function pandamium:impl/database/cache/refresh_all_tpa_mail/main
