@@ -1,7 +1,7 @@
 #> Applies a style toggle to the LAST segment, then returns to the open editor.
 # -10=bold, -11=italic, -12=underline, -13=strikethrough.
 # ensure the player's entry is in io (a previous action's save may have cleared it)
-execute unless data storage pandamium.db.players:io selected.entry run function pandamium:utils/database/players/load/self
+execute run function pandamium:utils/database/players/load/self
 execute store result storage pandamium:temp namehome_warn.home int 1 run scoreboard players get @s namehome.target
 scoreboard players set <namehome.warned> variable 0
 function pandamium:triggers/namehome/edit/warn_if_empty with storage pandamium:temp namehome_warn

@@ -86,6 +86,7 @@ execute if score @s item_font matches -299..-101 if score @s font.dialog_active 
 # write-back, so another player's dialog build (same shared temp) can't bleed into this edit.
 execute if score @s item_font matches -299..-101 if score @s font.dialog_active matches 1 run function pandamium:triggers/item_font/dialog/read_preview
 # gradient END colour (right colour): apply the gradient to the selected line, then write it back to the item.
+execute if score @s item_font matches -299..-201 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run function pandamium:triggers/item_font/dialog/read_preview
 execute if score @s item_font matches -299..-201 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run scoreboard players set <colour> variable -200
 execute if score @s item_font matches -299..-201 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run scoreboard players operation <colour> variable -= @s item_font
 execute if score @s item_font matches -299..-201 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run function pandamium:impl/font/get_colour
@@ -104,6 +105,7 @@ execute if score @s item_font matches -199..-101 if score @s font.dialog_active 
 execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run scoreboard players set @s font.dialog_grad_pick 1
 execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 1 run return run function pandamium:triggers/item_font/dialog/build
 # single colour: apply the solid colour to the selected line (text or shadow), then write it back to the item.
+execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 0 run function pandamium:triggers/item_font/dialog/read_preview
 execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 0 run scoreboard players set <colour> variable -100
 execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 0 run scoreboard players operation <colour> variable -= @s item_font
 execute if score @s item_font matches -199..-101 if score @s font.dialog_active matches 1 if score @s font.dialog_mode matches 0 run function pandamium:impl/font/get_colour
