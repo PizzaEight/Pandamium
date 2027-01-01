@@ -23,6 +23,6 @@ execute if score <surface> variable matches 1 run dialog clear @s
 gamemode survival @s[gamemode=spectator,predicate=!pandamium:in_spawn,predicate=!pandamium:player/min_staff_perms/moderator]
 # feedback
 $data modify storage pandamium:temp home_name set value {text:"Home $(home)",bold:true}
-$execute if data storage pandamium.db.players:io selected.entry.data.homes.$(home).name[1] run data modify storage pandamium:temp home_name set value ["",[{text:"",color:"white",italic:true,extra:[]}]]
+$execute if data storage pandamium.db.players:io selected.entry.data.homes.$(home).name[1] run data modify storage pandamium:temp home_name set value ["",[{text:"",color:"white",extra:[]}]]
 $execute if data storage pandamium.db.players:io selected.entry.data.homes.$(home).name[1] run data modify storage pandamium:temp home_name[1][0].extra append from storage pandamium.db.players:io selected.entry.data.homes.$(home).name[][]
 execute if score <surface> variable matches 0 run tellraw @s [{text:"",color:"green"},{text:"[Homes]",color:"dark_green"}," Teleported to ",{storage:"pandamium:temp",nbt:"home_name",interpret:true},"!"]
