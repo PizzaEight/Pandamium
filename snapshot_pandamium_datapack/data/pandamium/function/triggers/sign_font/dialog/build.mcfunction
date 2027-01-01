@@ -25,11 +25,12 @@ execute if score <preview_has> variable matches 1 if data storage do:io output r
 execute if score <preview_has> variable matches 1 if data storage do:io output run data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.inputs[0].initial set from storage do:io output
 
 # Append styles and fonts.
-execute if score @s sign_font.field matches 1 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:1}
-execute if score @s sign_font.field matches 2 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:2}
-execute if score @s sign_font.field matches 3 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:3}
-execute if score @s sign_font.field matches 4 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:4}
-execute if score @s sign_font.field matches 5 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:5}
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body append value {type:"minecraft:plain_message",width:400,contents:[{text:"",color:"green",hover_event:{action:"show_text",value:[{text:"",color:"green"},{text:"How to use Sign Font:",color:"aqua"},{text:"\n1. ",color:"gray"},"Type in the textbox and click ",{text:"[Add Text]",color:"white"}," to replace the selected sign line's text while keeping its color, style, and font. The textbox is prefilled with the current line.",{text:"\n2. ",color:"gray"},"Use the style buttons to style the last segment of the selected line. ",{text:"[Clear]",color:"red"}," removes those styles.",{text:"\n3. ",color:"gray"},"Use the color swatches and color mode buttons to color the line. With ",{text:"[Gradient]",color:"white"},", click two swatches for the start and end colors and it fades between them.",{text:"\n4. ",color:"gray"},"Styles and colors apply to the last segment of the selected line only. Lines 1-4 and the All Lines mode are edited separately.",{text:"\n5. ",color:"gray"},"You can edit the selected line and add multiple sign lines separately; ",{text:"[Add Text]",color:"white"}," replaces the selected line's text while keeping its formatting.",{text:"\nEach sign line allows up to 15 characters. You cannot use double quotes and backslashes in the text.",color:"red"}]},extra:[{text:"ℹ",color:"blue"}," ",{text:"Hover here",color:"aqua"}," to learn how to use ",{text:"Sign Font",color:"aqua"}]}]}
+execute if score @s sign_font.field matches 1 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:1,label_color:"gray"}
+execute if score @s sign_font.field matches 2 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:2,label_color:"gray"}
+execute if score @s sign_font.field matches 3 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:3,label_color:"gray"}
+execute if score @s sign_font.field matches 4 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:4,label_color:"gray"}
+execute if score @s sign_font.field matches 5 run function pandamium:triggers/font_dialog/append_styles {trigger_id:"sign_font",section:5,label_color:"gray"}
 
 # Highlight active styles in gold.
 execute if data storage pandamium:temp sign_font.preview_text{bold:1b} run data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[-2].contents[2] merge value {color:"gold",bold:true}
@@ -55,6 +56,14 @@ execute if data storage pandamium:temp sign_font.preview_text{font:"minecraft:il
 
 execute unless data storage pandamium:temp sign_font.preview_text.font run data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[-1].contents[1] merge value {color:"gold"}
 
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[0].contents insert 0 value ""
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[0].contents append value "\n\n"
+data remove storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[1].contents[0]
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[0].contents append from storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[1].contents
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[0].contents append value "\n\n"
+data modify storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[0].contents append from storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[2].contents
+data remove storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[2]
+data remove storage pandamium:local functions."pandamium:triggers/sign_font/*".dialog.body[1]
 function pandamium:triggers/font_dialog/append_color_title {trigger_id:"sign_font"}
 
 execute if score @s sign_font.field matches 1 run function pandamium:triggers/font_dialog/append_palette {trigger_id:"sign_font",section:1}

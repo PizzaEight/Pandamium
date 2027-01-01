@@ -23,7 +23,8 @@ execute if score <preview_has> variable matches 1 run function do:text/flatten
 execute if score <preview_has> variable matches 1 if data storage do:io output run data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.inputs[0].initial set from storage do:io output
 
 # Styles, colors, and the textbox all operate on the selected line.
-function pandamium:triggers/font_dialog/append_styles {trigger_id:"item_font",section:1}
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body append value {type:"minecraft:plain_message",width:400,contents:[{text:"",color:"green",hover_event:{action:"show_text",value:[{text:"",color:"green"},{text:"How to use Item Font:",color:"aqua"},{text:"\n1. ",color:"gray"},"Type in the textbox and click ",{text:"[Add Text]",color:"white"}," to replace the selected line's text while keeping its color, style, and font. The textbox is prefilled with the current line.",{text:"\n2. ",color:"gray"},"Use the style buttons to style the last segment of the selected line. ",{text:"[Clear]",color:"red"}," removes those styles.",{text:"\n3. ",color:"gray"},"Use the color swatches and color mode buttons to set the line's color. With ",{text:"[Gradient]",color:"white"},", click two swatches to choose the start and end colors and it fades between them.",{text:"\n4. ",color:"gray"},"Styles and colors apply to the last segment of the selected line only. The item name and each lore line (Line 1-4) are edited separately.",{text:"\n5. ",color:"gray"},"You can edit the selected line and add multiple text lines (Line 1-4) separately; ",{text:"[Add Text]",color:"white"}," replaces the selected line's text while keeping its formatting.",{text:"\nEach item name and each lore line allows up to 50 characters. You cannot use double quotes and backslashes in the text.",color:"red"}]},extra:[{text:"ℹ",color:"blue"}," ",{text:"Hover here",color:"aqua"}," to learn how to use ",{text:"Item Font",color:"aqua"}]}]}
+function pandamium:triggers/font_dialog/append_styles {trigger_id:"item_font",section:1,label_color:"gray"}
 
 # Highlight active styles in gold.
 execute if data storage pandamium:temp item_font.preview_text{bold:1b} run data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[-2].contents[2] merge value {color:"gold",bold:true}
@@ -49,6 +50,14 @@ execute if data storage pandamium:temp item_font.preview_text{font:"minecraft:il
 
 execute unless data storage pandamium:temp item_font.preview_text.font run data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[-1].contents[1] merge value {color:"gold"}
 
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[0].contents insert 0 value ""
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[0].contents append value "\n\n"
+data remove storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[1].contents[0]
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[0].contents append from storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[1].contents
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[0].contents append value "\n\n"
+data modify storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[0].contents append from storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[2].contents
+data remove storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[2]
+data remove storage pandamium:local functions."pandamium:triggers/item_font/*".dialog.body[1]
 function pandamium:triggers/font_dialog/append_color_title {trigger_id:"item_font"}
 function pandamium:triggers/font_dialog/append_palette {trigger_id:"item_font",section:1}
 function pandamium:triggers/font_dialog/append_color_modes {trigger_id:"item_font",section:1}
