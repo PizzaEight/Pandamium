@@ -230,7 +230,7 @@
 		{
 			"label": {
 				"color": "dark_gray",
-				"translate": "gui.done"
+				"translate": "gui.back"
 			},
 			"action": {
 				"type": "run_command",
