@@ -4,6 +4,11 @@ $execute unless data storage pandamium.dynamic_triggers:data aliases[{targets:[{
 $data modify storage pandamium.dynamic_triggers:data aliases[{targets:[{uuid:$(uuid)}]}].meta.__parent__ set value 1b
 data modify storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main" set from storage pandamium.dynamic_triggers:data aliases[{meta:{__parent__:1b}}]
 $data modify storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main" merge from storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main".targets[{uuid:$(uuid)}]
+# Cycle the alias while it still exists, before removing the target/pruning the alias.
+$data modify storage pandamium:temp remove_alias_cycle set value {}
+$data modify storage pandamium:temp remove_alias_cycle.alias set from storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main".alias
+$data modify storage pandamium:temp remove_alias_cycle.trigger_name set from storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main".trigger_name
+function pandamium:impl/dynamic_triggers/cycle_objective/main with storage pandamium:temp remove_alias_cycle
 function pandamium:impl/dynamic_triggers/remove_alias_target/disable_trigger with storage pandamium:local functions."pandamium:impl/dynamic_triggers/remove_alias_target/main"
 # remove from function macro
 $function pandamium:impl/dynamic_triggers/remove_alias_target/copy_top_entry with storage pandamium.dynamic_triggers:data macros.main.entries[{uuid:$(uuid)}]

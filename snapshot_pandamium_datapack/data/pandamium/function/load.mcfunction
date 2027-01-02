@@ -467,6 +467,9 @@ execute in minecraft:overworld run function pandamium:startup/reset_volatile_sco
 execute in minecraft:overworld as @a run function pandamium:misc/ranks/update_all
 execute in minecraft:overworld as @a run function pandamium:misc/enable_triggers
 # Ensure dynamic macros data is set up correctly
+# Remove scoreboard objectives for any aliases that exist before we wipe the runtime
+# data, so reloads don't leave orphan objectives behind.
+execute in minecraft:overworld if data storage pandamium.dynamic_triggers:data aliases run function pandamium:impl/dynamic_triggers/cleanup_objectives/main
 # Rebuild the dynamic-trigger runtime + online-player cache from scratch on every load, then force
 # every online player to re-run on_join on the next tick so their personal triggers are re-registered
 # (home.<name>, tpa.<player>, mail.<name>, kick/ban/jail/player_info.<name>, etc.). This repopulates
@@ -541,3 +544,9 @@ schedule function pandamium:impl/phantoms/spawn_attempt 120s
 schedule function pandamium:impl/christmas_mobs/spawn_attempt 30s
 schedule function pandamium:impl/item_clear/netherrack_only 10s
 schedule function pandamium:impl/custom_entities/custom_entity_types/defused_wither_skull/infinite_motion 3s
+# Periodically cycle existing dynamic alias objectives so clients refresh /trigger
+# suggestions. This is a safety net, not a replacement for targeted add/remove/rename cycles.
+# 20s keeps stale/missing states from lingering, but cycles every valid alias (including
+# offline players' homes/warps), so expect churn and the ~1-tick remove/re-add gap.
+schedule clear pandamium:impl/dynamic_triggers/refresh/main
+schedule function pandamium:impl/dynamic_triggers/refresh/main 20s

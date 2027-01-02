@@ -65,6 +65,9 @@ function pandamium:impl/warp_triggers/ensure/compare with storage pandamium:temp
 execute store result storage pandamium:temp warp_triggers.skip int 1 run scoreboard players get <warp.skip> variable
 # create needs owner for $(owner) on its trigger_uuid/trigger_alias lines
 $data modify storage pandamium:temp warp_triggers.owner set value $(owner)
+# create -> remove_target -> remove_alias_target cycles the OLD alias while it still
+# exists, before removing the target/pruning the alias. Cycling after removal can
+# resurrect or fail to clear the old suggestion.
 function pandamium:impl/warp_triggers/ensure/create with storage pandamium:temp warp_triggers
 # enable the flag for every currently-trusted player of this warp
 data modify storage pandamium:temp warp_ef set value {}
@@ -87,6 +90,4 @@ function pandamium:impl/warp_triggers/ensure/enable_one with storage pandamium:t
 data modify storage pandamium:temp warp_cycle set value {trigger_name:"warp"}
 data modify storage pandamium:temp warp_cycle.alias set from storage pandamium:temp warp_triggers.alias
 function pandamium:impl/dynamic_triggers/cycle_objective/main with storage pandamium:temp warp_cycle
-# also cycle the OLD alias when renamed, so offline joiners drop stale /trigger suggestions
-execute if score <warp.has_old> variable matches 1 run function pandamium:triggers/warp/teleport/cycle_old_alias
 data remove storage pandamium:temp warp_cycle
